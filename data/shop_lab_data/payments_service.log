@@ -1,0 +1,1220 @@
+01/12/2026 00:00:56.306 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10462 card=4926-7190-6379-1189 amount=149.00 ms=549
+01/12/2026 00:43:57.821 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10246 card=4530-2869-3263-5056 amount=24.50 ms=811
+01/12/2026 00:57:10.145 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10177 card=4490-4022-8309-8901 amount=189.00 ms=713
+01/12/2026 00:59:02.472 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 05:02:11.161 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10098 card=4344-8929-7187-3448 amount=24.50 ms=375
+01/12/2026 05:03:46.470 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 05:30:22.282 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=2503
+01/12/2026 05:48:25.265 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10106 card=4940-8589-7018-4458 amount=129.99 ms=545
+01/12/2026 06:38:34.206 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10007 card=4504-3422-2659-1709 amount=129.99 ms=716
+01/12/2026 06:45:25.510 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 07:13:48.158 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10310 card=4395-6895-6232-6170 amount=189.00 ms=277
+01/12/2026 07:19:21.594 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10277 card=4637-6422-1560-5562 amount=149.00 ms=755
+01/12/2026 07:23:36.442 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10022 card=4414-7744-4820-5101 amount=149.00 ms=247
+01/12/2026 07:38:04.840 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 07:42:08.329 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10051 card=4748-8542-7114-4349 amount=149.00 ms=251
+01/12/2026 07:45:28.485 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10302 card=4363-3193-4296-7738 amount=24.50 ms=876
+01/12/2026 07:50:22.718 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10399 card=4332-7609-2785-3120 amount=129.99 ms=655
+01/12/2026 07:53:32.646 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=3946
+01/12/2026 08:17:03.160 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10168 card=4123-3553-5203-4858 amount=129.99 ms=703
+01/12/2026 08:18:03.206 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 08:25:53.438 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 08:32:55.489 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 08:47:56.837 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 09:09:15.318 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10016 card=4762-5621-6180-4745 amount=189.00 ms=246
+01/12/2026 09:09:25.698 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10232 card=4780-1071-9227-9894 amount=129.99 ms=244
+01/12/2026 09:17:10.858 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2169
+01/12/2026 09:17:38.770 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10436 card=4242-3721-1433-3854 amount=129.99 ms=200
+01/12/2026 09:27:40.743 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10077 card=4742-9295-5590-3868 amount=24.50 ms=455
+01/12/2026 09:39:21.756 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 09:44:23.953 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 09:50:43.932 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 09:51:20.483 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 10:02:53.313 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10115 card=4927-1597-2769-9932 amount=189.00 ms=371
+01/12/2026 10:04:20.391 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 10:05:37.787 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 10:07:01.290 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 10:09:05.031 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4003
+01/12/2026 10:09:43.228 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10021 card=4249-3574-8145-1649 amount=79.99 ms=260
+01/12/2026 10:09:55.680 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=5952
+01/12/2026 10:18:04.304 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 10:30:22.603 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10465 card=4694-3295-2940-3772 amount=189.00 ms=580
+01/12/2026 10:31:00.492 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10306 card=4759-4399-8337-1696 amount=149.00 ms=246
+01/12/2026 10:33:23.566 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 10:40:05.907 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10417 card=4124-3561-5022-8097 amount=129.99 ms=399
+01/12/2026 10:40:18.788 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10207 card=4800-7260-9945-6751 amount=24.50 ms=182
+01/12/2026 10:42:00.977 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10381 card=4131-8105-8473-7046 amount=129.99 ms=499
+01/12/2026 10:43:44.105 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10384
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+01/12/2026 10:48:06.679 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 10:52:14.960 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10099 card=4103-2032-4384-2444 amount=129.99 ms=661
+01/12/2026 10:55:08.173 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 11:06:21.750 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10491 card=4844-1552-6228-9672 amount=129.99 ms=815
+01/12/2026 11:35:04.580 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=3381
+01/12/2026 11:46:51.456 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=2300
+01/12/2026 11:48:44.155 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10336 card=4906-7874-5435-8444 amount=79.99 ms=508
+01/12/2026 11:53:47.395 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10416 card=4635-7454-7967-6331 amount=189.00 ms=652
+01/12/2026 11:55:53.104 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=5429
+01/12/2026 11:58:53.042 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10217 card=4864-4140-6216-4680 amount=79.99 ms=724
+01/12/2026 11:59:10.713 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 12:02:47.233 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 12:03:29.765 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10043 card=4400-6680-9957-6385 amount=149.00 ms=816
+01/12/2026 12:07:52.424 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10395 card=4861-7089-4512-6577 amount=129.99 ms=711
+01/12/2026 12:21:17.316 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 12:22:34.944 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10126 card=4283-8315-3534-8760 amount=24.50 ms=478
+01/12/2026 12:34:48.415 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10220 card=4844-6753-4572-9056 amount=129.99 ms=655
+01/12/2026 12:36:25.180 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 12:41:20.511 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 12:53:25.703 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 13:07:02.616 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=2057
+01/12/2026 13:08:53.234 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 13:12:12.479 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10148 card=4361-9593-2148-4215 amount=24.50 ms=851
+01/12/2026 13:23:57.813 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10272 card=4662-1057-5817-9106 amount=189.00 ms=301
+01/12/2026 13:29:52.304 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10504 card=4438-4576-5540-5850 amount=24.50 ms=151
+01/12/2026 13:31:44.234 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 13:35:43.223 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10398 card=4742-6701-9850-7242 amount=79.99 ms=326
+01/12/2026 13:54:39.408 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 14:09:58.026 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10296 card=4994-8369-6940-7488 amount=129.99 ms=543
+01/12/2026 14:12:14.161 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10053 card=4887-6702-6234-7820 amount=79.99 ms=551
+01/12/2026 14:23:03.146 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 14:24:00.457 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10017 card=4294-3115-8919-6875 amount=129.99 ms=660
+01/12/2026 14:28:25.048 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2527
+01/12/2026 14:28:31.494 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=3963
+01/12/2026 14:36:53.211 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10095 card=4717-4027-4676-4603 amount=189.00 ms=357
+01/12/2026 14:45:14.342 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 14:46:16.146 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4155
+01/12/2026 14:47:07.042 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2488
+01/12/2026 14:52:07.295 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10176 card=4581-5672-1702-8017 amount=79.99 ms=864
+01/12/2026 14:55:30.912 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 14:56:58.521 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10021 card=4653-7453-1442-1057 amount=129.99 ms=831
+01/12/2026 15:06:20.040 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 15:12:23.721 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10402
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+01/12/2026 15:23:04.222 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 15:28:18.099 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 15:31:14.878 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=3836
+01/12/2026 15:36:43.734 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2325
+01/12/2026 15:38:54.327 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10483 card=4795-9211-1875-5491 amount=24.50 ms=755
+01/12/2026 16:01:08.045 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 16:06:58.579 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10072 card=4317-4102-1756-2432 amount=24.50 ms=378
+01/12/2026 16:07:25.728 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10448 card=4347-7724-2163-1765 amount=129.99 ms=559
+01/12/2026 16:09:49.833 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2032
+01/12/2026 16:09:58.284 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10303 card=4450-2976-3571-9244 amount=24.50 ms=448
+01/12/2026 16:35:38.879 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10211
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+01/12/2026 16:42:42.090 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10413 card=4180-9383-9025-7507 amount=129.99 ms=280
+01/12/2026 16:48:16.877 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 16:48:35.801 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10047 card=4658-3480-4338-9008 amount=129.99 ms=546
+01/12/2026 16:57:39.166 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10172 card=4930-3871-8395-8076 amount=189.00 ms=331
+01/12/2026 17:06:21.422 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10024 card=4286-5616-2153-1669 amount=189.00 ms=357
+01/12/2026 17:27:55.765 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 17:32:42.372 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 17:38:43.877 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 17:56:05.047 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10303 card=4226-7446-8423-5108 amount=189.00 ms=575
+01/12/2026 18:04:49.832 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 18:10:58.574 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=2688
+01/12/2026 18:27:04.138 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10016 card=4997-6125-9449-2172 amount=129.99 ms=253
+01/12/2026 18:30:33.930 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 18:37:12.138 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10356 card=4641-7645-4719-7335 amount=149.00 ms=895
+01/12/2026 18:39:02.943 ERROR [pay-worker-4] c.t.pay.PaymentService - charge failed order=ORD-10428
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+01/12/2026 18:58:46.823 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10339 card=4185-2336-7094-1405 amount=149.00 ms=638
+01/12/2026 19:01:24.836 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10299 card=4497-1845-4179-9712 amount=79.99 ms=707
+01/12/2026 19:25:36.372 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+01/12/2026 19:32:59.106 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 19:34:05.789 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4370
+01/12/2026 19:43:49.575 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10228 card=4128-2747-7313-8539 amount=149.00 ms=899
+01/12/2026 19:46:33.462 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10516 card=4897-9353-4672-8319 amount=24.50 ms=689
+01/12/2026 19:52:43.571 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10495 card=4940-2202-1134-5418 amount=24.50 ms=748
+01/12/2026 20:21:08.443 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10397
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+01/12/2026 20:28:56.960 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10499 card=4735-2068-5923-8892 amount=79.99 ms=888
+01/12/2026 21:03:32.341 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10289 card=4825-3059-8175-6915 amount=149.00 ms=233
+01/12/2026 21:12:34.328 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10362 card=4216-2882-3306-6355 amount=189.00 ms=586
+01/12/2026 21:19:02.559 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10418 card=4345-6934-9435-5447 amount=129.99 ms=648
+01/12/2026 21:21:46.264 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10126
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+01/12/2026 21:31:42.078 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10302 card=4410-3824-2482-4958 amount=129.99 ms=495
+01/12/2026 21:32:13.962 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10357 card=4875-9985-4142-2907 amount=24.50 ms=271
+01/12/2026 22:09:15.619 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+01/12/2026 22:11:16.837 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+01/12/2026 22:40:30.754 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10527 card=4872-7095-9839-8839 amount=79.99 ms=316
+01/12/2026 22:59:05.199 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10311 card=4535-3414-7699-2352 amount=149.00 ms=881
+01/12/2026 23:09:52.231 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 00:09:20.338 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 00:32:44.845 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10518 card=4100-5357-8058-6650 amount=79.99 ms=764
+02/12/2026 01:26:42.306 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 01:28:07.079 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 02:06:11.324 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10488
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+02/12/2026 02:27:51.687 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10537 card=4409-9176-5848-3026 amount=189.00 ms=786
+02/12/2026 02:53:04.809 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 03:04:04.223 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 04:51:22.486 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10069 card=4660-6695-8940-2933 amount=189.00 ms=531
+02/12/2026 05:15:34.807 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4702
+02/12/2026 05:22:02.787 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 05:30:30.865 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10050 card=4590-3192-2314-3355 amount=79.99 ms=501
+02/12/2026 05:42:21.996 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10232 card=4249-8065-2648-4336 amount=79.99 ms=183
+02/12/2026 06:05:19.925 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 06:15:57.935 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 06:19:17.845 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 06:28:18.528 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10318 card=4570-5553-5360-5665 amount=189.00 ms=351
+02/12/2026 07:10:51.166 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10108 card=4425-3437-8515-4927 amount=149.00 ms=813
+02/12/2026 07:24:42.039 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10184 card=4665-3424-2786-6839 amount=24.50 ms=152
+02/12/2026 07:34:56.404 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 07:42:39.614 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10037 card=4373-5742-5391-2127 amount=149.00 ms=207
+02/12/2026 08:35:18.334 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 08:41:33.089 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10333 card=4789-5941-6837-6858 amount=129.99 ms=199
+02/12/2026 08:51:48.139 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 08:51:55.532 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10129 card=4467-4411-7896-1779 amount=79.99 ms=384
+02/12/2026 08:55:42.177 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 08:57:00.528 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10556 card=4468-7655-3848-1982 amount=24.50 ms=656
+02/12/2026 09:09:03.536 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10322 card=4847-4564-2726-9358 amount=24.50 ms=246
+02/12/2026 09:12:12.348 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10422 card=4689-4223-1975-1563 amount=189.00 ms=337
+02/12/2026 09:18:12.047 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10046 card=4702-2371-5880-7947 amount=24.50 ms=191
+02/12/2026 09:26:25.359 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=3590
+02/12/2026 09:48:50.404 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10285 card=4245-1070-6344-4987 amount=79.99 ms=530
+02/12/2026 09:49:06.241 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10538 card=4452-6164-6942-8573 amount=189.00 ms=166
+02/12/2026 09:50:19.153 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 09:59:13.268 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10502 card=4342-9702-5025-7417 amount=79.99 ms=201
+02/12/2026 10:04:26.427 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10241 card=4125-3884-5796-6949 amount=24.50 ms=764
+02/12/2026 10:12:49.238 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10069 card=4404-9174-7550-9340 amount=79.99 ms=258
+02/12/2026 10:25:20.601 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10238
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+02/12/2026 10:40:15.034 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10019 card=4238-5671-2981-4452 amount=79.99 ms=566
+02/12/2026 10:44:30.494 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 10:45:20.326 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10408 card=4485-2934-6193-3670 amount=189.00 ms=314
+02/12/2026 10:46:23.021 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10164 card=4614-2431-6257-5277 amount=79.99 ms=490
+02/12/2026 10:57:02.838 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 11:20:31.398 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10559 card=4182-5965-9949-8254 amount=189.00 ms=710
+02/12/2026 11:27:21.739 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10584 card=4114-7734-2678-3433 amount=24.50 ms=428
+02/12/2026 11:53:37.569 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10492 card=4136-5700-9880-3276 amount=129.99 ms=824
+02/12/2026 11:59:23.354 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 12:00:12.365 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10125 card=4343-9946-4865-2622 amount=189.00 ms=197
+02/12/2026 12:00:53.432 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 12:04:42.271 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 12:23:32.609 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 12:32:27.602 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10433 card=4130-5024-5595-6534 amount=79.99 ms=534
+02/12/2026 12:47:49.227 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 12:49:26.893 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10581 card=4976-2014-7564-4200 amount=24.50 ms=486
+02/12/2026 12:52:58.376 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 12:53:57.092 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10522 card=4209-2257-2707-4065 amount=79.99 ms=824
+02/12/2026 13:00:33.123 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10037 card=4782-7300-3531-1472 amount=149.00 ms=421
+02/12/2026 13:08:07.169 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 13:12:38.987 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 13:21:17.738 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 13:38:10.369 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10359 card=4129-2526-5278-9671 amount=129.99 ms=454
+02/12/2026 13:48:29.908 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10324 card=4449-4474-2704-5554 amount=149.00 ms=519
+02/12/2026 13:56:06.783 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10119 card=4998-5727-2033-9000 amount=189.00 ms=593
+02/12/2026 14:01:14.580 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10245 card=4121-8272-4841-6160 amount=79.99 ms=640
+02/12/2026 14:06:57.059 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2881
+02/12/2026 14:11:28.340 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2554
+02/12/2026 14:14:45.495 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10561 card=4471-7419-4660-4367 amount=189.00 ms=844
+02/12/2026 14:18:13.401 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10294
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+02/12/2026 14:51:21.444 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10284 card=4881-9558-3268-6160 amount=189.00 ms=226
+02/12/2026 14:59:35.322 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10023 card=4816-3191-1364-2477 amount=24.50 ms=779
+02/12/2026 15:08:26.992 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 15:10:19.360 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 15:19:52.121 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10321 card=4598-2055-4375-3291 amount=24.50 ms=424
+02/12/2026 15:26:43.360 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=5763
+02/12/2026 15:29:29.956 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10431 card=4327-8561-2517-4552 amount=149.00 ms=342
+02/12/2026 15:31:25.769 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 15:39:02.777 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10156 card=4973-1254-5885-4090 amount=129.99 ms=210
+02/12/2026 15:41:50.368 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10205
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+02/12/2026 15:49:13.077 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10530 card=4783-9532-3546-9407 amount=79.99 ms=563
+02/12/2026 16:11:24.152 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10035
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+02/12/2026 16:14:43.028 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4642
+02/12/2026 16:24:34.847 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 16:31:59.670 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 17:00:05.915 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10247 card=4402-5599-1124-1179 amount=24.50 ms=871
+02/12/2026 17:13:12.264 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10487 card=4911-4269-2240-6978 amount=149.00 ms=253
+02/12/2026 17:13:21.136 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 17:18:29.129 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 17:19:45.122 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 17:20:00.892 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10522 card=4674-6237-5822-8765 amount=129.99 ms=608
+02/12/2026 17:49:39.869 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10163 card=4243-6657-2450-2920 amount=24.50 ms=458
+02/12/2026 18:06:58.012 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10192 card=4586-6868-4183-6381 amount=149.00 ms=399
+02/12/2026 18:07:51.228 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 18:09:11.680 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10244 card=4388-6718-8005-7561 amount=129.99 ms=600
+02/12/2026 18:13:00.505 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10117 card=4343-8630-5898-3960 amount=149.00 ms=663
+02/12/2026 18:26:18.746 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10143 card=4238-3479-5798-2546 amount=149.00 ms=184
+02/12/2026 18:32:03.307 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=3043
+02/12/2026 18:33:04.023 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 18:39:55.226 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10091 card=4543-2919-3542-1959 amount=79.99 ms=560
+02/12/2026 19:00:20.024 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10337 card=4666-7476-8808-7334 amount=79.99 ms=569
+02/12/2026 19:10:05.337 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 19:19:39.656 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 19:20:28.518 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2302
+02/12/2026 19:39:35.751 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10527 card=4393-3000-6478-8476 amount=24.50 ms=518
+02/12/2026 19:46:37.540 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 20:23:31.879 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=5340
+02/12/2026 20:32:26.716 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10511 card=4150-2561-6754-2939 amount=189.00 ms=582
+02/12/2026 20:41:14.438 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10398 card=4101-6197-6921-6577 amount=129.99 ms=186
+02/12/2026 20:58:05.337 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+02/12/2026 21:03:48.509 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 21:48:42.014 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10596 card=4203-4753-1721-8405 amount=149.00 ms=202
+02/12/2026 21:52:25.099 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10265 card=4641-2164-9641-6635 amount=79.99 ms=561
+02/12/2026 21:58:16.477 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+02/12/2026 22:03:56.281 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10311 card=4475-5801-1812-2220 amount=189.00 ms=833
+02/12/2026 22:04:49.585 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10588 card=4702-9424-2349-4993 amount=129.99 ms=368
+02/12/2026 22:37:52.237 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10399 card=4299-2791-3910-3386 amount=79.99 ms=707
+02/12/2026 22:40:54.203 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=3544
+02/12/2026 22:45:42.859 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10117 card=4154-9966-5734-8981 amount=129.99 ms=628
+02/12/2026 22:51:33.286 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+02/12/2026 23:51:08.078 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10432 card=4694-4896-7750-2640 amount=149.00 ms=717
+02/12/2026 23:58:36.400 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 00:04:07.587 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10231 card=4331-5377-4505-2434 amount=24.50 ms=753
+03/12/2026 00:55:25.142 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10074 card=4312-8334-5641-1175 amount=129.99 ms=404
+03/12/2026 02:08:47.682 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 03:13:19.640 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10501 card=4266-9816-3853-7815 amount=129.99 ms=480
+03/12/2026 03:17:29.128 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10141 card=4273-1181-6793-5799 amount=79.99 ms=217
+03/12/2026 03:24:31.532 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 04:36:04.139 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10004 card=4407-7188-7419-5660 amount=24.50 ms=298
+03/12/2026 04:45:52.214 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10109 card=4993-2877-5295-5390 amount=149.00 ms=371
+03/12/2026 05:01:36.374 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 05:05:38.787 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10254 card=4211-4057-3281-5296 amount=129.99 ms=721
+03/12/2026 05:22:22.543 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 05:27:56.847 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10214 card=4344-8070-8790-9768 amount=189.00 ms=391
+03/12/2026 05:39:45.049 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10267 card=4633-7099-7340-9001 amount=189.00 ms=506
+03/12/2026 06:03:08.256 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 06:11:37.240 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10128 card=4438-3659-4456-1204 amount=149.00 ms=476
+03/12/2026 06:35:16.246 ERROR [pay-worker-7] c.t.pay.PaymentService - charge failed order=ORD-10568
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+03/12/2026 06:58:11.863 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10379 card=4681-4783-6964-6466 amount=149.00 ms=229
+03/12/2026 07:17:45.718 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4745
+03/12/2026 07:19:32.910 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 07:56:14.630 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10031 card=4430-1207-7906-7416 amount=129.99 ms=572
+03/12/2026 08:02:20.143 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10294 card=4473-8070-8538-5565 amount=149.00 ms=364
+03/12/2026 08:06:41.855 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 08:26:01.799 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10289 card=4231-9049-8857-1588 amount=24.50 ms=687
+03/12/2026 08:26:08.216 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 08:45:28.905 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=2166
+03/12/2026 08:55:11.448 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10223 card=4746-4408-2627-9171 amount=129.99 ms=827
+03/12/2026 09:05:04.842 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10459 card=4968-8669-9098-6218 amount=24.50 ms=814
+03/12/2026 09:10:07.563 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10317 card=4882-8881-7340-7222 amount=149.00 ms=784
+03/12/2026 09:10:31.762 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10009 card=4345-4323-8933-3751 amount=129.99 ms=577
+03/12/2026 09:17:07.383 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 09:19:54.472 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10550 card=4756-3486-1368-5748 amount=189.00 ms=374
+03/12/2026 09:39:58.807 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 09:42:00.621 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 09:44:57.703 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10274 card=4297-3835-5127-2135 amount=149.00 ms=744
+03/12/2026 09:52:05.509 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10257 card=4784-1611-2947-8339 amount=129.99 ms=685
+03/12/2026 09:56:12.356 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10274 card=4886-6730-7073-2125 amount=149.00 ms=635
+03/12/2026 09:58:10.283 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10360 card=4230-4989-2961-3131 amount=189.00 ms=872
+03/12/2026 10:10:16.289 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 10:13:25.075 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10183 card=4221-1389-5542-3799 amount=79.99 ms=287
+03/12/2026 10:14:36.065 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10210 card=4812-9437-9628-1864 amount=79.99 ms=487
+03/12/2026 10:21:37.604 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10215 card=4210-1213-3713-5855 amount=189.00 ms=421
+03/12/2026 10:22:45.794 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=3325
+03/12/2026 10:28:31.959 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10175 card=4455-9911-4244-2357 amount=149.00 ms=717
+03/12/2026 10:32:41.530 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10361 card=4596-7384-9108-3178 amount=189.00 ms=446
+03/12/2026 10:35:03.789 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10233 card=4519-2485-2061-5929 amount=149.00 ms=476
+03/12/2026 10:42:39.017 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10012 card=4921-2176-6927-8392 amount=189.00 ms=826
+03/12/2026 10:50:13.935 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10005 card=4415-1092-9521-7697 amount=129.99 ms=559
+03/12/2026 10:54:29.593 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=5810
+03/12/2026 11:03:18.909 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10531 card=4677-1661-4530-4675 amount=149.00 ms=717
+03/12/2026 11:05:26.093 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 11:07:42.250 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 11:11:47.681 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10370 card=4564-3155-8828-9249 amount=79.99 ms=170
+03/12/2026 11:13:12.308 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10228 card=4402-2950-6990-4466 amount=79.99 ms=834
+03/12/2026 11:27:38.852 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 11:39:12.710 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10206 card=4151-7163-8528-4004 amount=79.99 ms=861
+03/12/2026 11:42:16.347 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 11:57:03.385 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10420 card=4261-5838-4693-9858 amount=79.99 ms=807
+03/12/2026 11:59:24.713 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10162 card=4568-5056-2329-2668 amount=24.50 ms=687
+03/12/2026 12:01:01.931 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 12:13:37.720 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10174 card=4387-4327-9573-4943 amount=24.50 ms=778
+03/12/2026 12:15:46.381 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10263 card=4338-8501-4778-7258 amount=24.50 ms=433
+03/12/2026 12:16:12.864 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10399 card=4667-7776-7524-8764 amount=149.00 ms=332
+03/12/2026 12:25:06.563 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10508 card=4613-6961-4992-5134 amount=79.99 ms=484
+03/12/2026 12:25:18.207 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10219 card=4279-3525-9400-4942 amount=79.99 ms=673
+03/12/2026 12:32:05.606 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10446 card=4729-3587-4404-1887 amount=24.50 ms=796
+03/12/2026 12:43:49.152 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 12:50:00.758 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 12:58:09.095 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2746
+03/12/2026 13:10:54.594 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10443 card=4736-8759-9396-1157 amount=129.99 ms=577
+03/12/2026 13:12:45.382 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 13:20:18.784 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 13:22:06.096 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=4474
+03/12/2026 13:26:11.536 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 13:42:08.513 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4331
+03/12/2026 13:49:28.209 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 13:57:46.955 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 13:59:27.190 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10499 card=4623-4204-1525-9291 amount=149.00 ms=774
+03/12/2026 13:59:59.789 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10250 card=4562-9224-8588-3563 amount=79.99 ms=530
+03/12/2026 14:01:12.365 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10511 card=4338-3517-2881-1592 amount=24.50 ms=363
+03/12/2026 14:23:05.193 ERROR [pay-worker-4] c.t.pay.PaymentService - charge failed order=ORD-10042
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+03/12/2026 14:29:09.418 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10040 card=4911-2687-8002-1237 amount=79.99 ms=244
+03/12/2026 14:52:13.038 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=3742
+03/12/2026 14:54:34.033 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10389 card=4821-3744-1296-2906 amount=79.99 ms=589
+03/12/2026 14:55:57.248 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10020 card=4221-7038-4214-8350 amount=149.00 ms=628
+03/12/2026 15:10:17.266 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 15:21:48.646 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2201
+03/12/2026 15:23:28.238 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10365 card=4154-8939-5701-8409 amount=149.00 ms=426
+03/12/2026 15:25:13.338 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10320
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+03/12/2026 15:32:01.298 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10452 card=4113-4969-4569-3459 amount=149.00 ms=727
+03/12/2026 15:33:14.374 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10464 card=4561-4170-6603-4142 amount=129.99 ms=324
+03/12/2026 15:34:23.647 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 15:35:54.210 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10321 card=4654-2249-2047-1858 amount=189.00 ms=881
+03/12/2026 15:49:32.062 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10013
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+03/12/2026 15:51:46.784 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10088 card=4625-9403-2625-7603 amount=129.99 ms=834
+03/12/2026 15:58:29.764 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10237 card=4906-6108-1798-1996 amount=189.00 ms=657
+03/12/2026 16:00:09.964 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10339 card=4516-6029-5890-5760 amount=149.00 ms=777
+03/12/2026 16:02:33.063 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10553 card=4438-5493-8528-7217 amount=129.99 ms=740
+03/12/2026 16:05:15.690 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10241 card=4821-1077-6256-1200 amount=129.99 ms=514
+03/12/2026 16:11:56.418 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10337 card=4623-4703-5260-4785 amount=149.00 ms=653
+03/12/2026 16:23:33.640 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10443 card=4765-7387-4020-5749 amount=79.99 ms=880
+03/12/2026 16:38:50.161 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 16:57:26.449 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10279 card=4961-8350-9511-7367 amount=189.00 ms=741
+03/12/2026 17:01:58.320 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:06:44.732 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:10:18.181 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:10:37.473 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10482 card=4808-2287-3883-4184 amount=79.99 ms=418
+03/12/2026 17:25:20.339 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:39:30.438 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10376
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+03/12/2026 17:40:45.644 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:43:01.097 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10459 card=4709-7361-5371-3360 amount=149.00 ms=541
+03/12/2026 17:46:42.853 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10409 card=4847-5186-5394-1105 amount=24.50 ms=271
+03/12/2026 17:50:16.636 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 17:51:14.812 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10583 card=4100-9466-5780-7691 amount=129.99 ms=204
+03/12/2026 17:51:57.283 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 17:57:52.835 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 18:07:19.387 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10505 card=4798-2512-1231-3590 amount=129.99 ms=610
+03/12/2026 18:10:19.424 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10348 card=4306-4650-3657-3533 amount=79.99 ms=864
+03/12/2026 18:19:47.687 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10296 card=4437-2710-4645-5718 amount=129.99 ms=186
+03/12/2026 18:29:44.978 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 18:30:36.248 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 18:40:55.443 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 18:43:44.928 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10143 card=4484-4654-9128-9847 amount=129.99 ms=188
+03/12/2026 18:43:54.062 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10259 card=4335-4285-1801-6045 amount=149.00 ms=898
+03/12/2026 18:45:35.301 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 18:48:11.583 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10432 card=4145-4558-7031-1307 amount=149.00 ms=846
+03/12/2026 19:01:43.362 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 19:09:31.498 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10051 card=4529-8178-3825-4129 amount=129.99 ms=649
+03/12/2026 19:19:49.999 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 19:38:22.766 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+03/12/2026 19:40:56.815 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10368 card=4577-6719-9889-8008 amount=24.50 ms=730
+03/12/2026 19:42:42.083 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10375
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+03/12/2026 19:50:34.351 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=4975
+03/12/2026 19:57:20.833 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10048
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+03/12/2026 20:08:39.419 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10333 card=4341-3272-4205-3397 amount=189.00 ms=480
+03/12/2026 20:12:47.647 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10450 card=4658-2350-1826-9014 amount=24.50 ms=494
+03/12/2026 20:13:21.654 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10114 card=4597-8591-2277-7437 amount=189.00 ms=454
+03/12/2026 20:19:16.021 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10023 card=4857-3347-6814-4661 amount=24.50 ms=829
+03/12/2026 20:22:35.670 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 20:38:43.278 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10428 card=4171-3872-3542-4456 amount=79.99 ms=280
+03/12/2026 20:41:42.607 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10328 card=4483-9138-3863-5017 amount=149.00 ms=761
+03/12/2026 20:43:56.268 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 21:05:24.087 WARN  [pay-worker-4] c.t.pay.PaymentService - slow gateway response ms=2829
+03/12/2026 21:13:15.133 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10355 card=4469-8282-2873-7558 amount=129.99 ms=414
+03/12/2026 21:29:51.136 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=3049
+03/12/2026 21:36:08.734 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10438 card=4267-7573-4727-6762 amount=24.50 ms=508
+03/12/2026 21:54:15.691 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=5627
+03/12/2026 21:59:12.397 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10286 card=4155-4317-3351-9547 amount=79.99 ms=378
+03/12/2026 22:42:51.747 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10067 card=4247-9095-9685-9863 amount=79.99 ms=454
+03/12/2026 22:43:48.609 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+03/12/2026 22:51:09.104 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10564 card=4418-1553-5241-8732 amount=129.99 ms=222
+03/12/2026 22:56:59.547 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10014 card=4928-6521-9747-3240 amount=189.00 ms=190
+03/12/2026 23:11:19.250 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10203 card=4193-3251-9304-8611 amount=189.00 ms=697
+03/12/2026 23:18:18.309 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+03/12/2026 23:24:19.100 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=3492
+03/12/2026 23:37:54.444 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 00:03:01.200 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4173
+04/12/2026 00:24:10.516 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10040 card=4981-7149-2512-6828 amount=79.99 ms=381
+04/12/2026 01:27:35.619 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10486 card=4293-2190-6039-3438 amount=189.00 ms=507
+04/12/2026 02:52:23.814 ERROR [pay-worker-4] c.t.pay.PaymentService - charge failed order=ORD-10135
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+04/12/2026 03:34:26.853 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10550 card=4330-3154-2980-6257 amount=24.50 ms=851
+04/12/2026 04:27:05.952 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10539 card=4171-6209-1980-1198 amount=189.00 ms=615
+04/12/2026 05:01:49.771 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=5983
+04/12/2026 06:07:47.243 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=5243
+04/12/2026 06:52:16.315 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 06:53:43.890 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2416
+04/12/2026 07:04:50.810 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10289 card=4219-3354-6837-5459 amount=149.00 ms=736
+04/12/2026 07:15:17.364 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10096 card=4191-6156-7382-5544 amount=129.99 ms=540
+04/12/2026 07:17:06.537 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10502 card=4931-8839-9261-3200 amount=129.99 ms=641
+04/12/2026 07:48:22.579 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 08:14:03.479 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 08:15:09.286 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=5364
+04/12/2026 08:15:31.873 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 08:16:05.452 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10127 card=4781-1045-1861-5648 amount=189.00 ms=900
+04/12/2026 08:20:18.220 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 08:42:43.321 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10252 card=4535-8195-6830-1643 amount=149.00 ms=414
+04/12/2026 08:43:37.198 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10001 card=4681-7802-4419-2348 amount=129.99 ms=899
+04/12/2026 08:51:39.528 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 08:57:41.231 ERROR [pay-worker-6] c.t.pay.PaymentService - charge failed order=ORD-10433
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+04/12/2026 09:04:55.787 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10203 card=4269-9034-7495-1709 amount=149.00 ms=482
+04/12/2026 09:07:30.731 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10539 card=4471-6276-4428-4450 amount=149.00 ms=303
+04/12/2026 09:09:40.284 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 09:18:14.759 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10079 card=4890-8736-5755-2544 amount=189.00 ms=466
+04/12/2026 09:53:25.236 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10274 card=4606-5876-8254-7068 amount=24.50 ms=405
+04/12/2026 10:01:12.789 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=4666
+04/12/2026 10:11:44.908 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10195
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+04/12/2026 10:22:24.182 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 10:23:52.685 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10053 card=4230-3151-2229-3244 amount=189.00 ms=532
+04/12/2026 10:36:37.677 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10498 card=4210-7663-1742-8005 amount=149.00 ms=324
+04/12/2026 10:38:09.034 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 10:40:41.420 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10242 card=4788-3871-7909-8159 amount=79.99 ms=594
+04/12/2026 10:59:30.933 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10207 card=4157-2413-9085-2104 amount=24.50 ms=892
+04/12/2026 11:00:21.423 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 11:03:04.298 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10125 card=4891-9468-1803-6139 amount=189.00 ms=412
+04/12/2026 11:09:46.967 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10204 card=4167-8033-9012-3306 amount=149.00 ms=654
+04/12/2026 11:13:53.382 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10186 card=4394-7014-5811-4560 amount=149.00 ms=883
+04/12/2026 11:16:40.426 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=5046
+04/12/2026 11:17:30.713 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=4691
+04/12/2026 11:25:52.782 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10327 card=4709-3831-2441-4292 amount=189.00 ms=432
+04/12/2026 11:27:36.997 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10370 card=4784-1980-7432-8096 amount=24.50 ms=520
+04/12/2026 11:33:46.941 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 11:35:23.364 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10493 card=4318-3049-3571-4525 amount=189.00 ms=856
+04/12/2026 11:37:18.960 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10248 card=4673-2079-3575-2316 amount=189.00 ms=761
+04/12/2026 11:46:10.448 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10584 card=4985-4763-4129-9524 amount=189.00 ms=230
+04/12/2026 11:46:59.487 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10421 card=4257-6698-1289-1016 amount=79.99 ms=804
+04/12/2026 11:48:18.134 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10018 card=4190-5966-2641-8930 amount=189.00 ms=653
+04/12/2026 11:55:25.646 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10353 card=4358-3234-3221-8279 amount=189.00 ms=834
+04/12/2026 12:02:34.122 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10324 card=4353-8608-9718-6428 amount=149.00 ms=876
+04/12/2026 12:12:09.829 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10213 card=4765-5646-3725-7482 amount=129.99 ms=257
+04/12/2026 12:12:11.377 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2614
+04/12/2026 12:14:56.506 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10135 card=4199-3668-9735-1742 amount=79.99 ms=534
+04/12/2026 12:17:57.365 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 12:19:26.023 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4306
+04/12/2026 12:26:03.747 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10147 card=4261-2801-3404-2173 amount=24.50 ms=877
+04/12/2026 12:28:05.407 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10460 card=4550-2747-6754-9560 amount=129.99 ms=675
+04/12/2026 12:31:07.733 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10155 card=4796-3817-4996-6390 amount=149.00 ms=449
+04/12/2026 12:34:10.769 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10218 card=4946-1199-4459-5930 amount=79.99 ms=611
+04/12/2026 12:35:44.854 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10485 card=4631-5132-8511-3495 amount=79.99 ms=644
+04/12/2026 12:37:07.365 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 12:40:41.549 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 12:43:42.206 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 12:46:55.160 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10492 card=4940-9791-9217-8911 amount=24.50 ms=746
+04/12/2026 12:51:53.533 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10070 card=4286-2158-3768-2270 amount=189.00 ms=732
+04/12/2026 12:52:38.292 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10516 card=4377-2567-6872-5016 amount=149.00 ms=600
+04/12/2026 12:53:55.057 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10228 card=4603-2825-3579-3539 amount=79.99 ms=334
+04/12/2026 13:00:12.443 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10347 card=4673-6109-6126-4059 amount=129.99 ms=774
+04/12/2026 13:06:30.970 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10013 card=4622-8605-4973-1121 amount=79.99 ms=836
+04/12/2026 13:07:29.738 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10030 card=4510-7496-3018-9239 amount=24.50 ms=371
+04/12/2026 13:08:00.825 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10006 card=4736-9537-3164-4836 amount=129.99 ms=360
+04/12/2026 13:21:36.522 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10155 card=4824-9687-1753-3186 amount=129.99 ms=602
+04/12/2026 13:22:51.633 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=5311
+04/12/2026 13:24:01.430 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10240 card=4461-6494-9193-6543 amount=189.00 ms=753
+04/12/2026 13:40:13.166 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 13:42:00.901 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10092 card=4261-7992-1959-3198 amount=129.99 ms=463
+04/12/2026 13:45:30.267 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 13:45:55.150 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10178 card=4264-5463-5249-2944 amount=129.99 ms=194
+04/12/2026 13:50:57.645 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10364 card=4611-5434-8445-9649 amount=149.00 ms=805
+04/12/2026 14:14:53.998 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 14:15:04.377 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 14:23:03.502 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10094
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+04/12/2026 14:25:57.125 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10024
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+04/12/2026 14:32:22.806 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 14:32:52.647 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 14:49:34.127 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 14:53:44.278 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 14:55:01.594 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 14:55:17.116 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 15:05:18.823 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 15:06:48.277 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10094 card=4169-2797-1027-8832 amount=189.00 ms=763
+04/12/2026 15:10:18.488 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10562 card=4846-6925-3077-2151 amount=149.00 ms=369
+04/12/2026 15:11:40.362 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 15:11:44.150 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10169 card=4551-5270-2907-9984 amount=189.00 ms=608
+04/12/2026 15:12:33.370 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2220
+04/12/2026 15:13:05.496 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10516 card=4759-4374-3215-6568 amount=24.50 ms=776
+04/12/2026 15:17:18.559 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 15:23:51.650 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=3537
+04/12/2026 15:26:17.505 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 15:27:52.125 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10307 card=4164-5493-2242-6671 amount=129.99 ms=816
+04/12/2026 15:31:40.024 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 15:32:20.627 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10472 card=4339-5945-9345-1449 amount=149.00 ms=231
+04/12/2026 15:38:45.067 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10300
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+04/12/2026 15:45:06.993 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 15:57:15.739 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 16:06:15.919 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10388 card=4712-1965-3076-1585 amount=24.50 ms=336
+04/12/2026 16:16:08.009 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2705
+04/12/2026 16:27:07.031 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 16:38:29.327 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10586 card=4193-5660-2025-9412 amount=79.99 ms=709
+04/12/2026 16:39:30.288 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10102 card=4881-7507-2441-7276 amount=129.99 ms=583
+04/12/2026 16:41:21.976 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10428
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+04/12/2026 16:53:34.110 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10277 card=4501-5429-7544-4426 amount=24.50 ms=422
+04/12/2026 16:59:52.639 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10071 card=4855-6895-3578-9444 amount=129.99 ms=635
+04/12/2026 17:04:52.729 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=5687
+04/12/2026 17:05:27.125 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10524 card=4511-9306-2380-1739 amount=189.00 ms=380
+04/12/2026 17:06:18.705 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10059 card=4693-3011-6622-8208 amount=24.50 ms=242
+04/12/2026 17:10:16.612 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 17:13:53.402 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10025 card=4627-8104-4569-4605 amount=79.99 ms=235
+04/12/2026 17:15:00.470 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10313 card=4859-4185-6758-1373 amount=24.50 ms=219
+04/12/2026 17:17:51.168 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 17:20:31.827 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 17:21:09.366 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 17:27:27.460 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10416 card=4555-9275-9549-1515 amount=129.99 ms=218
+04/12/2026 18:10:01.678 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 18:14:04.035 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 18:17:08.126 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10326 card=4628-3298-8156-3501 amount=129.99 ms=768
+04/12/2026 18:28:18.529 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=3345
+04/12/2026 18:34:47.715 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10298 card=4803-6063-3372-7598 amount=24.50 ms=532
+04/12/2026 18:38:26.995 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10330 card=4545-1926-1699-2511 amount=79.99 ms=264
+04/12/2026 18:39:54.713 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10340 card=4337-1552-8636-8530 amount=189.00 ms=791
+04/12/2026 18:41:48.871 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10404 card=4396-1802-4224-8817 amount=24.50 ms=829
+04/12/2026 18:44:57.379 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 18:48:11.510 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=4842
+04/12/2026 19:01:13.589 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 19:01:22.574 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10151 card=4765-9895-7145-3348 amount=79.99 ms=229
+04/12/2026 19:09:30.899 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 19:21:09.685 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10239 card=4328-9202-4722-1761 amount=149.00 ms=798
+04/12/2026 19:34:24.345 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10509 card=4868-5640-3835-1088 amount=149.00 ms=801
+04/12/2026 19:42:26.968 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 19:44:04.059 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=2713
+04/12/2026 19:45:07.415 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10214 card=4782-7493-9594-4816 amount=149.00 ms=752
+04/12/2026 20:02:31.518 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10006 card=4487-9317-1840-7744 amount=149.00 ms=841
+04/12/2026 20:05:22.765 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10222 card=4160-1819-7351-7366 amount=149.00 ms=462
+04/12/2026 20:30:13.979 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 20:34:11.473 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10422 card=4828-6283-4342-8789 amount=79.99 ms=600
+04/12/2026 21:06:33.400 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=3657
+04/12/2026 21:21:47.562 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 21:23:05.887 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10352 card=4984-4778-1329-4527 amount=129.99 ms=607
+04/12/2026 21:34:06.589 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10239 card=4590-1705-6379-1749 amount=79.99 ms=824
+04/12/2026 21:38:39.470 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 21:41:49.656 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 21:44:05.815 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4244
+04/12/2026 21:47:02.272 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10062 card=4581-7121-3976-6620 amount=189.00 ms=582
+04/12/2026 21:53:28.706 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+04/12/2026 22:15:39.858 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+04/12/2026 22:22:20.899 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10452 card=4583-8235-3053-4327 amount=24.50 ms=470
+04/12/2026 22:38:48.379 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10275 card=4346-2820-8373-3028 amount=129.99 ms=637
+04/12/2026 22:58:43.403 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10563 card=4312-3522-7585-6973 amount=189.00 ms=206
+04/12/2026 23:01:19.729 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=2926
+04/12/2026 23:13:37.916 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+04/12/2026 23:30:11.777 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10317 card=4677-2879-8109-4185 amount=149.00 ms=715
+05/12/2026 01:39:00.908 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10581
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 02:11:19.268 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 04:28:24.022 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10599 card=4423-7563-9922-2223 amount=149.00 ms=797
+05/12/2026 04:35:19.835 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 05:48:00.960 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=4753
+05/12/2026 06:13:48.977 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10191 card=4734-6208-9938-9544 amount=24.50 ms=848
+05/12/2026 06:27:36.977 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=2659
+05/12/2026 06:28:41.438 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=5592
+05/12/2026 06:38:26.969 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 06:51:30.906 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10264 card=4316-8371-4968-8737 amount=24.50 ms=354
+05/12/2026 06:51:38.264 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 07:03:22.137 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10277 card=4212-8516-7698-1437 amount=189.00 ms=424
+05/12/2026 07:23:08.073 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10196 card=4789-7939-2466-2787 amount=189.00 ms=696
+05/12/2026 07:36:45.013 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10033 card=4524-8077-8676-3723 amount=149.00 ms=375
+05/12/2026 07:37:03.497 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 07:48:46.874 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 07:57:05.814 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10509 card=4726-9381-1725-6666 amount=79.99 ms=878
+05/12/2026 08:04:26.587 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10195 card=4865-5056-4166-3547 amount=24.50 ms=723
+05/12/2026 08:06:22.025 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 08:30:58.167 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10209 card=4918-9280-8181-9963 amount=149.00 ms=384
+05/12/2026 08:43:43.098 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=4000
+05/12/2026 08:43:58.798 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10249 card=4958-1951-6451-7611 amount=24.50 ms=218
+05/12/2026 08:48:22.750 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 08:53:40.134 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10181 card=4147-9234-2912-4749 amount=129.99 ms=833
+05/12/2026 08:54:01.943 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10189 card=4136-3641-5943-4806 amount=79.99 ms=322
+05/12/2026 08:58:50.228 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10590 card=4684-1856-7362-8481 amount=149.00 ms=440
+05/12/2026 09:07:28.385 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 09:19:02.802 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 09:22:05.219 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 09:34:08.972 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10506 card=4564-2047-9139-8790 amount=129.99 ms=514
+05/12/2026 09:34:50.506 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 09:38:51.765 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10536 card=4650-9515-7578-2428 amount=189.00 ms=643
+05/12/2026 09:43:29.576 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10177 card=4458-2345-4396-1817 amount=149.00 ms=239
+05/12/2026 09:44:40.351 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=3741
+05/12/2026 09:45:58.947 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10560 card=4628-7499-4641-4300 amount=149.00 ms=260
+05/12/2026 09:57:41.415 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10056 card=4394-2987-7138-1066 amount=149.00 ms=260
+05/12/2026 10:03:43.956 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10596 card=4317-6093-1723-6050 amount=149.00 ms=736
+05/12/2026 10:05:45.137 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10510 card=4574-2241-8566-2390 amount=149.00 ms=452
+05/12/2026 10:13:21.074 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10559 card=4377-6609-5665-6353 amount=149.00 ms=527
+05/12/2026 10:19:46.812 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 10:21:24.956 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10262 card=4626-8625-9247-2843 amount=149.00 ms=202
+05/12/2026 10:39:32.050 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10383 card=4763-5991-9267-6606 amount=24.50 ms=803
+05/12/2026 10:44:47.994 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 10:44:55.249 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 10:46:44.066 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10032 card=4565-2773-3021-9604 amount=149.00 ms=667
+05/12/2026 10:58:08.208 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 11:00:41.746 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 11:01:14.450 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10258
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 11:14:45.414 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10372 card=4652-9913-4372-9840 amount=149.00 ms=702
+05/12/2026 11:16:35.800 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4046
+05/12/2026 11:20:48.358 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 11:21:10.854 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10203 card=4468-5167-9724-3286 amount=189.00 ms=679
+05/12/2026 11:21:26.858 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 11:24:03.908 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 11:25:01.263 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 11:32:58.627 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10266 card=4250-5099-9385-2015 amount=79.99 ms=887
+05/12/2026 11:33:41.593 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10265 card=4738-9822-1858-8488 amount=24.50 ms=346
+05/12/2026 11:36:05.569 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10272
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+05/12/2026 11:53:08.283 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10326
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 11:53:12.169 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10358 card=4192-9797-2629-7204 amount=79.99 ms=864
+05/12/2026 11:54:16.068 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2915
+05/12/2026 12:03:35.247 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10119 card=4460-1432-4061-5408 amount=79.99 ms=267
+05/12/2026 12:21:17.230 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 12:21:24.989 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 12:24:47.547 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 12:27:29.224 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10123 card=4144-7325-6048-2469 amount=189.00 ms=503
+05/12/2026 12:39:55.538 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10101 card=4231-5303-6745-2293 amount=149.00 ms=532
+05/12/2026 13:04:38.470 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 13:25:23.274 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10057 card=4773-2599-9924-9210 amount=149.00 ms=554
+05/12/2026 13:32:17.032 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 13:34:11.124 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 13:48:00.416 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10271 card=4870-4588-8291-8307 amount=129.99 ms=393
+05/12/2026 13:48:11.415 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 13:51:08.762 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10119 card=4938-2744-9731-3626 amount=24.50 ms=455
+05/12/2026 13:51:39.081 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 14:02:44.667 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 14:08:07.752 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4042
+05/12/2026 14:11:53.478 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10375 card=4557-9505-7498-4359 amount=129.99 ms=169
+05/12/2026 14:15:59.780 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 14:20:24.873 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10253 card=4509-2563-3034-6585 amount=129.99 ms=686
+05/12/2026 14:27:09.094 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10141 card=4834-8540-5991-1292 amount=189.00 ms=609
+05/12/2026 14:29:32.088 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10168 card=4888-9739-1541-4779 amount=79.99 ms=325
+05/12/2026 14:34:48.438 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 14:47:38.198 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10373
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 14:52:31.968 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 15:04:28.906 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 15:11:10.086 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=2220
+05/12/2026 15:14:58.074 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 15:25:14.990 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10522 card=4570-2129-3785-4260 amount=79.99 ms=311
+05/12/2026 15:27:35.896 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10540 card=4539-1993-7631-9638 amount=79.99 ms=723
+05/12/2026 15:49:56.525 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10553 card=4216-6170-2266-8264 amount=24.50 ms=190
+05/12/2026 15:55:39.081 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4637
+05/12/2026 16:14:05.450 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10128 card=4160-3380-1974-7917 amount=79.99 ms=532
+05/12/2026 16:16:11.582 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10083 card=4522-5605-6088-3827 amount=129.99 ms=712
+05/12/2026 16:22:07.694 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10173 card=4706-4496-9035-2610 amount=24.50 ms=189
+05/12/2026 16:31:06.376 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 16:33:33.233 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 16:36:55.206 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10117
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 16:37:50.336 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 16:39:11.287 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 16:47:09.371 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10077 card=4200-5938-7228-8331 amount=24.50 ms=504
+05/12/2026 16:50:52.379 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10085 card=4423-7439-4226-9121 amount=24.50 ms=583
+05/12/2026 16:51:52.573 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 16:54:44.191 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10340 card=4351-4545-6891-6266 amount=129.99 ms=391
+05/12/2026 17:00:58.350 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10476 card=4818-4939-8696-3756 amount=189.00 ms=335
+05/12/2026 17:05:05.580 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 17:12:05.341 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10439 card=4101-7906-2280-8106 amount=79.99 ms=842
+05/12/2026 17:16:28.500 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 17:29:24.521 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 17:32:36.849 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10472 card=4745-2782-3580-1824 amount=24.50 ms=327
+05/12/2026 17:35:36.201 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10456 card=4611-3077-7111-3972 amount=24.50 ms=738
+05/12/2026 17:49:27.508 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10554 card=4235-3403-7898-4222 amount=79.99 ms=772
+05/12/2026 18:01:55.791 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10057 card=4264-2241-2723-3152 amount=24.50 ms=378
+05/12/2026 18:03:59.712 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10516 card=4354-5552-4378-6565 amount=79.99 ms=158
+05/12/2026 18:09:46.013 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10298 card=4259-3100-5908-7257 amount=129.99 ms=319
+05/12/2026 18:10:43.439 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 18:42:16.192 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10347 card=4923-2969-4056-1149 amount=24.50 ms=780
+05/12/2026 18:51:03.418 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10573 card=4861-8824-6972-2936 amount=149.00 ms=452
+05/12/2026 18:51:54.023 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 18:53:05.606 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 18:54:57.767 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10576 card=4658-5754-7143-3335 amount=79.99 ms=516
+05/12/2026 19:01:42.607 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 19:08:41.014 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=3292
+05/12/2026 19:11:00.996 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 19:12:11.700 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10006 card=4733-4762-3726-2208 amount=24.50 ms=291
+05/12/2026 19:14:11.083 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+05/12/2026 19:16:43.414 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10035 card=4738-9584-8387-3564 amount=189.00 ms=825
+05/12/2026 19:17:11.164 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10091
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 19:25:20.074 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=5265
+05/12/2026 19:44:13.180 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10263 card=4977-3452-2586-1817 amount=79.99 ms=872
+05/12/2026 19:48:48.488 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4107
+05/12/2026 19:53:36.171 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10357 card=4824-9076-1626-8525 amount=149.00 ms=837
+05/12/2026 19:56:30.021 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10563 card=4355-8114-6851-2233 amount=79.99 ms=705
+05/12/2026 20:00:31.816 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10527 card=4571-8400-3200-8407 amount=149.00 ms=204
+05/12/2026 20:16:03.319 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2402
+05/12/2026 20:16:57.758 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 20:22:40.608 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10507 card=4169-8363-1397-5401 amount=129.99 ms=848
+05/12/2026 20:29:50.327 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10072
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+05/12/2026 20:37:10.966 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=3185
+05/12/2026 20:43:52.134 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 21:04:03.406 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10348 card=4141-9327-8387-1017 amount=189.00 ms=468
+05/12/2026 21:08:32.547 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+05/12/2026 21:59:38.541 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+05/12/2026 22:31:40.891 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=5450
+05/12/2026 22:55:07.481 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10248 card=4750-6240-5077-2177 amount=79.99 ms=417
+05/12/2026 23:08:58.127 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10200 card=4464-2101-3874-4563 amount=79.99 ms=590
+05/12/2026 23:14:21.932 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10527 card=4785-4004-7198-7409 amount=24.50 ms=622
+05/12/2026 23:17:07.055 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10398 card=4635-5737-2263-5063 amount=129.99 ms=165
+05/12/2026 23:46:16.437 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10310 card=4543-6799-2456-6084 amount=129.99 ms=637
+06/12/2026 00:11:50.978 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 02:15:17.877 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10117 card=4298-8167-2264-5826 amount=149.00 ms=304
+06/12/2026 04:26:48.380 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10255
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+06/12/2026 04:32:17.780 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 05:14:11.250 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10010 card=4488-2235-7962-5346 amount=129.99 ms=588
+06/12/2026 05:50:52.608 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10308 card=4246-2498-1261-1857 amount=24.50 ms=183
+06/12/2026 05:54:36.597 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 06:02:27.986 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10084 card=4131-3352-8791-7035 amount=24.50 ms=233
+06/12/2026 06:03:21.568 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 06:06:23.779 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 07:09:57.502 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10224 card=4947-4279-9053-7203 amount=129.99 ms=520
+06/12/2026 07:21:03.850 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10125 card=4385-6602-3272-1001 amount=129.99 ms=171
+06/12/2026 07:34:02.435 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10563 card=4651-1618-7376-9303 amount=24.50 ms=831
+06/12/2026 07:48:49.764 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10016 card=4117-6349-1781-8059 amount=149.00 ms=380
+06/12/2026 07:56:10.642 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 07:57:19.939 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10332 card=4322-3756-7113-3042 amount=189.00 ms=583
+06/12/2026 08:05:20.438 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 08:06:08.120 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10370 card=4566-6173-7434-2929 amount=79.99 ms=220
+06/12/2026 08:12:52.016 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10210 card=4170-4871-6353-2550 amount=129.99 ms=362
+06/12/2026 08:15:19.928 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10573 card=4710-3595-9553-3334 amount=189.00 ms=396
+06/12/2026 08:27:33.109 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10175 card=4882-2577-8502-3761 amount=149.00 ms=636
+06/12/2026 08:50:06.155 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10422 card=4858-6606-7055-8667 amount=24.50 ms=298
+06/12/2026 08:53:30.816 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=2577
+06/12/2026 09:07:30.530 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4622
+06/12/2026 09:08:52.320 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10144 card=4683-5373-3882-1356 amount=189.00 ms=350
+06/12/2026 09:12:47.216 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10426 card=4907-5251-1142-5457 amount=189.00 ms=685
+06/12/2026 09:14:14.454 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10391 card=4385-9813-2847-9364 amount=189.00 ms=688
+06/12/2026 09:15:53.622 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 09:20:39.748 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 09:23:34.600 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10360 card=4961-5500-4286-9404 amount=189.00 ms=309
+06/12/2026 09:27:30.599 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 09:34:25.017 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 09:43:53.603 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10479 card=4915-6908-1485-4624 amount=189.00 ms=355
+06/12/2026 09:47:16.124 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10095
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+06/12/2026 09:57:03.011 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10207
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+06/12/2026 10:05:40.083 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10503 card=4231-3325-8664-4237 amount=24.50 ms=537
+06/12/2026 10:07:22.407 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 10:11:12.535 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 10:17:52.944 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10049 card=4956-5281-1198-9386 amount=149.00 ms=740
+06/12/2026 10:22:01.202 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10585
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+06/12/2026 10:22:45.836 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10328 card=4615-4605-6678-5272 amount=129.99 ms=438
+06/12/2026 10:25:20.734 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10282 card=4945-6751-6772-7170 amount=149.00 ms=435
+06/12/2026 10:27:15.172 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10048 card=4920-2035-4755-2714 amount=129.99 ms=321
+06/12/2026 10:28:40.855 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=5749
+06/12/2026 10:34:00.560 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10062 card=4982-5172-6547-2988 amount=24.50 ms=398
+06/12/2026 10:42:28.491 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10350 card=4856-1841-4580-8016 amount=189.00 ms=285
+06/12/2026 10:50:53.355 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 11:01:16.293 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 11:17:07.009 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10285 card=4528-1396-2666-6657 amount=129.99 ms=440
+06/12/2026 11:40:33.848 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10406 card=4889-9660-9672-8222 amount=24.50 ms=194
+06/12/2026 11:47:35.746 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10318 card=4897-9572-4864-3830 amount=24.50 ms=303
+06/12/2026 11:50:18.801 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10222 card=4278-6844-3846-9032 amount=189.00 ms=256
+06/12/2026 11:50:42.618 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 12:03:25.831 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10048 card=4809-3415-7248-7686 amount=79.99 ms=512
+06/12/2026 12:07:52.681 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 12:12:46.032 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10282 card=4451-2283-4216-1709 amount=149.00 ms=388
+06/12/2026 12:15:39.214 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 12:22:59.871 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 12:29:10.782 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10494 card=4584-7340-5361-7181 amount=24.50 ms=234
+06/12/2026 12:32:30.317 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10004 card=4999-3758-7119-2380 amount=149.00 ms=329
+06/12/2026 12:36:27.387 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 12:38:00.697 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10391 card=4978-4408-4843-1572 amount=149.00 ms=340
+06/12/2026 12:40:41.162 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10426 card=4138-4045-7992-3743 amount=149.00 ms=399
+06/12/2026 12:42:13.197 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=5747
+06/12/2026 12:44:56.154 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10454 card=4989-1395-2505-9921 amount=24.50 ms=488
+06/12/2026 12:49:09.923 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10026 card=4841-9242-1678-7756 amount=79.99 ms=331
+06/12/2026 12:51:50.598 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10254 card=4475-2579-1731-3252 amount=79.99 ms=280
+06/12/2026 13:14:21.618 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10289 card=4258-2963-4924-9878 amount=149.00 ms=899
+06/12/2026 13:26:18.548 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 13:32:43.238 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4768
+06/12/2026 13:40:56.506 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 13:52:11.607 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10383 card=4603-2789-4769-8714 amount=189.00 ms=383
+06/12/2026 13:56:44.405 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 13:58:54.165 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 14:03:34.312 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 14:03:53.332 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10254 card=4390-2408-8436-4934 amount=79.99 ms=380
+06/12/2026 14:12:47.971 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10453 card=4556-3888-1243-8067 amount=189.00 ms=585
+06/12/2026 14:17:19.738 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 14:18:00.861 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 14:19:35.617 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10277 card=4441-5370-9835-1157 amount=149.00 ms=408
+06/12/2026 14:31:12.784 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 14:34:49.966 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 14:35:40.140 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 14:39:47.337 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10491 card=4928-4840-2896-8719 amount=79.99 ms=449
+06/12/2026 15:11:13.186 ERROR [pay-worker-7] c.t.pay.PaymentService - charge failed order=ORD-10323
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+06/12/2026 15:18:54.237 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10033 card=4859-7945-8775-3712 amount=79.99 ms=748
+06/12/2026 15:34:18.262 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 15:35:30.249 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 15:37:32.259 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 15:41:03.733 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10026 card=4343-5087-8771-7645 amount=149.00 ms=751
+06/12/2026 15:47:53.760 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 15:50:30.997 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10344 card=4919-1094-5501-7815 amount=149.00 ms=175
+06/12/2026 15:58:39.261 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10549 card=4340-3022-3048-8851 amount=24.50 ms=180
+06/12/2026 15:59:02.111 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10234 card=4485-7904-7382-3047 amount=189.00 ms=177
+06/12/2026 16:03:16.941 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10024 card=4859-4118-7358-2101 amount=24.50 ms=666
+06/12/2026 16:17:08.824 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10460 card=4520-9600-8590-2850 amount=24.50 ms=746
+06/12/2026 16:23:13.994 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10431 card=4621-5319-7093-8682 amount=79.99 ms=692
+06/12/2026 16:23:50.316 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=5935
+06/12/2026 16:28:53.985 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 16:32:29.957 WARN  [pay-worker-8] c.t.pay.PaymentService - slow gateway response ms=4210
+06/12/2026 16:37:50.717 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 16:40:48.054 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2516
+06/12/2026 16:41:57.307 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10167 card=4412-8761-6568-3628 amount=79.99 ms=153
+06/12/2026 16:43:24.091 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=4612
+06/12/2026 16:43:31.264 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 16:44:02.560 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 17:04:37.727 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 17:14:14.661 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10183 card=4725-4962-9781-6187 amount=189.00 ms=690
+06/12/2026 17:15:28.641 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 17:16:34.880 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10325 card=4139-1299-6108-6984 amount=129.99 ms=699
+06/12/2026 17:20:30.661 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10161 card=4454-4043-2733-2880 amount=79.99 ms=167
+06/12/2026 17:34:14.930 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10537 card=4716-6308-5545-8612 amount=24.50 ms=875
+06/12/2026 17:37:41.637 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10056 card=4257-7120-2519-9870 amount=79.99 ms=467
+06/12/2026 17:42:05.960 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 17:42:41.077 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10561 card=4828-4400-7297-6584 amount=149.00 ms=333
+06/12/2026 17:42:44.743 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=3762
+06/12/2026 17:55:09.828 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10540 card=4528-9786-2482-5028 amount=129.99 ms=685
+06/12/2026 18:04:27.007 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=3630
+06/12/2026 18:07:05.777 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 18:13:11.239 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 18:14:29.590 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10511 card=4303-7476-8316-8717 amount=129.99 ms=196
+06/12/2026 18:17:57.139 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10488 card=4977-6180-6809-1965 amount=79.99 ms=329
+06/12/2026 18:29:09.361 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 18:35:36.265 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10251 card=4886-4118-4670-8525 amount=79.99 ms=199
+06/12/2026 18:36:42.189 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 18:45:53.426 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10043 card=4709-4099-1219-9997 amount=24.50 ms=502
+06/12/2026 19:02:50.745 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10465 card=4265-3455-1344-4007 amount=24.50 ms=493
+06/12/2026 19:03:00.339 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10358 card=4412-4584-6988-3063 amount=129.99 ms=264
+06/12/2026 19:09:14.830 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10063 card=4284-5083-4282-8468 amount=24.50 ms=749
+06/12/2026 19:21:21.968 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 19:40:30.279 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10243 card=4436-4740-2358-3105 amount=149.00 ms=852
+06/12/2026 19:43:53.887 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10497 card=4420-7276-8822-8635 amount=129.99 ms=830
+06/12/2026 19:49:58.817 WARN  [pay-worker-2] c.t.pay.PaymentService - slow gateway response ms=4170
+06/12/2026 19:56:22.182 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 19:56:48.422 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10338 card=4600-1242-6946-3614 amount=24.50 ms=354
+06/12/2026 19:56:57.553 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+06/12/2026 20:07:22.816 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10381 card=4705-9105-5649-6207 amount=24.50 ms=505
+06/12/2026 20:07:37.197 ERROR [pay-worker-8] c.t.pay.PaymentService - charge failed order=ORD-10500
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+06/12/2026 20:35:39.781 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10359 card=4597-6524-7370-6654 amount=79.99 ms=544
+06/12/2026 20:37:02.166 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10264 card=4613-7021-9632-8214 amount=79.99 ms=435
+06/12/2026 20:50:48.799 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10575 card=4900-7945-1452-6737 amount=79.99 ms=178
+06/12/2026 20:55:15.953 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 20:56:36.790 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=5284
+06/12/2026 21:06:56.447 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10298 card=4532-7551-3221-5502 amount=189.00 ms=250
+06/12/2026 21:47:12.932 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 21:50:29.259 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+06/12/2026 22:33:32.628 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10433 card=4482-8924-9056-8339 amount=189.00 ms=510
+06/12/2026 22:58:20.967 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+06/12/2026 23:35:35.086 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10287 card=4522-9068-2394-8673 amount=24.50 ms=573
+07/12/2026 01:20:22.530 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10170 card=4863-8955-6542-6412 amount=24.50 ms=588
+07/12/2026 01:59:48.356 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10040 card=4461-6650-9386-4881 amount=129.99 ms=358
+07/12/2026 02:18:24.448 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10367 card=4828-9308-3189-4506 amount=149.00 ms=671
+07/12/2026 02:35:42.866 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10009 card=4606-2946-8601-8819 amount=129.99 ms=422
+07/12/2026 04:14:20.813 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10455 card=4242-1772-3319-5895 amount=24.50 ms=405
+07/12/2026 05:27:49.647 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10244 card=4601-6489-4702-2099 amount=189.00 ms=632
+07/12/2026 06:27:38.395 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10221 card=4762-3887-5778-8525 amount=79.99 ms=688
+07/12/2026 06:34:16.998 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10333 card=4598-6610-9156-7242 amount=149.00 ms=280
+07/12/2026 06:42:59.296 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10397 card=4921-9061-6226-6562 amount=149.00 ms=787
+07/12/2026 06:43:44.084 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10068 card=4953-1306-9853-7510 amount=149.00 ms=881
+07/12/2026 06:58:18.746 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 07:12:26.446 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=4449
+07/12/2026 07:22:42.913 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10226 card=4793-4419-6102-6462 amount=24.50 ms=234
+07/12/2026 07:41:36.973 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 07:48:08.691 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10035 card=4646-7580-8575-2489 amount=129.99 ms=331
+07/12/2026 08:13:45.933 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10192 card=4373-1624-9090-3294 amount=79.99 ms=361
+07/12/2026 08:25:01.081 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10153 card=4229-6481-8511-7080 amount=189.00 ms=537
+07/12/2026 08:36:54.366 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 08:48:10.503 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 08:59:38.422 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10042 card=4661-9852-1677-3169 amount=189.00 ms=857
+07/12/2026 09:00:43.478 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10310 card=4135-2449-4749-2233 amount=129.99 ms=737
+07/12/2026 09:04:25.175 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10109 card=4348-8833-2682-3114 amount=189.00 ms=477
+07/12/2026 09:06:52.019 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=4513
+07/12/2026 09:20:11.660 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10009 card=4784-8373-1487-2628 amount=24.50 ms=561
+07/12/2026 09:20:58.320 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 09:22:03.876 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10367 card=4309-9284-3769-8254 amount=79.99 ms=180
+07/12/2026 09:31:23.725 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10017 card=4652-2170-8794-5622 amount=189.00 ms=320
+07/12/2026 09:41:37.745 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10458 card=4603-2708-7465-3741 amount=24.50 ms=587
+07/12/2026 09:52:59.911 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10415 card=4718-5182-5450-1819 amount=24.50 ms=896
+07/12/2026 10:01:01.951 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10527 card=4239-9725-4453-8359 amount=129.99 ms=182
+07/12/2026 10:19:47.436 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10304 card=4584-8359-9334-9789 amount=129.99 ms=786
+07/12/2026 10:22:21.532 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10043 card=4560-4358-7181-2250 amount=79.99 ms=509
+07/12/2026 10:27:18.118 ERROR [pay-worker-6] c.t.pay.PaymentService - charge failed order=ORD-10317
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 10:30:42.498 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10125
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+07/12/2026 10:38:48.712 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 10:42:21.280 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10468
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 10:46:53.520 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 10:49:21.057 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10328 card=4394-9593-6182-5970 amount=129.99 ms=320
+07/12/2026 10:52:45.374 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10513 card=4280-2946-7547-5813 amount=129.99 ms=419
+07/12/2026 10:52:59.066 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10092 card=4160-4956-8497-4197 amount=149.00 ms=305
+07/12/2026 11:13:33.682 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=3859
+07/12/2026 11:22:28.159 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 11:43:00.995 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10565 card=4334-2248-1539-8759 amount=189.00 ms=270
+07/12/2026 11:51:54.510 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10512 card=4805-6145-5939-5716 amount=24.50 ms=645
+07/12/2026 11:59:31.768 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 12:02:21.080 ERROR [pay-worker-1] c.t.pay.PaymentService - charge failed order=ORD-10399
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+07/12/2026 12:04:44.984 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 12:06:24.340 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10430 card=4266-8338-5169-8425 amount=129.99 ms=722
+07/12/2026 12:10:46.634 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10192 card=4990-2661-2464-3752 amount=149.00 ms=507
+07/12/2026 12:14:07.419 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10331 card=4746-1194-2790-1076 amount=24.50 ms=180
+07/12/2026 12:20:24.564 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 12:20:40.751 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 12:25:06.374 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 12:29:42.905 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10547 card=4734-6269-3632-7925 amount=79.99 ms=876
+07/12/2026 12:40:51.845 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10256 card=4343-7522-9730-2499 amount=24.50 ms=483
+07/12/2026 12:41:32.931 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 12:52:39.686 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10330 card=4431-1393-5785-9531 amount=24.50 ms=184
+07/12/2026 12:53:13.783 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 12:58:47.226 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 13:11:10.212 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 13:25:05.880 ERROR [pay-worker-7] c.t.pay.PaymentService - charge failed order=ORD-10567
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 13:25:53.847 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10176 card=4836-8775-9452-6819 amount=79.99 ms=588
+07/12/2026 13:42:11.901 WARN  [pay-worker-3] c.t.pay.PaymentService - slow gateway response ms=3750
+07/12/2026 13:47:45.246 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=3086
+07/12/2026 13:52:35.121 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 13:52:54.531 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 13:57:33.581 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2486
+07/12/2026 14:15:26.014 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 14:19:38.157 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 14:20:45.475 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 14:25:53.753 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10001 card=4412-6719-2651-7923 amount=129.99 ms=805
+07/12/2026 14:28:55.076 WARN  [pay-worker-1] c.t.pay.PaymentService - slow gateway response ms=2985
+07/12/2026 14:40:52.552 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10459 card=4547-9002-3733-5848 amount=129.99 ms=615
+07/12/2026 14:42:05.957 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10074 card=4635-1260-6383-3653 amount=24.50 ms=426
+07/12/2026 14:48:12.121 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 14:53:13.127 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 15:07:46.307 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10515 card=4671-8961-8891-9869 amount=79.99 ms=644
+07/12/2026 15:23:03.936 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10173 card=4228-6735-5301-7446 amount=149.00 ms=756
+07/12/2026 15:23:20.349 ERROR [pay-worker-2] c.t.pay.PaymentService - charge failed order=ORD-10163
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 15:25:57.583 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10296
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 15:36:46.493 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 15:41:46.723 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10127 card=4920-8075-7400-7088 amount=189.00 ms=322
+07/12/2026 15:44:56.847 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10029 card=4942-3435-7348-9666 amount=189.00 ms=424
+07/12/2026 15:48:20.295 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10164 card=4914-9567-7054-3081 amount=79.99 ms=385
+07/12/2026 15:48:25.806 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10434 card=4355-9236-1497-1592 amount=149.00 ms=232
+07/12/2026 15:55:23.303 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10012 card=4950-6701-2508-5910 amount=24.50 ms=512
+07/12/2026 16:07:14.584 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10380 card=4745-1577-9281-2553 amount=189.00 ms=449
+07/12/2026 16:35:50.245 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10424 card=4678-2255-3518-6171 amount=79.99 ms=823
+07/12/2026 16:55:55.513 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10001 card=4317-8965-2004-5888 amount=189.00 ms=340
+07/12/2026 17:07:52.338 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10009 card=4392-7226-4833-9858 amount=149.00 ms=772
+07/12/2026 17:21:31.559 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=4605
+07/12/2026 17:38:38.839 DEBUG [pay-worker-3] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 18:04:18.384 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10408 card=4367-8721-3530-8320 amount=149.00 ms=300
+07/12/2026 18:09:35.652 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10415 card=4498-9085-7651-3129 amount=79.99 ms=886
+07/12/2026 18:29:08.650 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10183 card=4640-8312-6189-1561 amount=79.99 ms=393
+07/12/2026 18:32:50.179 DEBUG [pay-worker-1] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 18:34:56.781 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 18:42:50.787 WARN  [pay-worker-7] c.t.pay.PaymentService - slow gateway response ms=2295
+07/12/2026 18:58:31.726 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 19:03:13.556 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 19:15:01.745 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10565 card=4829-1022-9854-1770 amount=149.00 ms=766
+07/12/2026 19:15:04.285 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 19:22:39.443 INFO  [pay-worker-2] c.t.pay.PaymentService - charge ok order=ORD-10005 card=4120-1213-2920-8689 amount=79.99 ms=429
+07/12/2026 19:27:48.825 DEBUG [pay-worker-5] c.t.pay.Router - routing request to gateway node gw2
+07/12/2026 19:28:20.170 DEBUG [pay-worker-7] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 19:29:43.446 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10499 card=4374-4731-9952-4856 amount=129.99 ms=885
+07/12/2026 19:33:19.254 ERROR [pay-worker-5] c.t.pay.PaymentService - charge failed order=ORD-10037
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 19:45:57.819 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=2667
+07/12/2026 19:47:31.176 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10051 card=4564-6409-6788-7364 amount=24.50 ms=535
+07/12/2026 20:05:21.995 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10401 card=4298-5773-9523-5919 amount=24.50 ms=724
+07/12/2026 20:06:50.177 ERROR [pay-worker-3] c.t.pay.PaymentService - charge failed order=ORD-10542
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+Caused by: java.io.IOException: connection reset by peer
+07/12/2026 20:12:47.518 INFO  [pay-worker-7] c.t.pay.PaymentService - charge ok order=ORD-10471 card=4290-8822-3355-6361 amount=149.00 ms=478
+07/12/2026 20:18:05.572 INFO  [pay-worker-4] c.t.pay.PaymentService - charge ok order=ORD-10356 card=4227-9539-8004-5495 amount=79.99 ms=556
+07/12/2026 20:27:42.112 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10140 card=4827-6005-2029-1967 amount=149.00 ms=470
+07/12/2026 20:52:03.205 INFO  [pay-worker-1] c.t.pay.PaymentService - charge ok order=ORD-10052 card=4502-9635-9767-8374 amount=189.00 ms=199
+07/12/2026 20:53:25.051 DEBUG [pay-worker-6] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 21:00:18.257 DEBUG [pay-worker-8] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 21:08:17.450 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10143 card=4767-5874-6747-1532 amount=24.50 ms=742
+07/12/2026 21:12:08.365 WARN  [pay-worker-6] c.t.pay.PaymentService - slow gateway response ms=2639
+07/12/2026 21:23:49.941 INFO  [pay-worker-8] c.t.pay.PaymentService - charge ok order=ORD-10108 card=4754-2326-3528-4604 amount=24.50 ms=163
+07/12/2026 21:30:38.838 DEBUG [pay-worker-2] c.t.pay.Router - routing request to gateway node gw1
+07/12/2026 21:31:09.037 WARN  [pay-worker-5] c.t.pay.PaymentService - slow gateway response ms=4558
+07/12/2026 21:33:18.799 INFO  [pay-worker-5] c.t.pay.PaymentService - charge ok order=ORD-10205 card=4236-2804-1392-3304 amount=79.99 ms=778
+07/12/2026 21:53:23.876 DEBUG [pay-worker-4] c.t.pay.Router - routing request to gateway node gw3
+07/12/2026 22:39:54.903 INFO  [pay-worker-6] c.t.pay.PaymentService - charge ok order=ORD-10012 card=4451-7254-2093-4732 amount=79.99 ms=546
+07/12/2026 22:49:48.019 ERROR [pay-worker-4] c.t.pay.PaymentService - charge failed order=ORD-10161
+java.net.SocketTimeoutException: Read timed out
+	at java.net.SocketInputStream.read(SocketInputStream.java:204)
+	at com.trailhead.pay.GatewayClient.send(GatewayClient.java:88)
+	at com.trailhead.pay.PaymentService.charge(PaymentService.java:142)
+07/12/2026 23:56:30.859 INFO  [pay-worker-3] c.t.pay.PaymentService - charge ok order=ORD-10138 card=4149-5923-6814-1221 amount=129.99 ms=530

@@ -1,0 +1,1703 @@
+2026-12-01T07:02:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10192 customer=C1064 product_id=P102 qty=1 amount=149.00
+2026-12-01T07:03:57-05:00 level=INFO event=PAYMENT order_id=ORD-10192 payment=MASTERCARD result=APPROVED latency_ms=244
+2026-12-01T07:45:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10059 customer=C1013 product_id=P106 qty=1 amount=19.99
+2026-12-01T07:45:35-05:00 level=INFO event=PAYMENT order_id=ORD-10059 payment=MASTERCARD result=APPROVED latency_ms=884
+2026-12-01T07:53:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10164 customer=C1099 product_id=P105 qty=2 amount=159.98
+2026-12-01T07:53:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10560 customer=C1060 product_id=P104 qty=1 amount=189.00
+2026-12-01T07:54:16-05:00 level=INFO event=PAYMENT order_id=ORD-10164 payment=MASTERCARD result=APPROVED latency_ms=508
+2026-12-01T07:54:58-05:00 level=INFO event=PAYMENT order_id=ORD-10560 payment=VISA result=APPROVED latency_ms=851
+2026-12-01T07:56:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10459 customer=C1003 product_id=P102 qty=1 amount=149.00
+2026-12-01T07:57:28-05:00 level=INFO event=PAYMENT order_id=ORD-10459 payment=MASTERCARD result=APPROVED latency_ms=672
+2026-12-01T08:10:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10020 customer=C1059 product_id=P109 qty=1 amount=29.00
+2026-12-01T08:11:31-05:00 level=INFO event=PAYMENT order_id=ORD-10020 payment=MASTERCARD result=APPROVED latency_ms=836
+2026-12-01T08:22:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10558 customer=C1017 product_id=P106 qty=2 amount=39.98
+2026-12-01T08:23:43-05:00 level=INFO event=PAYMENT order_id=ORD-10558 payment=PAYPAL result=APPROVED latency_ms=182
+2026-12-01T08:23:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10261 customer=C1042 product_id=P105 qty=2 amount=159.98
+2026-12-01T08:25:10-05:00 level=INFO event=PAYMENT order_id=ORD-10261 payment=VISA result=APPROVED latency_ms=368
+2026-12-01T09:16:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10034 customer=C1010 product_id=P106 qty=1 amount=19.99
+2026-12-01T09:17:29-05:00 level=INFO event=PAYMENT order_id=ORD-10034 payment=VISA result=APPROVED latency_ms=610
+2026-12-01T09:20:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10084 customer=C1108 product_id=P101 qty=1 amount=129.99
+2026-12-01T09:21:09-05:00 level=INFO event=PAYMENT order_id=ORD-10084 payment=PAYPAL result=APPROVED latency_ms=243
+2026-12-01T09:38:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10330 customer=C1109 product_id=P102 qty=3 amount=447.00
+2026-12-01T09:38:42-05:00 level=INFO event=PAYMENT order_id=ORD-10330 payment=VISA result=APPROVED latency_ms=445
+2026-12-01T09:47:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10434 customer=C1050 product_id=P105 qty=2 amount=159.98
+2026-12-01T09:48:25-05:00 level=INFO event=PAYMENT order_id=ORD-10434 payment=AMEX result=APPROVED latency_ms=287
+2026-12-01T10:06:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10286 customer=C1097 product_id=P103 qty=2 amount=49.00
+2026-12-01T10:07:05-05:00 level=INFO event=PAYMENT order_id=ORD-10286 payment=MASTERCARD result=APPROVED latency_ms=857
+2026-12-01T10:22:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10573 customer=C1072 product_id=P104 qty=2 amount=378.00
+2026-12-01T10:22:51-05:00 level=INFO event=PAYMENT order_id=ORD-10573 payment=MASTERCARD result=APPROVED latency_ms=755
+2026-12-01T10:23:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10479 customer=C1119 product_id=P107 qty=2 amount=178.00
+2026-12-01T10:24:04-05:00 level=INFO event=PAYMENT order_id=ORD-10479 payment=VISA result=APPROVED latency_ms=578
+2026-12-01T10:30:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10246 customer=C1105 product_id=P112 qty=3 amount=104.97
+2026-12-01T10:31:35-05:00 level=INFO event=PAYMENT order_id=ORD-10246 payment=MASTERCARD result=APPROVED latency_ms=764
+2026-12-01T10:32:42-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10015 customer=C1061 product_id=P104 qty=1 amount=189.00
+2026-12-01T10:32:50-05:00 level=WARN event=PAYMENT order_id=ORD-10015 payment=VISA result=DECLINED latency_ms=1024
+2026-12-01T10:42:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10528 customer=C1089 product_id=P107 qty=2 amount=178.00
+2026-12-01T10:43:47-05:00 level=WARN event=PAYMENT order_id=ORD-10528 payment=MASTERCARD result=DECLINED latency_ms=593
+2026-12-01T10:56:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10228 customer=C1083 product_id=P112 qty=1 amount=34.99
+2026-12-01T10:57:05-05:00 level=INFO event=PAYMENT order_id=ORD-10228 payment=VISA result=APPROVED latency_ms=477
+2026-12-01T11:04:25-05:00 level=INFO event=SHIPPED order_id=ORD-10434 carrier=UPS
+2026-12-01T11:25:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10321 customer=C1014 product_id=P104 qty=1 amount=189.00
+2026-12-01T11:27:21-05:00 level=INFO event=PAYMENT order_id=ORD-10321 payment=PAYPAL result=APPROVED latency_ms=621
+2026-12-01T11:47:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10441 customer=C1051 product_id=P102 qty=3 amount=447.00
+2026-12-01T11:48:19-05:00 level=WARN event=PAYMENT order_id=ORD-10441 payment=MASTERCARD result=DECLINED latency_ms=436
+2026-12-01T11:50:51-05:00 level=INFO event=SHIPPED order_id=ORD-10573 carrier=Purolator
+2026-12-01T12:16:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10247 customer=C1103 product_id=P111 qty=2 amount=119.98
+2026-12-01T12:17:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10270 customer=C1112 product_id=P105 qty=3 amount=239.97
+2026-12-01T12:17:29-05:00 level=INFO event=PAYMENT order_id=ORD-10247 payment=PAYPAL result=APPROVED latency_ms=531
+2026-12-01T12:18:11-05:00 level=INFO event=PAYMENT order_id=ORD-10270 payment=VISA result=APPROVED latency_ms=230
+2026-12-01T12:32:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10351 customer=C1014 product_id=P111 qty=1 amount=59.99
+2026-12-01T12:33:54-05:00 level=INFO event=PAYMENT order_id=ORD-10351 payment=PAYPAL result=APPROVED latency_ms=292
+2026-12-01T12:40:31-05:00 level=INFO event=SHIPPED order_id=ORD-10020 carrier=CanadaPost
+2026-12-01T12:44:10-05:00 level=INFO event=SHIPPED order_id=ORD-10261 carrier=UPS
+2026-12-01T12:46:05-05:00 level=INFO event=SHIPPED order_id=ORD-10228 carrier=UPS
+2026-12-01T12:50:22-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10521 customer=C1107 product_id=P102 qty=1 amount=149.00
+2026-12-01T12:51:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10213 customer=C1076 product_id=P112 qty=1 amount=34.99
+2026-12-01T12:51:52-05:00 level=INFO event=PAYMENT order_id=ORD-10521 payment=VISA result=APPROVED latency_ms=623
+2026-12-01T12:52:58-05:00 level=INFO event=PAYMENT order_id=ORD-10213 payment=PAYPAL result=APPROVED latency_ms=470
+2026-12-01T12:58:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10591 customer=C1018 product_id=P109 qty=1 amount=29.00
+2026-12-01T12:59:39-05:00 level=INFO event=PAYMENT order_id=ORD-10591 payment=MASTERCARD result=APPROVED latency_ms=368
+2026-12-01T13:10:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10280 customer=C1034 product_id=P103 qty=1 amount=24.50
+2026-12-01T13:11:29-05:00 level=INFO event=PAYMENT order_id=ORD-10280 payment=PAYPAL result=APPROVED latency_ms=553
+2026-12-01T13:12:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10237 customer=C1006 product_id=P111 qty=1 amount=59.99
+2026-12-01T13:13:25-05:00 level=INFO event=PAYMENT order_id=ORD-10237 payment=MASTERCARD result=APPROVED latency_ms=822
+2026-12-01T13:20:21-05:00 level=INFO event=SHIPPED order_id=ORD-10321 carrier=CanadaPost
+2026-12-01T13:20:28-05:00 level=INFO event=SHIPPED order_id=ORD-10459 carrier=Purolator
+2026-12-01T13:37:43-05:00 level=INFO event=SHIPPED order_id=ORD-10558 carrier=UPS
+2026-12-01T13:38:29-05:00 level=INFO event=SHIPPED order_id=ORD-10247 carrier=CanadaPost
+2026-12-01T13:47:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10049 customer=C1073 product_id=P108 qty=1 amount=109.00
+2026-12-01T13:49:04-05:00 level=INFO event=PAYMENT order_id=ORD-10049 payment=AMEX result=APPROVED latency_ms=680
+2026-12-01T13:49:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10355 customer=C1028 product_id=P103 qty=1 amount=24.50
+2026-12-01T13:49:50-05:00 level=INFO event=PAYMENT order_id=ORD-10355 payment=VISA result=APPROVED latency_ms=421
+2026-12-01T14:00:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10561 customer=C1089 product_id=P111 qty=2 amount=119.98
+2026-12-01T14:01:22-05:00 level=INFO event=PAYMENT order_id=ORD-10561 payment=VISA result=APPROVED latency_ms=800
+2026-12-01T14:02:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10044 customer=C1008 product_id=P107 qty=1 amount=89.00
+2026-12-01T14:03:02-05:00 level=INFO event=PAYMENT order_id=ORD-10044 payment=VISA result=APPROVED latency_ms=410
+2026-12-01T14:05:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10480 customer=C1063 product_id=P112 qty=1 amount=34.99
+2026-12-01T14:07:02-05:00 level=INFO event=PAYMENT order_id=ORD-10480 payment=VISA result=APPROVED latency_ms=833
+2026-12-01T14:12:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10409 customer=C1082 product_id=P101 qty=1 amount=129.99
+2026-12-01T14:13:38-05:00 level=INFO event=PAYMENT order_id=ORD-10409 payment=VISA result=APPROVED latency_ms=853
+2026-12-01T14:16:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10206 customer=C1063 product_id=P112 qty=1 amount=34.99
+2026-12-01T14:16:26-05:00 level=WARN event=PAYMENT order_id=ORD-10206 payment=VISA result=DECLINED latency_ms=2497
+2026-12-01T14:28:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10202 customer=C1025 product_id=P108 qty=1 amount=109.00
+2026-12-01T14:28:23-05:00 level=WARN event=PAYMENT order_id=ORD-10202 payment=VISA result=DECLINED latency_ms=818
+2026-12-01T14:30:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10025 customer=C1044 product_id=P102 qty=2 amount=298.00
+2026-12-01T14:30:08-05:00 level=INFO event=PAYMENT order_id=ORD-10025 payment=MASTERCARD result=APPROVED latency_ms=858
+2026-12-01T14:31:09-05:00 level=INFO event=SHIPPED order_id=ORD-10084 carrier=Purolator
+2026-12-01T14:33:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10508 customer=C1002 product_id=P110 qty=1 amount=119.00
+2026-12-01T14:34:09-05:00 level=INFO event=PAYMENT order_id=ORD-10508 payment=VISA result=APPROVED latency_ms=400
+2026-12-01T14:36:11-05:00 level=INFO event=SHIPPED order_id=ORD-10270 carrier=CanadaPost
+2026-12-01T14:46:57-05:00 level=INFO event=SHIPPED order_id=ORD-10192 carrier=CanadaPost
+2026-12-01T14:55:22-05:00 level=INFO event=SHIPPED order_id=ORD-10561 carrier=UPS
+2026-12-01T14:59:04-05:00 level=INFO event=SHIPPED order_id=ORD-10049 carrier=CanadaPost
+2026-12-01T15:04:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10081 customer=C1031 product_id=P102 qty=2 amount=298.00
+2026-12-01T15:04:44-05:00 level=INFO event=PAYMENT order_id=ORD-10081 payment=VISA result=APPROVED latency_ms=358
+2026-12-01T15:06:05-05:00 level=INFO event=SHIPPED order_id=ORD-10286 carrier=UPS
+2026-12-01T15:16:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10124 customer=C1042 product_id=P112 qty=1 amount=34.99
+2026-12-01T15:16:45-05:00 level=INFO event=PAYMENT order_id=ORD-10124 payment=VISA result=APPROVED latency_ms=367
+2026-12-01T15:27:42-05:00 level=INFO event=SHIPPED order_id=ORD-10330 carrier=Purolator
+2026-12-01T15:36:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10191 customer=C1027 product_id=P106 qty=1 amount=19.99
+2026-12-01T15:38:12-05:00 level=INFO event=PAYMENT order_id=ORD-10191 payment=MASTERCARD result=APPROVED latency_ms=343
+2026-12-01T15:49:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10382 customer=C1087 product_id=P112 qty=2 amount=69.98
+2026-12-01T15:50:08-05:00 level=INFO event=PAYMENT order_id=ORD-10382 payment=VISA result=APPROVED latency_ms=450
+2026-12-01T15:53:45-05:00 level=INFO event=SHIPPED order_id=ORD-10124 carrier=UPS
+2026-12-01T15:57:52-05:00 level=INFO event=SHIPPED order_id=ORD-10521 carrier=UPS
+2026-12-01T15:58:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10447 customer=C1017 product_id=P103 qty=1 amount=24.50
+2026-12-01T15:58:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10165 customer=C1028 product_id=P102 qty=1 amount=149.00
+2026-12-01T15:58:59-05:00 level=INFO event=PAYMENT order_id=ORD-10447 payment=VISA result=APPROVED latency_ms=722
+2026-12-01T15:59:34-05:00 level=INFO event=PAYMENT order_id=ORD-10165 payment=MASTERCARD result=APPROVED latency_ms=270
+2026-12-01T16:00:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10301 customer=C1031 product_id=P103 qty=2 amount=49.00
+2026-12-01T16:01:35-05:00 level=INFO event=PAYMENT order_id=ORD-10301 payment=MASTERCARD result=APPROVED latency_ms=880
+2026-12-01T16:03:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10169 customer=C1039 product_id=P111 qty=3 amount=179.97
+2026-12-01T16:03:33-05:00 level=INFO event=PAYMENT order_id=ORD-10169 payment=MASTERCARD result=APPROVED latency_ms=567
+2026-12-01T16:08:04-05:00 level=INFO event=SHIPPED order_id=ORD-10479 carrier=CanadaPost
+2026-12-01T16:25:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10365 customer=C1039 product_id=P105 qty=1 amount=79.99
+2026-12-01T16:26:16-05:00 level=INFO event=PAYMENT order_id=ORD-10365 payment=MASTERCARD result=APPROVED latency_ms=704
+2026-12-01T16:36:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10478 customer=C1120 product_id=P111 qty=2 amount=119.98
+2026-12-01T16:36:32-05:00 level=INFO event=PAYMENT order_id=ORD-10478 payment=VISA result=APPROVED latency_ms=532
+2026-12-01T16:40:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10268 customer=C1113 product_id=P110 qty=3 amount=357.00
+2026-12-01T16:41:46-05:00 level=INFO event=PAYMENT order_id=ORD-10268 payment=MASTERCARD result=APPROVED latency_ms=249
+2026-12-01T16:42:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10132 customer=C1011 product_id=P106 qty=1 amount=19.99
+2026-12-01T16:43:44-05:00 level=INFO event=PAYMENT order_id=ORD-10132 payment=PAYPAL result=APPROVED latency_ms=448
+2026-12-01T16:47:50-05:00 level=INFO event=SHIPPED order_id=ORD-10355 carrier=UPS
+2026-12-01T16:47:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10469 customer=C1055 product_id=P109 qty=1 amount=29.00
+2026-12-01T16:48:28-05:00 level=INFO event=PAYMENT order_id=ORD-10469 payment=VISA result=APPROVED latency_ms=517
+2026-12-01T16:49:35-05:00 level=INFO event=SHIPPED order_id=ORD-10059 carrier=Purolator
+2026-12-01T16:54:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10283 customer=C1091 product_id=P101 qty=1 amount=129.99
+2026-12-01T16:54:25-05:00 level=INFO event=PAYMENT order_id=ORD-10283 payment=MASTERCARD result=APPROVED latency_ms=440
+2026-12-01T17:07:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10061 customer=C1039 product_id=P102 qty=1 amount=149.00
+2026-12-01T17:08:09-05:00 level=INFO event=PAYMENT order_id=ORD-10061 payment=MASTERCARD result=APPROVED latency_ms=249
+2026-12-01T17:09:54-05:00 level=INFO event=SHIPPED order_id=ORD-10351 carrier=CanadaPost
+2026-12-01T17:11:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10290 customer=C1100 product_id=P110 qty=1 amount=119.00
+2026-12-01T17:11:32-05:00 level=INFO event=PAYMENT order_id=ORD-10290 payment=MASTERCARD result=APPROVED latency_ms=784
+2026-12-01T17:12:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10580 customer=C1086 product_id=P105 qty=1 amount=79.99
+2026-12-01T17:13:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10334 customer=C1087 product_id=P102 qty=1 amount=149.00
+2026-12-01T17:13:45-05:00 level=INFO event=PAYMENT order_id=ORD-10580 payment=PAYPAL result=APPROVED latency_ms=795
+2026-12-01T17:13:59-05:00 level=INFO event=PAYMENT order_id=ORD-10334 payment=MASTERCARD result=APPROVED latency_ms=664
+2026-12-01T17:26:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10043 customer=C1099 product_id=P101 qty=1 amount=129.99
+2026-12-01T17:27:23-05:00 level=INFO event=PAYMENT order_id=ORD-10043 payment=MASTERCARD result=APPROVED latency_ms=635
+2026-12-01T17:32:08-05:00 level=INFO event=SHIPPED order_id=ORD-10025 carrier=CanadaPost
+2026-12-01T17:43:12-05:00 level=INFO event=SHIPPED order_id=ORD-10191 carrier=Purolator
+2026-12-01T17:49:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10216 customer=C1114 product_id=P109 qty=1 amount=29.00
+2026-12-01T17:50:38-05:00 level=INFO event=PAYMENT order_id=ORD-10216 payment=VISA result=APPROVED latency_ms=197
+2026-12-01T17:52:02-05:00 level=INFO event=SHIPPED order_id=ORD-10480 carrier=Purolator
+2026-12-01T18:00:16-05:00 level=INFO event=SHIPPED order_id=ORD-10365 carrier=UPS
+2026-12-01T18:10:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10168 customer=C1029 product_id=P107 qty=1 amount=89.00
+2026-12-01T18:11:36-05:00 level=INFO event=PAYMENT order_id=ORD-10168 payment=VISA result=APPROVED latency_ms=589
+2026-12-01T18:18:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10581 customer=C1023 product_id=P107 qty=3 amount=267.00
+2026-12-01T18:18:33-05:00 level=INFO event=PAYMENT order_id=ORD-10581 payment=VISA result=APPROVED latency_ms=810
+2026-12-01T18:20:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10411 customer=C1043 product_id=P108 qty=1 amount=109.00
+2026-12-01T18:20:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10514 customer=C1116 product_id=P112 qty=1 amount=34.99
+2026-12-01T18:21:21-05:00 level=INFO event=PAYMENT order_id=ORD-10514 payment=MASTERCARD result=APPROVED latency_ms=256
+2026-12-01T18:21:41-05:00 level=INFO event=PAYMENT order_id=ORD-10411 payment=VISA result=APPROVED latency_ms=535
+2026-12-01T18:23:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10048 customer=C1040 product_id=P103 qty=1 amount=24.50
+2026-12-01T18:24:58-05:00 level=INFO event=PAYMENT order_id=ORD-10048 payment=MASTERCARD result=APPROVED latency_ms=885
+2026-12-01T18:26:09-05:00 level=INFO event=SHIPPED order_id=ORD-10061 carrier=Purolator
+2026-12-01T18:43:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10108 customer=C1010 product_id=P104 qty=1 amount=189.00
+2026-12-01T18:44:20-05:00 level=WARN event=PAYMENT order_id=ORD-10108 payment=PAYPAL result=DECLINED latency_ms=2328
+2026-12-01T18:44:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10472 customer=C1113 product_id=P108 qty=1 amount=109.00
+2026-12-01T18:44:44-05:00 level=INFO event=PAYMENT order_id=ORD-10472 payment=VISA result=APPROVED latency_ms=524
+2026-12-01T18:48:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10112 customer=C1082 product_id=P105 qty=1 amount=79.99
+2026-12-01T18:48:54-05:00 level=INFO event=PAYMENT order_id=ORD-10112 payment=VISA result=APPROVED latency_ms=724
+2026-12-01T18:49:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10131 customer=C1110 product_id=P110 qty=1 amount=119.00
+2026-12-01T18:49:14-05:00 level=INFO event=PAYMENT order_id=ORD-10131 payment=VISA result=APPROVED latency_ms=588
+2026-12-01T18:55:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10525 customer=C1063 product_id=P103 qty=1 amount=24.50
+2026-12-01T18:55:29-05:00 level=INFO event=SHIPPED order_id=ORD-10280 carrier=UPS
+2026-12-01T18:55:30-05:00 level=WARN event=PAYMENT order_id=ORD-10525 payment=VISA result=DECLINED latency_ms=1740
+2026-12-01T19:03:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10266 customer=C1026 product_id=P103 qty=1 amount=24.50
+2026-12-01T19:04:16-05:00 level=INFO event=PAYMENT order_id=ORD-10266 payment=VISA result=APPROVED latency_ms=743
+2026-12-01T19:26:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10174 customer=C1057 product_id=P105 qty=1 amount=79.99
+2026-12-01T19:26:27-05:00 level=INFO event=PAYMENT order_id=ORD-10174 payment=VISA result=APPROVED latency_ms=869
+2026-12-01T19:30:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10328 customer=C1110 product_id=P105 qty=3 amount=239.97
+2026-12-01T19:30:13-05:00 level=INFO event=PAYMENT order_id=ORD-10328 payment=VISA result=APPROVED latency_ms=274
+2026-12-01T19:32:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10251 customer=C1074 product_id=P105 qty=1 amount=79.99
+2026-12-01T19:34:02-05:00 level=INFO event=PAYMENT order_id=ORD-10251 payment=MASTERCARD result=APPROVED latency_ms=313
+2026-12-01T19:34:36-05:00 level=INFO event=SHIPPED order_id=ORD-10168 carrier=UPS
+2026-12-01T19:37:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10066 customer=C1006 product_id=P101 qty=1 amount=129.99
+2026-12-01T19:37:25-05:00 level=INFO event=PAYMENT order_id=ORD-10066 payment=AMEX result=APPROVED latency_ms=520
+2026-12-01T19:39:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10523 customer=C1021 product_id=P104 qty=1 amount=189.00
+2026-12-01T19:39:38-05:00 level=INFO event=PAYMENT order_id=ORD-10523 payment=PAYPAL result=APPROVED latency_ms=608
+2026-12-01T19:40:33-05:00 level=INFO event=SHIPPED order_id=ORD-10581 carrier=CanadaPost
+2026-12-01T19:54:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10278 customer=C1083 product_id=P110 qty=1 amount=119.00
+2026-12-01T19:54:24-05:00 level=INFO event=PAYMENT order_id=ORD-10278 payment=PAYPAL result=APPROVED latency_ms=475
+2026-12-01T19:55:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10288 customer=C1051 product_id=P107 qty=1 amount=89.00
+2026-12-01T19:55:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10490 customer=C1044 product_id=P104 qty=1 amount=189.00
+2026-12-01T19:55:52-05:00 level=INFO event=PAYMENT order_id=ORD-10288 payment=PAYPAL result=APPROVED latency_ms=748
+2026-12-01T19:56:32-05:00 level=INFO event=SHIPPED order_id=ORD-10290 carrier=UPS
+2026-12-01T19:56:42-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10086 customer=C1109 product_id=P111 qty=1 amount=59.99
+2026-12-01T19:57:08-05:00 level=INFO event=PAYMENT order_id=ORD-10490 payment=VISA result=APPROVED latency_ms=286
+2026-12-01T19:58:05-05:00 level=INFO event=PAYMENT order_id=ORD-10086 payment=PAYPAL result=APPROVED latency_ms=421
+2026-12-01T19:59:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10032 customer=C1089 product_id=P110 qty=1 amount=119.00
+2026-12-01T19:59:17-05:00 level=INFO event=PAYMENT order_id=ORD-10032 payment=MASTERCARD result=APPROVED latency_ms=442
+2026-12-01T20:06:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10230 customer=C1071 product_id=P103 qty=1 amount=24.50
+2026-12-01T20:06:53-05:00 level=INFO event=PAYMENT order_id=ORD-10230 payment=VISA result=APPROVED latency_ms=867
+2026-12-01T20:16:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10156 customer=C1119 product_id=P106 qty=1 amount=19.99
+2026-12-01T20:17:20-05:00 level=INFO event=PAYMENT order_id=ORD-10156 payment=AMEX result=APPROVED latency_ms=795
+2026-12-01T20:17:38-05:00 level=INFO event=SHIPPED order_id=ORD-10523 carrier=Purolator
+2026-12-01T20:18:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10416 customer=C1061 product_id=P109 qty=1 amount=29.00
+2026-12-01T20:19:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10323 customer=C1092 product_id=P106 qty=2 amount=39.98
+2026-12-01T20:19:38-05:00 level=INFO event=PAYMENT order_id=ORD-10416 payment=VISA result=APPROVED latency_ms=424
+2026-12-01T20:20:42-05:00 level=INFO event=PAYMENT order_id=ORD-10323 payment=MASTERCARD result=APPROVED latency_ms=346
+2026-12-01T20:25:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10242 customer=C1098 product_id=P105 qty=1 amount=79.99
+2026-12-01T20:26:00-05:00 level=INFO event=PAYMENT order_id=ORD-10242 payment=VISA result=APPROVED latency_ms=529
+2026-12-01T20:29:02-05:00 level=INFO event=SHIPPED order_id=ORD-10044 carrier=UPS
+2026-12-01T20:29:35-05:00 level=INFO event=SHIPPED order_id=ORD-10246 carrier=Purolator
+2026-12-01T20:35:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10218 customer=C1045 product_id=P103 qty=1 amount=24.50
+2026-12-01T20:35:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10599 customer=C1011 product_id=P105 qty=1 amount=79.99
+2026-12-01T20:36:24-05:00 level=INFO event=PAYMENT order_id=ORD-10218 payment=PAYPAL result=APPROVED latency_ms=519
+2026-12-01T20:36:29-05:00 level=INFO event=PAYMENT order_id=ORD-10599 payment=VISA result=APPROVED latency_ms=577
+2026-12-01T20:49:39-05:00 level=INFO event=SHIPPED order_id=ORD-10591 carrier=Purolator
+2026-12-01T20:56:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10342 customer=C1088 product_id=P109 qty=2 amount=58.00
+2026-12-01T20:56:43-05:00 level=INFO event=PAYMENT order_id=ORD-10342 payment=VISA result=APPROVED latency_ms=566
+2026-12-01T20:57:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10222 customer=C1120 product_id=P106 qty=1 amount=19.99
+2026-12-01T20:58:28-05:00 level=INFO event=PAYMENT order_id=ORD-10222 payment=VISA result=APPROVED latency_ms=695
+2026-12-01T21:07:32-05:00 level=INFO event=SHIPPED order_id=ORD-10478 carrier=Purolator
+2026-12-01T21:10:42-05:00 level=INFO event=SHIPPED order_id=ORD-10323 carrier=CanadaPost
+2026-12-01T21:21:54-05:00 level=INFO event=SHIPPED order_id=ORD-10112 carrier=UPS
+2026-12-01T21:30:58-05:00 level=INFO event=SHIPPED order_id=ORD-10213 carrier=CanadaPost
+2026-12-01T21:35:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10203 customer=C1060 product_id=P108 qty=1 amount=109.00
+2026-12-01T21:35:43-05:00 level=INFO event=PAYMENT order_id=ORD-10203 payment=VISA result=APPROVED latency_ms=708
+2026-12-01T21:45:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10234 customer=C1084 product_id=P112 qty=3 amount=104.97
+2026-12-01T21:46:43-05:00 level=INFO event=PAYMENT order_id=ORD-10234 payment=PAYPAL result=APPROVED latency_ms=427
+2026-12-01T21:56:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10452 customer=C1117 product_id=P103 qty=1 amount=24.50
+2026-12-01T21:56:44-05:00 level=INFO event=SHIPPED order_id=ORD-10472 carrier=UPS
+2026-12-01T21:56:53-05:00 level=INFO event=PAYMENT order_id=ORD-10452 payment=VISA result=APPROVED latency_ms=755
+2026-12-01T22:00:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10588 customer=C1033 product_id=P112 qty=1 amount=34.99
+2026-12-01T22:02:17-05:00 level=INFO event=PAYMENT order_id=ORD-10588 payment=MASTERCARD result=APPROVED latency_ms=420
+2026-12-01T22:17:21-05:00 level=INFO event=SHIPPED order_id=ORD-10514 carrier=CanadaPost
+2026-12-01T22:29:43-05:00 level=INFO event=SHIPPED order_id=ORD-10234 carrier=CanadaPost
+2026-12-01T22:30:23-05:00 level=INFO event=SHIPPED order_id=ORD-10043 carrier=Purolator
+2026-12-01T22:36:53-05:00 level=INFO event=SHIPPED order_id=ORD-10230 carrier=CanadaPost
+2026-12-01T22:40:58-05:00 level=INFO event=SHIPPED order_id=ORD-10048 carrier=Purolator
+2026-12-01T22:44:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10045 customer=C1079 product_id=P103 qty=2 amount=49.00
+2026-12-01T22:44:13-05:00 level=WARN event=PAYMENT order_id=ORD-10045 payment=PAYPAL result=DECLINED latency_ms=1949
+2026-12-01T22:50:59-05:00 level=INFO event=SHIPPED order_id=ORD-10334 carrier=CanadaPost
+2026-12-01T23:01:14-05:00 level=INFO event=SHIPPED order_id=ORD-10131 carrier=UPS
+2026-12-01T23:31:00-05:00 level=INFO event=SHIPPED order_id=ORD-10242 carrier=UPS
+2026-12-01T23:31:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10116 customer=C1101 product_id=P101 qty=1 amount=129.99
+2026-12-01T23:32:38-05:00 level=INFO event=SHIPPED order_id=ORD-10409 carrier=UPS
+2026-12-01T23:32:39-05:00 level=INFO event=PAYMENT order_id=ORD-10116 payment=VISA result=APPROVED latency_ms=724
+2026-12-01T23:37:24-05:00 level=INFO event=SHIPPED order_id=ORD-10218 carrier=UPS
+2026-12-01T23:39:34-05:00 level=INFO event=SHIPPED order_id=ORD-10165 carrier=CanadaPost
+2026-12-01T23:43:38-05:00 level=INFO event=SHIPPED order_id=ORD-10416 carrier=UPS
+2026-12-01T23:52:44-05:00 level=INFO event=SHIPPED order_id=ORD-10081 carrier=CanadaPost
+2026-12-02T00:03:08-05:00 level=INFO event=SHIPPED order_id=ORD-10490 carrier=CanadaPost
+2026-12-02T00:05:28-05:00 level=INFO event=SHIPPED order_id=ORD-10469 carrier=CanadaPost
+2026-12-02T00:05:41-05:00 level=INFO event=SHIPPED order_id=ORD-10411 carrier=CanadaPost
+2026-12-02T00:15:33-05:00 level=INFO event=SHIPPED order_id=ORD-10169 carrier=UPS
+2026-12-02T00:41:25-05:00 level=INFO event=SHIPPED order_id=ORD-10066 carrier=Purolator
+2026-12-02T00:49:16-05:00 level=INFO event=SHIPPED order_id=ORD-10266 carrier=UPS
+2026-12-02T00:57:46-05:00 level=INFO event=SHIPPED order_id=ORD-10268 carrier=Purolator
+2026-12-02T01:06:27-05:00 level=INFO event=SHIPPED order_id=ORD-10174 carrier=CanadaPost
+2026-12-02T01:24:29-05:00 level=INFO event=SHIPPED order_id=ORD-10599 carrier=UPS
+2026-12-02T01:28:02-05:00 level=INFO event=SHIPPED order_id=ORD-10251 carrier=CanadaPost
+2026-12-02T02:02:38-05:00 level=INFO event=SHIPPED order_id=ORD-10216 carrier=Purolator
+2026-12-02T02:18:45-05:00 level=INFO event=SHIPPED order_id=ORD-10580 carrier=Purolator
+2026-12-02T02:20:24-05:00 level=INFO event=SHIPPED order_id=ORD-10278 carrier=Purolator
+2026-12-02T02:39:25-05:00 level=INFO event=SHIPPED order_id=ORD-10283 carrier=Purolator
+2026-12-02T03:14:43-05:00 level=INFO event=SHIPPED order_id=ORD-10342 carrier=UPS
+2026-12-02T03:50:39-05:00 level=INFO event=SHIPPED order_id=ORD-10116 carrier=Purolator
+2026-12-02T04:09:53-05:00 level=INFO event=SHIPPED order_id=ORD-10452 carrier=CanadaPost
+2026-12-02T04:12:17-05:00 level=INFO event=SHIPPED order_id=ORD-10032 carrier=UPS
+2026-12-02T04:21:13-05:00 level=INFO event=SHIPPED order_id=ORD-10328 carrier=Purolator
+2026-12-02T04:48:05-05:00 level=INFO event=SHIPPED order_id=ORD-10086 carrier=UPS
+2026-12-02T04:56:52-05:00 level=INFO event=SHIPPED order_id=ORD-10288 carrier=CanadaPost
+2026-12-02T06:03:28-05:00 level=INFO event=SHIPPED order_id=ORD-10222 carrier=CanadaPost
+2026-12-02T07:01:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10106 customer=C1017 product_id=P109 qty=1 amount=29.00
+2026-12-02T07:03:13-05:00 level=INFO event=PAYMENT order_id=ORD-10106 payment=MASTERCARD result=APPROVED latency_ms=868
+2026-12-02T07:12:43-05:00 level=INFO event=SHIPPED order_id=ORD-10203 carrier=CanadaPost
+2026-12-02T07:22:17-05:00 level=INFO event=SHIPPED order_id=ORD-10588 carrier=Purolator
+2026-12-02T07:42:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10438 customer=C1032 product_id=P110 qty=1 amount=119.00
+2026-12-02T07:43:51-05:00 level=INFO event=PAYMENT order_id=ORD-10438 payment=MASTERCARD result=APPROVED latency_ms=610
+2026-12-02T07:49:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10159 customer=C1053 product_id=P102 qty=1 amount=149.00
+2026-12-02T07:50:57-05:00 level=INFO event=PAYMENT order_id=ORD-10159 payment=PAYPAL result=APPROVED latency_ms=641
+2026-12-02T08:02:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10546 customer=C1102 product_id=P108 qty=1 amount=109.00
+2026-12-02T08:02:42-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10567 customer=C1092 product_id=P108 qty=1 amount=109.00
+2026-12-02T08:03:10-05:00 level=INFO event=PAYMENT order_id=ORD-10567 payment=VISA result=APPROVED latency_ms=562
+2026-12-02T08:03:36-05:00 level=INFO event=PAYMENT order_id=ORD-10546 payment=AMEX result=APPROVED latency_ms=252
+2026-12-02T08:21:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10285 customer=C1053 product_id=P112 qty=2 amount=69.98
+2026-12-02T08:23:11-05:00 level=INFO event=PAYMENT order_id=ORD-10285 payment=MASTERCARD result=APPROVED latency_ms=654
+2026-12-02T09:02:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10031 customer=C1077 product_id=P102 qty=2 amount=298.00
+2026-12-02T09:04:20-05:00 level=INFO event=PAYMENT order_id=ORD-10031 payment=VISA result=APPROVED latency_ms=674
+2026-12-02T09:27:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10372 customer=C1116 product_id=P101 qty=1 amount=129.99
+2026-12-02T09:28:05-05:00 level=INFO event=PAYMENT order_id=ORD-10372 payment=MASTERCARD result=APPROVED latency_ms=204
+2026-12-02T09:33:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10369 customer=C1069 product_id=P109 qty=2 amount=58.00
+2026-12-02T09:33:57-05:00 level=INFO event=PAYMENT order_id=ORD-10369 payment=VISA result=APPROVED latency_ms=811
+2026-12-02T09:47:11-05:00 level=INFO event=SHIPPED order_id=ORD-10285 carrier=Purolator
+2026-12-02T09:50:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10265 customer=C1001 product_id=P108 qty=2 amount=218.00
+2026-12-02T09:51:02-05:00 level=INFO event=PAYMENT order_id=ORD-10265 payment=VISA result=APPROVED latency_ms=746
+2026-12-02T10:11:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10210 customer=C1056 product_id=P107 qty=1 amount=89.00
+2026-12-02T10:13:00-05:00 level=INFO event=PAYMENT order_id=ORD-10210 payment=MASTERCARD result=APPROVED latency_ms=305
+2026-12-02T10:17:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10569 customer=C1019 product_id=P105 qty=1 amount=79.99
+2026-12-02T10:18:38-05:00 level=WARN event=PAYMENT order_id=ORD-10569 payment=VISA result=DECLINED latency_ms=1860
+2026-12-02T10:21:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10167 customer=C1031 product_id=P101 qty=3 amount=389.97
+2026-12-02T10:22:10-05:00 level=INFO event=PAYMENT order_id=ORD-10167 payment=VISA result=APPROVED latency_ms=312
+2026-12-02T10:23:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10118 customer=C1070 product_id=P104 qty=1 amount=189.00
+2026-12-02T10:24:24-05:00 level=INFO event=PAYMENT order_id=ORD-10118 payment=AMEX result=APPROVED latency_ms=764
+2026-12-02T10:26:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10315 customer=C1096 product_id=P109 qty=1 amount=29.00
+2026-12-02T10:27:27-05:00 level=INFO event=PAYMENT order_id=ORD-10315 payment=VISA result=APPROVED latency_ms=398
+2026-12-02T10:41:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10548 customer=C1081 product_id=P103 qty=1 amount=24.50
+2026-12-02T10:41:50-05:00 level=INFO event=PAYMENT order_id=ORD-10548 payment=MASTERCARD result=APPROVED latency_ms=793
+2026-12-02T10:44:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10592 customer=C1013 product_id=P106 qty=1 amount=19.99
+2026-12-02T10:45:42-05:00 level=INFO event=PAYMENT order_id=ORD-10592 payment=MASTERCARD result=APPROVED latency_ms=206
+2026-12-02T10:56:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10451 customer=C1025 product_id=P108 qty=1 amount=109.00
+2026-12-02T10:57:34-05:00 level=INFO event=PAYMENT order_id=ORD-10451 payment=MASTERCARD result=APPROVED latency_ms=796
+2026-12-02T11:05:00-05:00 level=INFO event=SHIPPED order_id=ORD-10210 carrier=Purolator
+2026-12-02T11:05:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10598 customer=C1064 product_id=P112 qty=1 amount=34.99
+2026-12-02T11:05:54-05:00 level=INFO event=PAYMENT order_id=ORD-10598 payment=VISA result=APPROVED latency_ms=266
+2026-12-02T11:35:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10501 customer=C1061 product_id=P107 qty=1 amount=89.00
+2026-12-02T11:36:14-05:00 level=WARN event=PAYMENT order_id=ORD-10501 payment=PAYPAL result=DECLINED latency_ms=1602
+2026-12-02T11:54:36-05:00 level=INFO event=SHIPPED order_id=ORD-10546 carrier=Purolator
+2026-12-02T12:01:10-05:00 level=INFO event=SHIPPED order_id=ORD-10567 carrier=CanadaPost
+2026-12-02T12:11:13-05:00 level=INFO event=SHIPPED order_id=ORD-10106 carrier=UPS
+2026-12-02T12:28:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10436 customer=C1031 product_id=P112 qty=1 amount=34.99
+2026-12-02T12:29:22-05:00 level=INFO event=PAYMENT order_id=ORD-10436 payment=MASTERCARD result=APPROVED latency_ms=199
+2026-12-02T12:32:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10415 customer=C1001 product_id=P101 qty=1 amount=129.99
+2026-12-02T12:33:52-05:00 level=INFO event=PAYMENT order_id=ORD-10415 payment=MASTERCARD result=APPROVED latency_ms=282
+2026-12-02T12:45:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10432 customer=C1058 product_id=P104 qty=1 amount=189.00
+2026-12-02T12:47:02-05:00 level=INFO event=PAYMENT order_id=ORD-10432 payment=VISA result=APPROVED latency_ms=181
+2026-12-02T12:56:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10023 customer=C1018 product_id=P111 qty=1 amount=59.99
+2026-12-02T12:56:47-05:00 level=INFO event=PAYMENT order_id=ORD-10023 payment=MASTERCARD result=APPROVED latency_ms=652
+2026-12-02T13:03:10-05:00 level=INFO event=SHIPPED order_id=ORD-10167 carrier=Purolator
+2026-12-02T13:10:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10442 customer=C1062 product_id=P107 qty=3 amount=267.00
+2026-12-02T13:10:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10111 customer=C1041 product_id=P108 qty=3 amount=327.00
+2026-12-02T13:11:06-05:00 level=INFO event=PAYMENT order_id=ORD-10111 payment=VISA result=APPROVED latency_ms=890
+2026-12-02T13:11:34-05:00 level=INFO event=PAYMENT order_id=ORD-10442 payment=MASTERCARD result=APPROVED latency_ms=506
+2026-12-02T13:11:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10329 customer=C1039 product_id=P105 qty=2 amount=159.98
+2026-12-02T13:11:42-05:00 level=INFO event=SHIPPED order_id=ORD-10592 carrier=CanadaPost
+2026-12-02T13:12:42-05:00 level=INFO event=PAYMENT order_id=ORD-10329 payment=PAYPAL result=APPROVED latency_ms=532
+2026-12-02T13:17:21-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10012 customer=C1067 product_id=P104 qty=1 amount=189.00
+2026-12-02T13:18:02-05:00 level=WARN event=PAYMENT order_id=ORD-10012 payment=MASTERCARD result=DECLINED latency_ms=998
+2026-12-02T13:54:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10505 customer=C1066 product_id=P106 qty=1 amount=19.99
+2026-12-02T13:56:13-05:00 level=INFO event=PAYMENT order_id=ORD-10505 payment=PAYPAL result=APPROVED latency_ms=788
+2026-12-02T14:00:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10383 customer=C1050 product_id=P106 qty=3 amount=59.97
+2026-12-02T14:01:41-05:00 level=INFO event=PAYMENT order_id=ORD-10383 payment=VISA result=APPROVED latency_ms=793
+2026-12-02T14:12:34-05:00 level=INFO event=SHIPPED order_id=ORD-10442 carrier=Purolator
+2026-12-02T14:17:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10217 customer=C1044 product_id=P107 qty=2 amount=178.00
+2026-12-02T14:18:04-05:00 level=INFO event=PAYMENT order_id=ORD-10217 payment=PAYPAL result=APPROVED latency_ms=487
+2026-12-02T14:22:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10494 customer=C1058 product_id=P104 qty=1 amount=189.00
+2026-12-02T14:22:45-05:00 level=INFO event=PAYMENT order_id=ORD-10494 payment=PAYPAL result=APPROVED latency_ms=248
+2026-12-02T14:40:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10077 customer=C1060 product_id=P110 qty=1 amount=119.00
+2026-12-02T14:41:30-05:00 level=INFO event=PAYMENT order_id=ORD-10077 payment=AMEX result=APPROVED latency_ms=616
+2026-12-02T14:45:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10327 customer=C1073 product_id=P104 qty=1 amount=189.00
+2026-12-02T14:46:34-05:00 level=INFO event=PAYMENT order_id=ORD-10327 payment=VISA result=APPROVED latency_ms=274
+2026-12-02T14:59:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10587 customer=C1045 product_id=P112 qty=2 amount=69.98
+2026-12-02T14:59:29-05:00 level=INFO event=PAYMENT order_id=ORD-10587 payment=MASTERCARD result=APPROVED latency_ms=252
+2026-12-02T15:00:57-05:00 level=INFO event=SHIPPED order_id=ORD-10159 carrier=CanadaPost
+2026-12-02T15:07:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10128 customer=C1094 product_id=P112 qty=1 amount=34.99
+2026-12-02T15:07:23-05:00 level=INFO event=PAYMENT order_id=ORD-10128 payment=VISA result=APPROVED latency_ms=634
+2026-12-02T15:07:34-05:00 level=INFO event=SHIPPED order_id=ORD-10451 carrier=Purolator
+2026-12-02T15:30:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10515 customer=C1015 product_id=P105 qty=2 amount=159.98
+2026-12-02T15:30:52-05:00 level=INFO event=PAYMENT order_id=ORD-10515 payment=VISA result=APPROVED latency_ms=896
+2026-12-02T15:40:20-05:00 level=INFO event=SHIPPED order_id=ORD-10031 carrier=CanadaPost
+2026-12-02T15:42:57-05:00 level=INFO event=SHIPPED order_id=ORD-10369 carrier=Purolator
+2026-12-02T15:44:13-05:00 level=INFO event=SHIPPED order_id=ORD-10505 carrier=CanadaPost
+2026-12-02T15:49:51-05:00 level=INFO event=SHIPPED order_id=ORD-10438 carrier=Purolator
+2026-12-02T15:53:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10513 customer=C1094 product_id=P111 qty=1 amount=59.99
+2026-12-02T15:53:21-05:00 level=INFO event=PAYMENT order_id=ORD-10513 payment=VISA result=APPROVED latency_ms=254
+2026-12-02T16:04:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10267 customer=C1059 product_id=P104 qty=1 amount=189.00
+2026-12-02T16:05:20-05:00 level=INFO event=PAYMENT order_id=ORD-10267 payment=VISA result=APPROVED latency_ms=274
+2026-12-02T16:06:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10381 customer=C1019 product_id=P110 qty=1 amount=119.00
+2026-12-02T16:07:42-05:00 level=INFO event=PAYMENT order_id=ORD-10381 payment=VISA result=APPROVED latency_ms=276
+2026-12-02T16:13:30-05:00 level=INFO event=SHIPPED order_id=ORD-10077 carrier=CanadaPost
+2026-12-02T16:23:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10314 customer=C1021 product_id=P108 qty=3 amount=327.00
+2026-12-02T16:24:24-05:00 level=INFO event=PAYMENT order_id=ORD-10314 payment=VISA result=APPROVED latency_ms=729
+2026-12-02T16:32:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10538 customer=C1073 product_id=P102 qty=1 amount=149.00
+2026-12-02T16:33:25-05:00 level=INFO event=PAYMENT order_id=ORD-10538 payment=VISA result=APPROVED latency_ms=402
+2026-12-02T16:37:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10557 customer=C1008 product_id=P112 qty=1 amount=34.99
+2026-12-02T16:38:17-05:00 level=INFO event=PAYMENT order_id=ORD-10557 payment=MASTERCARD result=APPROVED latency_ms=452
+2026-12-02T16:45:02-05:00 level=INFO event=SHIPPED order_id=ORD-10432 carrier=Purolator
+2026-12-02T16:46:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10186 customer=C1075 product_id=P111 qty=1 amount=59.99
+2026-12-02T16:47:12-05:00 level=INFO event=PAYMENT order_id=ORD-10186 payment=MASTERCARD result=APPROVED latency_ms=747
+2026-12-02T16:50:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10236 customer=C1118 product_id=P108 qty=1 amount=109.00
+2026-12-02T16:51:02-05:00 level=INFO event=PAYMENT order_id=ORD-10236 payment=MASTERCARD result=APPROVED latency_ms=555
+2026-12-02T16:51:21-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10412 customer=C1005 product_id=P108 qty=1 amount=109.00
+2026-12-02T16:52:49-05:00 level=INFO event=PAYMENT order_id=ORD-10412 payment=VISA result=APPROVED latency_ms=211
+2026-12-02T16:53:05-05:00 level=INFO event=SHIPPED order_id=ORD-10372 carrier=CanadaPost
+2026-12-02T17:04:42-05:00 level=INFO event=SHIPPED order_id=ORD-10329 carrier=Purolator
+2026-12-02T17:12:22-05:00 level=INFO event=SHIPPED order_id=ORD-10436 carrier=Purolator
+2026-12-02T17:15:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10325 customer=C1098 product_id=P104 qty=3 amount=567.00
+2026-12-02T17:15:33-05:00 level=INFO event=PAYMENT order_id=ORD-10325 payment=PAYPAL result=APPROVED latency_ms=788
+2026-12-02T17:17:20-05:00 level=INFO event=SHIPPED order_id=ORD-10267 carrier=UPS
+2026-12-02T17:22:52-05:00 level=INFO event=SHIPPED order_id=ORD-10515 carrier=UPS
+2026-12-02T17:28:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10065 customer=C1074 product_id=P104 qty=1 amount=189.00
+2026-12-02T17:28:39-05:00 level=INFO event=PAYMENT order_id=ORD-10065 payment=VISA result=APPROVED latency_ms=581
+2026-12-02T17:29:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10001 customer=C1072 product_id=P107 qty=1 amount=89.00
+2026-12-02T17:30:20-05:00 level=INFO event=PAYMENT order_id=ORD-10001 payment=VISA result=APPROVED latency_ms=698
+2026-12-02T17:38:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10401 customer=C1054 product_id=P108 qty=1 amount=109.00
+2026-12-02T17:38:58-05:00 level=INFO event=PAYMENT order_id=ORD-10401 payment=PAYPAL result=APPROVED latency_ms=488
+2026-12-02T17:39:12-05:00 level=INFO event=SHIPPED order_id=ORD-10186 carrier=UPS
+2026-12-02T17:55:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10507 customer=C1101 product_id=P105 qty=1 amount=79.99
+2026-12-02T17:55:56-05:00 level=INFO event=PAYMENT order_id=ORD-10507 payment=AMEX result=APPROVED latency_ms=897
+2026-12-02T18:04:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10519 customer=C1114 product_id=P112 qty=1 amount=34.99
+2026-12-02T18:06:02-05:00 level=INFO event=PAYMENT order_id=ORD-10519 payment=MASTERCARD result=APPROVED latency_ms=799
+2026-12-02T18:07:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10349 customer=C1090 product_id=P101 qty=1 amount=129.99
+2026-12-02T18:08:03-05:00 level=INFO event=PAYMENT order_id=ORD-10349 payment=VISA result=APPROVED latency_ms=185
+2026-12-02T18:15:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10357 customer=C1005 product_id=P110 qty=1 amount=119.00
+2026-12-02T18:15:44-05:00 level=INFO event=PAYMENT order_id=ORD-10357 payment=VISA result=APPROVED latency_ms=410
+2026-12-02T18:17:45-05:00 level=INFO event=SHIPPED order_id=ORD-10494 carrier=CanadaPost
+2026-12-02T18:28:34-05:00 level=INFO event=SHIPPED order_id=ORD-10327 carrier=Purolator
+2026-12-02T18:31:27-05:00 level=INFO event=SHIPPED order_id=ORD-10315 carrier=UPS
+2026-12-02T18:35:06-05:00 level=INFO event=SHIPPED order_id=ORD-10111 carrier=CanadaPost
+2026-12-02T18:40:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10002 customer=C1048 product_id=P108 qty=2 amount=218.00
+2026-12-02T18:40:43-05:00 level=INFO event=PAYMENT order_id=ORD-10002 payment=MASTERCARD result=APPROVED latency_ms=720
+2026-12-02T18:42:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10435 customer=C1108 product_id=P108 qty=2 amount=218.00
+2026-12-02T18:43:06-05:00 level=INFO event=PAYMENT order_id=ORD-10435 payment=VISA result=APPROVED latency_ms=308
+2026-12-02T18:48:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10335 customer=C1043 product_id=P110 qty=1 amount=119.00
+2026-12-02T18:48:42-05:00 level=INFO event=PAYMENT order_id=ORD-10335 payment=VISA result=APPROVED latency_ms=396
+2026-12-02T18:54:54-05:00 level=INFO event=SHIPPED order_id=ORD-10598 carrier=Purolator
+2026-12-02T18:57:22-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10406 customer=C1068 product_id=P108 qty=1 amount=109.00
+2026-12-02T18:57:59-05:00 level=INFO event=PAYMENT order_id=ORD-10406 payment=VISA result=APPROVED latency_ms=862
+2026-12-02T19:03:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10006 customer=C1094 product_id=P101 qty=1 amount=129.99
+2026-12-02T19:03:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10400 customer=C1008 product_id=P110 qty=2 amount=238.00
+2026-12-02T19:04:20-05:00 level=INFO event=PAYMENT order_id=ORD-10006 payment=VISA result=APPROVED latency_ms=661
+2026-12-02T19:05:05-05:00 level=WARN event=PAYMENT order_id=ORD-10400 payment=VISA result=DECLINED latency_ms=2005
+2026-12-02T19:05:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10426 customer=C1056 product_id=P102 qty=3 amount=447.00
+2026-12-02T19:06:30-05:00 level=INFO event=PAYMENT order_id=ORD-10426 payment=PAYPAL result=APPROVED latency_ms=794
+2026-12-02T19:07:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10338 customer=C1118 product_id=P102 qty=1 amount=149.00
+2026-12-02T19:07:52-05:00 level=WARN event=PAYMENT order_id=ORD-10338 payment=VISA result=DECLINED latency_ms=1576
+2026-12-02T19:12:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10207 customer=C1093 product_id=P104 qty=1 amount=189.00
+2026-12-02T19:13:18-05:00 level=INFO event=PAYMENT order_id=ORD-10207 payment=VISA result=APPROVED latency_ms=892
+2026-12-02T19:17:47-05:00 level=INFO event=SHIPPED order_id=ORD-10023 carrier=UPS
+2026-12-02T19:21:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10443 customer=C1081 product_id=P108 qty=1 amount=109.00
+2026-12-02T19:22:06-05:00 level=INFO event=PAYMENT order_id=ORD-10443 payment=VISA result=APPROVED latency_ms=779
+2026-12-02T19:26:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10287 customer=C1067 product_id=P105 qty=1 amount=79.99
+2026-12-02T19:28:25-05:00 level=INFO event=PAYMENT order_id=ORD-10287 payment=AMEX result=APPROVED latency_ms=613
+2026-12-02T19:36:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10413 customer=C1093 product_id=P102 qty=2 amount=298.00
+2026-12-02T19:36:46-05:00 level=WARN event=PAYMENT order_id=ORD-10413 payment=VISA result=DECLINED latency_ms=761
+2026-12-02T19:37:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10095 customer=C1002 product_id=P110 qty=1 amount=119.00
+2026-12-02T19:37:43-05:00 level=INFO event=PAYMENT order_id=ORD-10095 payment=VISA result=APPROVED latency_ms=450
+2026-12-02T19:46:43-05:00 level=INFO event=SHIPPED order_id=ORD-10002 carrier=UPS
+2026-12-02T19:49:52-05:00 level=INFO event=SHIPPED order_id=ORD-10415 carrier=Purolator
+2026-12-02T19:55:42-05:00 level=INFO event=SHIPPED order_id=ORD-10381 carrier=CanadaPost
+2026-12-02T19:56:17-05:00 level=INFO event=SHIPPED order_id=ORD-10557 carrier=CanadaPost
+2026-12-02T20:05:24-05:00 level=INFO event=SHIPPED order_id=ORD-10118 carrier=UPS
+2026-12-02T20:18:50-05:00 level=INFO event=SHIPPED order_id=ORD-10548 carrier=CanadaPost
+2026-12-02T20:32:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10577 customer=C1069 product_id=P110 qty=1 amount=119.00
+2026-12-02T20:33:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10498 customer=C1085 product_id=P109 qty=1 amount=29.00
+2026-12-02T20:33:36-05:00 level=INFO event=PAYMENT order_id=ORD-10577 payment=MASTERCARD result=APPROVED latency_ms=818
+2026-12-02T20:34:01-05:00 level=INFO event=PAYMENT order_id=ORD-10498 payment=AMEX result=APPROVED latency_ms=509
+2026-12-02T20:44:33-05:00 level=INFO event=SHIPPED order_id=ORD-10325 carrier=UPS
+2026-12-02T20:46:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10512 customer=C1113 product_id=P108 qty=2 amount=218.00
+2026-12-02T20:47:13-05:00 level=INFO event=PAYMENT order_id=ORD-10512 payment=PAYPAL result=APPROVED latency_ms=603
+2026-12-02T20:53:04-05:00 level=INFO event=SHIPPED order_id=ORD-10217 carrier=CanadaPost
+2026-12-02T21:00:06-05:00 level=INFO event=SHIPPED order_id=ORD-10435 carrier=Purolator
+2026-12-02T21:03:49-05:00 level=INFO event=SHIPPED order_id=ORD-10412 carrier=CanadaPost
+2026-12-02T21:12:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10143 customer=C1091 product_id=P108 qty=1 amount=109.00
+2026-12-02T21:13:59-05:00 level=INFO event=PAYMENT order_id=ORD-10143 payment=VISA result=APPROVED latency_ms=869
+2026-12-02T21:25:39-05:00 level=INFO event=SHIPPED order_id=ORD-10065 carrier=CanadaPost
+2026-12-02T21:47:02-05:00 level=INFO event=SHIPPED order_id=ORD-10236 carrier=CanadaPost
+2026-12-02T21:51:20-05:00 level=INFO event=SHIPPED order_id=ORD-10001 carrier=Purolator
+2026-12-02T21:52:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10005 customer=C1107 product_id=P107 qty=1 amount=89.00
+2026-12-02T21:52:22-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10331 customer=C1058 product_id=P101 qty=1 amount=129.99
+2026-12-02T21:52:23-05:00 level=INFO event=PAYMENT order_id=ORD-10005 payment=AMEX result=APPROVED latency_ms=801
+2026-12-02T21:52:54-05:00 level=INFO event=PAYMENT order_id=ORD-10331 payment=VISA result=APPROVED latency_ms=880
+2026-12-02T22:13:03-05:00 level=INFO event=SHIPPED order_id=ORD-10349 carrier=CanadaPost
+2026-12-02T22:33:13-05:00 level=INFO event=SHIPPED order_id=ORD-10512 carrier=Purolator
+2026-12-02T22:42:59-05:00 level=INFO event=SHIPPED order_id=ORD-10406 carrier=CanadaPost
+2026-12-02T22:54:24-05:00 level=INFO event=SHIPPED order_id=ORD-10314 carrier=Purolator
+2026-12-02T23:09:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10036 customer=C1047 product_id=P111 qty=1 amount=59.99
+2026-12-02T23:10:01-05:00 level=INFO event=PAYMENT order_id=ORD-10036 payment=VISA result=APPROVED latency_ms=642
+2026-12-02T23:33:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10554 customer=C1067 product_id=P109 qty=3 amount=87.00
+2026-12-02T23:34:20-05:00 level=INFO event=PAYMENT order_id=ORD-10554 payment=VISA result=APPROVED latency_ms=206
+2026-12-02T23:42:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10594 customer=C1005 product_id=P109 qty=1 amount=29.00
+2026-12-02T23:42:59-05:00 level=INFO event=PAYMENT order_id=ORD-10594 payment=VISA result=APPROVED latency_ms=551
+2026-12-02T23:51:41-05:00 level=INFO event=SHIPPED order_id=ORD-10383 carrier=CanadaPost
+2026-12-03T00:00:01-05:00 level=INFO event=SHIPPED order_id=ORD-10498 carrier=Purolator
+2026-12-03T00:20:59-05:00 level=INFO event=SHIPPED order_id=ORD-10594 carrier=UPS
+2026-12-03T00:22:29-05:00 level=INFO event=SHIPPED order_id=ORD-10587 carrier=Purolator
+2026-12-03T00:28:54-05:00 level=INFO event=SHIPPED order_id=ORD-10331 carrier=CanadaPost
+2026-12-03T00:33:58-05:00 level=INFO event=SHIPPED order_id=ORD-10401 carrier=Purolator
+2026-12-03T00:56:30-05:00 level=INFO event=SHIPPED order_id=ORD-10426 carrier=Purolator
+2026-12-03T01:02:23-05:00 level=INFO event=SHIPPED order_id=ORD-10005 carrier=UPS
+2026-12-03T01:40:01-05:00 level=INFO event=SHIPPED order_id=ORD-10036 carrier=Purolator
+2026-12-03T01:51:25-05:00 level=INFO event=SHIPPED order_id=ORD-10538 carrier=Purolator
+2026-12-03T02:15:42-05:00 level=INFO event=SHIPPED order_id=ORD-10335 carrier=UPS
+2026-12-03T02:23:02-05:00 level=INFO event=SHIPPED order_id=ORD-10519 carrier=UPS
+2026-12-03T03:12:59-05:00 level=INFO event=SHIPPED order_id=ORD-10143 carrier=CanadaPost
+2026-12-03T03:22:25-05:00 level=INFO event=SHIPPED order_id=ORD-10287 carrier=Purolator
+2026-12-03T04:11:20-05:00 level=INFO event=SHIPPED order_id=ORD-10006 carrier=Purolator
+2026-12-03T04:20:36-05:00 level=INFO event=SHIPPED order_id=ORD-10577 carrier=Purolator
+2026-12-03T04:26:43-05:00 level=INFO event=SHIPPED order_id=ORD-10095 carrier=Purolator
+2026-12-03T05:17:06-05:00 level=INFO event=SHIPPED order_id=ORD-10443 carrier=Purolator
+2026-12-03T06:22:20-05:00 level=INFO event=SHIPPED order_id=ORD-10554 carrier=CanadaPost
+2026-12-03T07:04:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10134 customer=C1055 product_id=P106 qty=1 amount=19.99
+2026-12-03T07:05:28-05:00 level=INFO event=PAYMENT order_id=ORD-10134 payment=VISA result=APPROVED latency_ms=375
+2026-12-03T07:10:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10296 customer=C1060 product_id=P102 qty=1 amount=149.00
+2026-12-03T07:11:57-05:00 level=INFO event=PAYMENT order_id=ORD-10296 payment=AMEX result=APPROVED latency_ms=405
+2026-12-03T07:28:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10551 customer=C1035 product_id=P104 qty=1 amount=189.00
+2026-12-03T07:28:58-05:00 level=INFO event=PAYMENT order_id=ORD-10551 payment=AMEX result=APPROVED latency_ms=495
+2026-12-03T07:55:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10050 customer=C1021 product_id=P107 qty=1 amount=89.00
+2026-12-03T07:56:11-05:00 level=INFO event=PAYMENT order_id=ORD-10050 payment=PAYPAL result=APPROVED latency_ms=731
+2026-12-03T08:04:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10526 customer=C1026 product_id=P112 qty=1 amount=34.99
+2026-12-03T08:05:28-05:00 level=INFO event=PAYMENT order_id=ORD-10526 payment=VISA result=APPROVED latency_ms=739
+2026-12-03T08:06:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10018 customer=C1006 product_id=P102 qty=1 amount=149.00
+2026-12-03T08:07:05-05:00 level=WARN event=PAYMENT order_id=ORD-10018 payment=VISA result=DECLINED latency_ms=747
+2026-12-03T08:07:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10307 customer=C1021 product_id=P102 qty=1 amount=149.00
+2026-12-03T08:07:31-05:00 level=INFO event=PAYMENT order_id=ORD-10307 payment=PAYPAL result=APPROVED latency_ms=283
+2026-12-03T08:19:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10117 customer=C1016 product_id=P112 qty=1 amount=34.99
+2026-12-03T08:20:20-05:00 level=INFO event=PAYMENT order_id=ORD-10117 payment=VISA result=APPROVED latency_ms=459
+2026-12-03T08:32:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10190 customer=C1021 product_id=P112 qty=1 amount=34.99
+2026-12-03T08:33:26-05:00 level=INFO event=PAYMENT order_id=ORD-10190 payment=PAYPAL result=APPROVED latency_ms=872
+2026-12-03T08:44:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10039 customer=C1100 product_id=P111 qty=1 amount=59.99
+2026-12-03T08:45:13-05:00 level=INFO event=PAYMENT order_id=ORD-10039 payment=PAYPAL result=APPROVED latency_ms=189
+2026-12-03T09:04:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10104 customer=C1089 product_id=P104 qty=2 amount=378.00
+2026-12-03T09:04:51-05:00 level=INFO event=PAYMENT order_id=ORD-10104 payment=VISA result=APPROVED latency_ms=860
+2026-12-03T09:09:28-05:00 level=INFO event=SHIPPED order_id=ORD-10526 carrier=CanadaPost
+2026-12-03T09:12:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10367 customer=C1099 product_id=P102 qty=2 amount=298.00
+2026-12-03T09:13:02-05:00 level=INFO event=PAYMENT order_id=ORD-10367 payment=MASTERCARD result=APPROVED latency_ms=868
+2026-12-03T09:22:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10348 customer=C1011 product_id=P108 qty=2 amount=218.00
+2026-12-03T09:22:32-05:00 level=INFO event=PAYMENT order_id=ORD-10348 payment=MASTERCARD result=APPROVED latency_ms=750
+2026-12-03T09:35:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10366 customer=C1052 product_id=P103 qty=1 amount=24.50
+2026-12-03T09:35:36-05:00 level=INFO event=PAYMENT order_id=ORD-10366 payment=MASTERCARD result=APPROVED latency_ms=561
+2026-12-03T09:43:31-05:00 level=INFO event=SHIPPED order_id=ORD-10307 carrier=UPS
+2026-12-03T10:02:02-05:00 level=INFO event=SHIPPED order_id=ORD-10367 carrier=UPS
+2026-12-03T10:02:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10070 customer=C1043 product_id=P102 qty=3 amount=447.00
+2026-12-03T10:03:51-05:00 level=INFO event=PAYMENT order_id=ORD-10070 payment=VISA result=APPROVED latency_ms=889
+2026-12-03T10:05:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10256 customer=C1078 product_id=P107 qty=1 amount=89.00
+2026-12-03T10:06:33-05:00 level=INFO event=PAYMENT order_id=ORD-10256 payment=MASTERCARD result=APPROVED latency_ms=190
+2026-12-03T10:14:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10496 customer=C1098 product_id=P111 qty=3 amount=179.97
+2026-12-03T10:15:49-05:00 level=INFO event=PAYMENT order_id=ORD-10496 payment=VISA result=APPROVED latency_ms=264
+2026-12-03T10:17:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10491 customer=C1032 product_id=P106 qty=1 amount=19.99
+2026-12-03T10:17:52-05:00 level=INFO event=PAYMENT order_id=ORD-10491 payment=MASTERCARD result=APPROVED latency_ms=532
+2026-12-03T10:32:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10499 customer=C1035 product_id=P104 qty=3 amount=567.00
+2026-12-03T10:33:02-05:00 level=INFO event=PAYMENT order_id=ORD-10499 payment=VISA result=APPROVED latency_ms=279
+2026-12-03T10:34:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10269 customer=C1044 product_id=P111 qty=1 amount=59.99
+2026-12-03T10:36:06-05:00 level=INFO event=PAYMENT order_id=ORD-10269 payment=MASTERCARD result=APPROVED latency_ms=661
+2026-12-03T10:38:26-05:00 level=INFO event=SHIPPED order_id=ORD-10190 carrier=CanadaPost
+2026-12-03T10:42:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10102 customer=C1027 product_id=P108 qty=1 amount=109.00
+2026-12-03T10:43:45-05:00 level=INFO event=PAYMENT order_id=ORD-10102 payment=AMEX result=APPROVED latency_ms=744
+2026-12-03T10:50:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10063 customer=C1046 product_id=P101 qty=2 amount=259.98
+2026-12-03T10:51:44-05:00 level=WARN event=PAYMENT order_id=ORD-10063 payment=MASTERCARD result=DECLINED latency_ms=2227
+2026-12-03T10:56:11-05:00 level=INFO event=SHIPPED order_id=ORD-10050 carrier=UPS
+2026-12-03T10:56:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10555 customer=C1091 product_id=P102 qty=2 amount=298.00
+2026-12-03T10:57:23-05:00 level=INFO event=PAYMENT order_id=ORD-10555 payment=MASTERCARD result=APPROVED latency_ms=393
+2026-12-03T11:03:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10003 customer=C1061 product_id=P108 qty=1 amount=109.00
+2026-12-03T11:04:24-05:00 level=INFO event=PAYMENT order_id=ORD-10003 payment=MASTERCARD result=APPROVED latency_ms=366
+2026-12-03T11:06:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10103 customer=C1019 product_id=P111 qty=1 amount=59.99
+2026-12-03T11:06:27-05:00 level=INFO event=PAYMENT order_id=ORD-10103 payment=VISA result=APPROVED latency_ms=356
+2026-12-03T11:07:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10455 customer=C1093 product_id=P108 qty=1 amount=109.00
+2026-12-03T11:07:58-05:00 level=INFO event=SHIPPED order_id=ORD-10551 carrier=UPS
+2026-12-03T11:08:39-05:00 level=INFO event=PAYMENT order_id=ORD-10455 payment=VISA result=APPROVED latency_ms=303
+2026-12-03T11:11:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10008 customer=C1087 product_id=P105 qty=1 amount=79.99
+2026-12-03T11:12:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10424 customer=C1098 product_id=P102 qty=1 amount=149.00
+2026-12-03T11:13:01-05:00 level=INFO event=PAYMENT order_id=ORD-10424 payment=VISA result=APPROVED latency_ms=851
+2026-12-03T11:13:09-05:00 level=INFO event=PAYMENT order_id=ORD-10008 payment=VISA result=APPROVED latency_ms=389
+2026-12-03T11:19:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10562 customer=C1003 product_id=P101 qty=1 amount=129.99
+2026-12-03T11:20:48-05:00 level=INFO event=PAYMENT order_id=ORD-10562 payment=AMEX result=APPROVED latency_ms=880
+2026-12-03T11:22:06-05:00 level=INFO event=SHIPPED order_id=ORD-10269 carrier=Purolator
+2026-12-03T11:37:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10361 customer=C1088 product_id=P103 qty=1 amount=24.50
+2026-12-03T11:38:01-05:00 level=INFO event=PAYMENT order_id=ORD-10361 payment=PAYPAL result=APPROVED latency_ms=288
+2026-12-03T11:39:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10297 customer=C1066 product_id=P103 qty=1 amount=24.50
+2026-12-03T11:40:39-05:00 level=INFO event=PAYMENT order_id=ORD-10297 payment=PAYPAL result=APPROVED latency_ms=851
+2026-12-03T11:43:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10082 customer=C1009 product_id=P106 qty=1 amount=19.99
+2026-12-03T11:44:45-05:00 level=INFO event=PAYMENT order_id=ORD-10082 payment=MASTERCARD result=APPROVED latency_ms=330
+2026-12-03T11:46:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10390 customer=C1097 product_id=P111 qty=1 amount=59.99
+2026-12-03T11:46:33-05:00 level=INFO event=PAYMENT order_id=ORD-10390 payment=VISA result=APPROVED latency_ms=724
+2026-12-03T12:00:32-05:00 level=INFO event=SHIPPED order_id=ORD-10348 carrier=UPS
+2026-12-03T12:18:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10195 customer=C1108 product_id=P103 qty=2 amount=49.00
+2026-12-03T12:20:18-05:00 level=INFO event=PAYMENT order_id=ORD-10195 payment=VISA result=APPROVED latency_ms=876
+2026-12-03T12:26:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10060 customer=C1033 product_id=P112 qty=1 amount=34.99
+2026-12-03T12:26:53-05:00 level=INFO event=PAYMENT order_id=ORD-10060 payment=MASTERCARD result=APPROVED latency_ms=310
+2026-12-03T12:37:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10047 customer=C1051 product_id=P103 qty=1 amount=24.50
+2026-12-03T12:37:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10322 customer=C1005 product_id=P111 qty=1 amount=59.99
+2026-12-03T12:37:54-05:00 level=INFO event=PAYMENT order_id=ORD-10047 payment=VISA result=APPROVED latency_ms=591
+2026-12-03T12:38:40-05:00 level=WARN event=PAYMENT order_id=ORD-10322 payment=PAYPAL result=DECLINED latency_ms=2090
+2026-12-03T12:41:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10027 customer=C1030 product_id=P110 qty=1 amount=119.00
+2026-12-03T12:41:47-05:00 level=INFO event=PAYMENT order_id=ORD-10027 payment=MASTERCARD result=APPROVED latency_ms=274
+2026-12-03T12:48:39-05:00 level=INFO event=SHIPPED order_id=ORD-10297 carrier=Purolator
+2026-12-03T12:58:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10566 customer=C1021 product_id=P108 qty=2 amount=218.00
+2026-12-03T12:59:20-05:00 level=INFO event=PAYMENT order_id=ORD-10566 payment=VISA result=APPROVED latency_ms=426
+2026-12-03T13:04:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10262 customer=C1027 product_id=P109 qty=2 amount=58.00
+2026-12-03T13:05:25-05:00 level=INFO event=PAYMENT order_id=ORD-10262 payment=PAYPAL result=APPROVED latency_ms=201
+2026-12-03T13:19:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10504 customer=C1016 product_id=P102 qty=1 amount=149.00
+2026-12-03T13:21:11-05:00 level=INFO event=PAYMENT order_id=ORD-10504 payment=MASTERCARD result=APPROVED latency_ms=689
+2026-12-03T13:29:27-05:00 level=INFO event=SHIPPED order_id=ORD-10103 carrier=CanadaPost
+2026-12-03T13:29:47-05:00 level=INFO event=SHIPPED order_id=ORD-10027 carrier=UPS
+2026-12-03T13:42:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10360 customer=C1056 product_id=P107 qty=1 amount=89.00
+2026-12-03T13:43:30-05:00 level=INFO event=PAYMENT order_id=ORD-10360 payment=MASTERCARD result=APPROVED latency_ms=246
+2026-12-03T13:46:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10051 customer=C1102 product_id=P105 qty=1 amount=79.99
+2026-12-03T13:47:12-05:00 level=WARN event=PAYMENT order_id=ORD-10051 payment=MASTERCARD result=DECLINED latency_ms=2215
+2026-12-03T13:48:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10181 customer=C1096 product_id=P104 qty=3 amount=567.00
+2026-12-03T13:49:48-05:00 level=INFO event=PAYMENT order_id=ORD-10181 payment=PAYPAL result=APPROVED latency_ms=415
+2026-12-03T14:01:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10303 customer=C1001 product_id=P105 qty=1 amount=79.99
+2026-12-03T14:02:38-05:00 level=INFO event=PAYMENT order_id=ORD-10303 payment=MASTERCARD result=APPROVED latency_ms=701
+2026-12-03T14:09:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10396 customer=C1014 product_id=P112 qty=1 amount=34.99
+2026-12-03T14:10:33-05:00 level=INFO event=SHIPPED order_id=ORD-10256 carrier=UPS
+2026-12-03T14:10:35-05:00 level=INFO event=PAYMENT order_id=ORD-10396 payment=VISA result=APPROVED latency_ms=879
+2026-12-03T14:15:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10385 customer=C1007 product_id=P104 qty=1 amount=189.00
+2026-12-03T14:16:04-05:00 level=WARN event=PAYMENT order_id=ORD-10385 payment=VISA result=DECLINED latency_ms=2263
+2026-12-03T14:16:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10091 customer=C1117 product_id=P107 qty=1 amount=89.00
+2026-12-03T14:17:41-05:00 level=INFO event=PAYMENT order_id=ORD-10091 payment=AMEX result=APPROVED latency_ms=230
+2026-12-03T14:26:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10180 customer=C1008 product_id=P103 qty=1 amount=24.50
+2026-12-03T14:27:38-05:00 level=INFO event=PAYMENT order_id=ORD-10180 payment=VISA result=APPROVED latency_ms=613
+2026-12-03T14:29:45-05:00 level=INFO event=SHIPPED order_id=ORD-10102 carrier=CanadaPost
+2026-12-03T14:37:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10087 customer=C1051 product_id=P101 qty=2 amount=259.98
+2026-12-03T14:38:33-05:00 level=INFO event=PAYMENT order_id=ORD-10087 payment=VISA result=APPROVED latency_ms=897
+2026-12-03T14:42:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10422 customer=C1103 product_id=P101 qty=2 amount=259.98
+2026-12-03T14:42:50-05:00 level=INFO event=PAYMENT order_id=ORD-10422 payment=VISA result=APPROVED latency_ms=642
+2026-12-03T14:46:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10177 customer=C1096 product_id=P101 qty=1 amount=129.99
+2026-12-03T14:46:54-05:00 level=INFO event=PAYMENT order_id=ORD-10177 payment=VISA result=APPROVED latency_ms=619
+2026-12-03T14:56:36-05:00 level=INFO event=SHIPPED order_id=ORD-10366 carrier=CanadaPost
+2026-12-03T15:00:51-05:00 level=INFO event=SHIPPED order_id=ORD-10104 carrier=CanadaPost
+2026-12-03T15:00:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10200 customer=C1030 product_id=P111 qty=1 amount=59.99
+2026-12-03T15:02:10-05:00 level=INFO event=PAYMENT order_id=ORD-10200 payment=VISA result=APPROVED latency_ms=255
+2026-12-03T15:07:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10130 customer=C1037 product_id=P105 qty=2 amount=159.98
+2026-12-03T15:07:30-05:00 level=INFO event=PAYMENT order_id=ORD-10130 payment=PAYPAL result=APPROVED latency_ms=449
+2026-12-03T15:10:51-05:00 level=INFO event=SHIPPED order_id=ORD-10070 carrier=UPS
+2026-12-03T15:15:45-05:00 level=INFO event=SHIPPED order_id=ORD-10082 carrier=CanadaPost
+2026-12-03T15:21:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10291 customer=C1011 product_id=P112 qty=1 amount=34.99
+2026-12-03T15:22:10-05:00 level=INFO event=PAYMENT order_id=ORD-10291 payment=PAYPAL result=APPROVED latency_ms=470
+2026-12-03T15:22:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10320 customer=C1093 product_id=P111 qty=1 amount=59.99
+2026-12-03T15:23:11-05:00 level=INFO event=PAYMENT order_id=ORD-10320 payment=MASTERCARD result=APPROVED latency_ms=877
+2026-12-03T15:27:41-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10313 customer=C1021 product_id=P103 qty=3 amount=73.50
+2026-12-03T15:27:51-05:00 level=INFO event=PAYMENT order_id=ORD-10313 payment=VISA result=APPROVED latency_ms=858
+2026-12-03T15:27:57-05:00 level=INFO event=SHIPPED order_id=ORD-10296 carrier=CanadaPost
+2026-12-03T15:29:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10421 customer=C1066 product_id=P108 qty=1 amount=109.00
+2026-12-03T15:30:40-05:00 level=INFO event=PAYMENT order_id=ORD-10421 payment=VISA result=APPROVED latency_ms=692
+2026-12-03T15:32:18-05:00 level=INFO event=SHIPPED order_id=ORD-10195 carrier=Purolator
+2026-12-03T15:36:23-05:00 level=INFO event=SHIPPED order_id=ORD-10555 carrier=CanadaPost
+2026-12-03T16:00:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10532 customer=C1052 product_id=P102 qty=1 amount=149.00
+2026-12-03T16:01:24-05:00 level=INFO event=PAYMENT order_id=ORD-10532 payment=VISA result=APPROVED latency_ms=775
+2026-12-03T16:02:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10492 customer=C1066 product_id=P108 qty=2 amount=218.00
+2026-12-03T16:03:49-05:00 level=INFO event=PAYMENT order_id=ORD-10492 payment=VISA result=APPROVED latency_ms=277
+2026-12-03T16:04:49-05:00 level=INFO event=SHIPPED order_id=ORD-10496 carrier=CanadaPost
+2026-12-03T16:09:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10080 customer=C1058 product_id=P107 qty=1 amount=89.00
+2026-12-03T16:10:27-05:00 level=INFO event=PAYMENT order_id=ORD-10080 payment=MASTERCARD result=APPROVED latency_ms=756
+2026-12-03T16:18:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10460 customer=C1002 product_id=P102 qty=1 amount=149.00
+2026-12-03T16:19:29-05:00 level=INFO event=PAYMENT order_id=ORD-10460 payment=VISA result=APPROVED latency_ms=781
+2026-12-03T16:20:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10033 customer=C1110 product_id=P101 qty=1 amount=129.99
+2026-12-03T16:21:47-05:00 level=INFO event=PAYMENT order_id=ORD-10033 payment=AMEX result=APPROVED latency_ms=853
+2026-12-03T16:23:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10553 customer=C1001 product_id=P109 qty=1 amount=29.00
+2026-12-03T16:25:21-05:00 level=INFO event=PAYMENT order_id=ORD-10553 payment=MASTERCARD result=APPROVED latency_ms=377
+2026-12-03T16:25:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10414 customer=C1016 product_id=P107 qty=1 amount=89.00
+2026-12-03T16:26:10-05:00 level=INFO event=PAYMENT order_id=ORD-10414 payment=PAYPAL result=APPROVED latency_ms=691
+2026-12-03T16:40:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10007 customer=C1022 product_id=P101 qty=1 amount=129.99
+2026-12-03T16:40:28-05:00 level=INFO event=PAYMENT order_id=ORD-10007 payment=VISA result=APPROVED latency_ms=518
+2026-12-03T16:41:41-05:00 level=INFO event=SHIPPED order_id=ORD-10091 carrier=UPS
+2026-12-03T16:44:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10179 customer=C1085 product_id=P108 qty=1 amount=109.00
+2026-12-03T16:44:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10593 customer=C1065 product_id=P105 qty=1 amount=79.99
+2026-12-03T16:44:55-05:00 level=INFO event=PAYMENT order_id=ORD-10593 payment=VISA result=APPROVED latency_ms=772
+2026-12-03T16:45:13-05:00 level=INFO event=PAYMENT order_id=ORD-10179 payment=MASTERCARD result=APPROVED latency_ms=232
+2026-12-03T16:46:01-05:00 level=INFO event=SHIPPED order_id=ORD-10361 carrier=CanadaPost
+2026-12-03T16:47:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10539 customer=C1084 product_id=P102 qty=1 amount=149.00
+2026-12-03T16:47:58-05:00 level=INFO event=PAYMENT order_id=ORD-10539 payment=MASTERCARD result=APPROVED latency_ms=864
+2026-12-03T16:48:54-05:00 level=INFO event=SHIPPED order_id=ORD-10177 carrier=Purolator
+2026-12-03T16:56:28-05:00 level=INFO event=SHIPPED order_id=ORD-10134 carrier=UPS
+2026-12-03T17:05:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10058 customer=C1086 product_id=P106 qty=2 amount=39.98
+2026-12-03T17:06:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10549 customer=C1008 product_id=P107 qty=1 amount=89.00
+2026-12-03T17:06:40-05:00 level=INFO event=PAYMENT order_id=ORD-10058 payment=AMEX result=APPROVED latency_ms=764
+2026-12-03T17:06:40-05:00 level=INFO event=PAYMENT order_id=ORD-10549 payment=PAYPAL result=APPROVED latency_ms=659
+2026-12-03T17:09:25-05:00 level=INFO event=SHIPPED order_id=ORD-10262 carrier=CanadaPost
+2026-12-03T17:18:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10433 customer=C1072 product_id=P111 qty=1 amount=59.99
+2026-12-03T17:19:20-05:00 level=INFO event=PAYMENT order_id=ORD-10433 payment=PAYPAL result=APPROVED latency_ms=298
+2026-12-03T17:26:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10024 customer=C1084 product_id=P109 qty=2 amount=58.00
+2026-12-03T17:26:55-05:00 level=INFO event=PAYMENT order_id=ORD-10024 payment=PAYPAL result=APPROVED latency_ms=368
+2026-12-03T17:33:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10376 customer=C1026 product_id=P102 qty=2 amount=298.00
+2026-12-03T17:34:33-05:00 level=INFO event=PAYMENT order_id=ORD-10376 payment=VISA result=APPROVED latency_ms=614
+2026-12-03T17:43:20-05:00 level=INFO event=SHIPPED order_id=ORD-10566 carrier=UPS
+2026-12-03T17:49:48-05:00 level=INFO event=SHIPPED order_id=ORD-10181 carrier=Purolator
+2026-12-03T17:51:47-05:00 level=INFO event=SHIPPED order_id=ORD-10033 carrier=CanadaPost
+2026-12-03T17:55:20-05:00 level=INFO event=SHIPPED order_id=ORD-10117 carrier=UPS
+2026-12-03T17:55:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10388 customer=C1051 product_id=P111 qty=1 amount=59.99
+2026-12-03T17:56:46-05:00 level=INFO event=PAYMENT order_id=ORD-10388 payment=VISA result=APPROVED latency_ms=265
+2026-12-03T18:17:24-05:00 level=INFO event=SHIPPED order_id=ORD-10003 carrier=Purolator
+2026-12-03T18:18:01-05:00 level=INFO event=SHIPPED order_id=ORD-10424 carrier=Purolator
+2026-12-03T18:22:27-05:00 level=INFO event=SHIPPED order_id=ORD-10080 carrier=UPS
+2026-12-03T18:26:02-05:00 level=INFO event=SHIPPED order_id=ORD-10499 carrier=CanadaPost
+2026-12-03T18:28:29-05:00 level=INFO event=SHIPPED order_id=ORD-10460 carrier=UPS
+2026-12-03T18:29:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10299 customer=C1010 product_id=P104 qty=2 amount=378.00
+2026-12-03T18:30:47-05:00 level=INFO event=PAYMENT order_id=ORD-10299 payment=VISA result=APPROVED latency_ms=738
+2026-12-03T18:40:42-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10187 customer=C1047 product_id=P112 qty=1 amount=34.99
+2026-12-03T18:42:04-05:00 level=INFO event=PAYMENT order_id=ORD-10187 payment=AMEX result=APPROVED latency_ms=489
+2026-12-03T18:43:11-05:00 level=INFO event=SHIPPED order_id=ORD-10320 carrier=Purolator
+2026-12-03T18:48:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10346 customer=C1050 product_id=P105 qty=2 amount=159.98
+2026-12-03T18:48:55-05:00 level=INFO event=PAYMENT order_id=ORD-10346 payment=VISA result=APPROVED latency_ms=275
+2026-12-03T18:49:51-05:00 level=INFO event=SHIPPED order_id=ORD-10313 carrier=CanadaPost
+2026-12-03T18:49:58-05:00 level=INFO event=SHIPPED order_id=ORD-10539 carrier=Purolator
+2026-12-03T19:04:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10502 customer=C1089 product_id=P104 qty=1 amount=189.00
+2026-12-03T19:04:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10386 customer=C1012 product_id=P106 qty=1 amount=19.99
+2026-12-03T19:05:06-05:00 level=INFO event=PAYMENT order_id=ORD-10502 payment=VISA result=APPROVED latency_ms=633
+2026-12-03T19:05:37-05:00 level=WARN event=PAYMENT order_id=ORD-10386 payment=MASTERCARD result=DECLINED latency_ms=577
+2026-12-03T19:08:21-05:00 level=INFO event=SHIPPED order_id=ORD-10553 carrier=CanadaPost
+2026-12-03T19:20:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10226 customer=C1092 product_id=P104 qty=2 amount=378.00
+2026-12-03T19:21:43-05:00 level=INFO event=PAYMENT order_id=ORD-10226 payment=MASTERCARD result=APPROVED latency_ms=462
+2026-12-03T19:21:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10281 customer=C1031 product_id=P103 qty=1 amount=24.50
+2026-12-03T19:22:00-05:00 level=INFO event=PAYMENT order_id=ORD-10281 payment=MASTERCARD result=APPROVED latency_ms=747
+2026-12-03T19:27:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10368 customer=C1007 product_id=P108 qty=1 amount=109.00
+2026-12-03T19:29:18-05:00 level=INFO event=PAYMENT order_id=ORD-10368 payment=VISA result=APPROVED latency_ms=775
+2026-12-03T19:32:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10175 customer=C1054 product_id=P110 qty=1 amount=119.00
+2026-12-03T19:33:33-05:00 level=INFO event=SHIPPED order_id=ORD-10390 carrier=Purolator
+2026-12-03T19:33:45-05:00 level=INFO event=PAYMENT order_id=ORD-10175 payment=PAYPAL result=APPROVED latency_ms=870
+2026-12-03T19:35:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10176 customer=C1058 product_id=P101 qty=3 amount=389.97
+2026-12-03T19:36:03-05:00 level=INFO event=PAYMENT order_id=ORD-10176 payment=VISA result=APPROVED latency_ms=821
+2026-12-03T19:38:40-05:00 level=INFO event=SHIPPED order_id=ORD-10549 carrier=CanadaPost
+2026-12-03T19:57:11-05:00 level=INFO event=SHIPPED order_id=ORD-10504 carrier=Purolator
+2026-12-03T19:59:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10138 customer=C1117 product_id=P112 qty=2 amount=69.98
+2026-12-03T20:00:48-05:00 level=INFO event=PAYMENT order_id=ORD-10138 payment=VISA result=APPROVED latency_ms=730
+2026-12-03T20:03:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10384 customer=C1106 product_id=P110 qty=1 amount=119.00
+2026-12-03T20:05:15-05:00 level=INFO event=PAYMENT order_id=ORD-10384 payment=AMEX result=APPROVED latency_ms=360
+2026-12-03T20:08:22-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10017 customer=C1079 product_id=P111 qty=1 amount=59.99
+2026-12-03T20:08:47-05:00 level=INFO event=PAYMENT order_id=ORD-10017 payment=PAYPAL result=APPROVED latency_ms=532
+2026-12-03T20:09:09-05:00 level=INFO event=SHIPPED order_id=ORD-10008 carrier=UPS
+2026-12-03T20:13:52-05:00 level=INFO event=SHIPPED order_id=ORD-10491 carrier=UPS
+2026-12-03T20:16:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10275 customer=C1100 product_id=P107 qty=1 amount=89.00
+2026-12-03T20:16:37-05:00 level=INFO event=PAYMENT order_id=ORD-10275 payment=MASTERCARD result=APPROVED latency_ms=485
+2026-12-03T20:17:39-05:00 level=INFO event=SHIPPED order_id=ORD-10455 carrier=Purolator
+2026-12-03T20:28:33-05:00 level=INFO event=SHIPPED order_id=ORD-10087 carrier=UPS
+2026-12-03T20:46:50-05:00 level=INFO event=SHIPPED order_id=ORD-10422 carrier=CanadaPost
+2026-12-03T21:01:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10506 customer=C1053 product_id=P104 qty=2 amount=378.00
+2026-12-03T21:02:25-05:00 level=INFO event=PAYMENT order_id=ORD-10506 payment=VISA result=APPROVED latency_ms=649
+2026-12-03T21:07:48-05:00 level=INFO event=SHIPPED order_id=ORD-10562 carrier=UPS
+2026-12-03T21:18:40-05:00 level=INFO event=SHIPPED order_id=ORD-10058 carrier=CanadaPost
+2026-12-03T21:18:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10078 customer=C1080 product_id=P101 qty=2 amount=259.98
+2026-12-03T21:19:43-05:00 level=INFO event=SHIPPED order_id=ORD-10226 carrier=Purolator
+2026-12-03T21:19:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10453 customer=C1011 product_id=P106 qty=1 amount=19.99
+2026-12-03T21:20:12-05:00 level=INFO event=PAYMENT order_id=ORD-10453 payment=MASTERCARD result=APPROVED latency_ms=666
+2026-12-03T21:20:19-05:00 level=INFO event=PAYMENT order_id=ORD-10078 payment=VISA result=APPROVED latency_ms=323
+2026-12-03T21:28:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10364 customer=C1110 product_id=P106 qty=1 amount=19.99
+2026-12-03T21:28:48-05:00 level=INFO event=SHIPPED order_id=ORD-10138 carrier=CanadaPost
+2026-12-03T21:29:58-05:00 level=INFO event=PAYMENT order_id=ORD-10364 payment=PAYPAL result=APPROVED latency_ms=843
+2026-12-03T21:55:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10317 customer=C1022 product_id=P111 qty=1 amount=59.99
+2026-12-03T21:55:54-05:00 level=INFO event=PAYMENT order_id=ORD-10317 payment=MASTERCARD result=APPROVED latency_ms=205
+2026-12-03T21:58:33-05:00 level=INFO event=SHIPPED order_id=ORD-10376 carrier=Purolator
+2026-12-03T21:59:55-05:00 level=INFO event=SHIPPED order_id=ORD-10593 carrier=UPS
+2026-12-03T22:12:55-05:00 level=INFO event=SHIPPED order_id=ORD-10024 carrier=Purolator
+2026-12-03T22:13:38-05:00 level=INFO event=SHIPPED order_id=ORD-10303 carrier=UPS
+2026-12-03T22:15:53-05:00 level=INFO event=SHIPPED order_id=ORD-10060 carrier=CanadaPost
+2026-12-03T22:17:30-05:00 level=INFO event=SHIPPED order_id=ORD-10360 carrier=CanadaPost
+2026-12-03T22:38:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10029 customer=C1065 product_id=P105 qty=1 amount=79.99
+2026-12-03T22:39:16-05:00 level=INFO event=PAYMENT order_id=ORD-10029 payment=AMEX result=APPROVED latency_ms=747
+2026-12-03T22:45:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10362 customer=C1110 product_id=P101 qty=1 amount=129.99
+2026-12-03T22:46:26-05:00 level=INFO event=PAYMENT order_id=ORD-10362 payment=MASTERCARD result=APPROVED latency_ms=597
+2026-12-03T22:51:24-05:00 level=INFO event=SHIPPED order_id=ORD-10532 carrier=CanadaPost
+2026-12-03T22:56:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10113 customer=C1092 product_id=P103 qty=2 amount=49.00
+2026-12-03T22:56:42-05:00 level=INFO event=PAYMENT order_id=ORD-10113 payment=MASTERCARD result=APPROVED latency_ms=652
+2026-12-03T22:58:38-05:00 level=INFO event=SHIPPED order_id=ORD-10180 carrier=CanadaPost
+2026-12-03T23:26:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10133 customer=C1080 product_id=P112 qty=1 amount=34.99
+2026-12-03T23:27:11-05:00 level=INFO event=PAYMENT order_id=ORD-10133 payment=VISA result=APPROVED latency_ms=684
+2026-12-03T23:28:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10294 customer=C1114 product_id=P101 qty=2 amount=259.98
+2026-12-03T23:29:29-05:00 level=INFO event=PAYMENT order_id=ORD-10294 payment=VISA result=APPROVED latency_ms=615
+2026-12-03T23:29:55-05:00 level=INFO event=SHIPPED order_id=ORD-10346 carrier=CanadaPost
+2026-12-03T23:30:28-05:00 level=INFO event=SHIPPED order_id=ORD-10007 carrier=CanadaPost
+2026-12-03T23:32:49-05:00 level=INFO event=SHIPPED order_id=ORD-10492 carrier=CanadaPost
+2026-12-03T23:37:30-05:00 level=INFO event=SHIPPED order_id=ORD-10130 carrier=Purolator
+2026-12-03T23:37:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10255 customer=C1103 product_id=P106 qty=2 amount=39.98
+2026-12-03T23:38:19-05:00 level=INFO event=PAYMENT order_id=ORD-10255 payment=PAYPAL result=APPROVED latency_ms=267
+2026-12-04T00:33:15-05:00 level=INFO event=SHIPPED order_id=ORD-10384 carrier=CanadaPost
+2026-12-04T01:25:58-05:00 level=INFO event=SHIPPED order_id=ORD-10364 carrier=Purolator
+2026-12-04T01:32:04-05:00 level=INFO event=SHIPPED order_id=ORD-10187 carrier=CanadaPost
+2026-12-04T01:32:10-05:00 level=INFO event=SHIPPED order_id=ORD-10414 carrier=CanadaPost
+2026-12-04T02:01:46-05:00 level=INFO event=SHIPPED order_id=ORD-10388 carrier=Purolator
+2026-12-04T02:12:19-05:00 level=INFO event=SHIPPED order_id=ORD-10078 carrier=UPS
+2026-12-04T02:19:20-05:00 level=INFO event=SHIPPED order_id=ORD-10433 carrier=CanadaPost
+2026-12-04T02:28:37-05:00 level=INFO event=SHIPPED order_id=ORD-10275 carrier=UPS
+2026-12-04T02:56:47-05:00 level=INFO event=SHIPPED order_id=ORD-10299 carrier=UPS
+2026-12-04T03:04:06-05:00 level=INFO event=SHIPPED order_id=ORD-10502 carrier=CanadaPost
+2026-12-04T03:04:54-05:00 level=INFO event=SHIPPED order_id=ORD-10317 carrier=CanadaPost
+2026-12-04T03:10:03-05:00 level=INFO event=SHIPPED order_id=ORD-10176 carrier=UPS
+2026-12-04T03:19:25-05:00 level=INFO event=SHIPPED order_id=ORD-10506 carrier=UPS
+2026-12-04T03:54:16-05:00 level=INFO event=SHIPPED order_id=ORD-10029 carrier=Purolator
+2026-12-04T04:08:12-05:00 level=INFO event=SHIPPED order_id=ORD-10453 carrier=UPS
+2026-12-04T04:12:29-05:00 level=INFO event=SHIPPED order_id=ORD-10294 carrier=UPS
+2026-12-04T04:41:00-05:00 level=INFO event=SHIPPED order_id=ORD-10281 carrier=CanadaPost
+2026-12-04T05:00:45-05:00 level=INFO event=SHIPPED order_id=ORD-10175 carrier=CanadaPost
+2026-12-04T05:26:47-05:00 level=INFO event=SHIPPED order_id=ORD-10017 carrier=Purolator
+2026-12-04T06:59:42-05:00 level=INFO event=SHIPPED order_id=ORD-10113 carrier=CanadaPost
+2026-12-04T07:33:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10537 customer=C1043 product_id=P104 qty=1 amount=189.00
+2026-12-04T07:34:33-05:00 level=INFO event=PAYMENT order_id=ORD-10537 payment=AMEX result=APPROVED latency_ms=410
+2026-12-04T08:10:19-05:00 level=INFO event=SHIPPED order_id=ORD-10255 carrier=CanadaPost
+2026-12-04T08:20:33-05:00 level=INFO event=SHIPPED order_id=ORD-10537 carrier=Purolator
+2026-12-04T08:21:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10208 customer=C1111 product_id=P111 qty=1 amount=59.99
+2026-12-04T08:22:09-05:00 level=INFO event=PAYMENT order_id=ORD-10208 payment=VISA result=APPROVED latency_ms=375
+2026-12-04T09:19:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10037 customer=C1098 product_id=P106 qty=1 amount=19.99
+2026-12-04T09:20:15-05:00 level=INFO event=PAYMENT order_id=ORD-10037 payment=VISA result=APPROVED latency_ms=697
+2026-12-04T09:21:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10257 customer=C1090 product_id=P107 qty=1 amount=89.00
+2026-12-04T09:21:15-05:00 level=INFO event=PAYMENT order_id=ORD-10257 payment=VISA result=APPROVED latency_ms=672
+2026-12-04T09:33:41-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10509 customer=C1040 product_id=P103 qty=1 amount=24.50
+2026-12-04T09:34:07-05:00 level=INFO event=PAYMENT order_id=ORD-10509 payment=MASTERCARD result=APPROVED latency_ms=757
+2026-12-04T09:40:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10271 customer=C1081 product_id=P107 qty=1 amount=89.00
+2026-12-04T09:41:43-05:00 level=INFO event=PAYMENT order_id=ORD-10271 payment=VISA result=APPROVED latency_ms=394
+2026-12-04T10:03:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10054 customer=C1061 product_id=P107 qty=3 amount=267.00
+2026-12-04T10:04:11-05:00 level=WARN event=PAYMENT order_id=ORD-10054 payment=VISA result=DECLINED latency_ms=1196
+2026-12-04T10:31:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10596 customer=C1016 product_id=P110 qty=1 amount=119.00
+2026-12-04T10:32:40-05:00 level=INFO event=PAYMENT order_id=ORD-10596 payment=MASTERCARD result=APPROVED latency_ms=701
+2026-12-04T10:46:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10578 customer=C1117 product_id=P112 qty=1 amount=34.99
+2026-12-04T10:47:33-05:00 level=INFO event=PAYMENT order_id=ORD-10578 payment=PAYPAL result=APPROVED latency_ms=897
+2026-12-04T11:06:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10427 customer=C1079 product_id=P112 qty=1 amount=34.99
+2026-12-04T11:08:07-05:00 level=INFO event=PAYMENT order_id=ORD-10427 payment=PAYPAL result=APPROVED latency_ms=803
+2026-12-04T11:16:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10326 customer=C1120 product_id=P105 qty=1 amount=79.99
+2026-12-04T11:17:26-05:00 level=INFO event=PAYMENT order_id=ORD-10326 payment=PAYPAL result=APPROVED latency_ms=377
+2026-12-04T11:18:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10125 customer=C1050 product_id=P109 qty=1 amount=29.00
+2026-12-04T11:19:02-05:00 level=INFO event=PAYMENT order_id=ORD-10125 payment=MASTERCARD result=APPROVED latency_ms=476
+2026-12-04T11:33:09-05:00 level=INFO event=SHIPPED order_id=ORD-10208 carrier=Purolator
+2026-12-04T11:42:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10575 customer=C1025 product_id=P110 qty=1 amount=119.00
+2026-12-04T11:42:19-05:00 level=INFO event=PAYMENT order_id=ORD-10575 payment=PAYPAL result=APPROVED latency_ms=658
+2026-12-04T11:51:15-05:00 level=INFO event=SHIPPED order_id=ORD-10257 carrier=UPS
+2026-12-04T11:57:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10245 customer=C1019 product_id=P109 qty=1 amount=29.00
+2026-12-04T11:58:03-05:00 level=INFO event=PAYMENT order_id=ORD-10245 payment=VISA result=APPROVED latency_ms=590
+2026-12-04T12:04:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10042 customer=C1053 product_id=P101 qty=1 amount=129.99
+2026-12-04T12:05:32-05:00 level=INFO event=PAYMENT order_id=ORD-10042 payment=VISA result=APPROVED latency_ms=276
+2026-12-04T12:06:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10339 customer=C1120 product_id=P111 qty=3 amount=179.97
+2026-12-04T12:07:19-05:00 level=INFO event=PAYMENT order_id=ORD-10339 payment=MASTERCARD result=APPROVED latency_ms=802
+2026-12-04T12:07:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10062 customer=C1029 product_id=P112 qty=1 amount=34.99
+2026-12-04T12:07:54-05:00 level=INFO event=PAYMENT order_id=ORD-10062 payment=VISA result=APPROVED latency_ms=881
+2026-12-04T12:08:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10100 customer=C1071 product_id=P107 qty=2 amount=178.00
+2026-12-04T12:09:05-05:00 level=INFO event=PAYMENT order_id=ORD-10100 payment=VISA result=APPROVED latency_ms=279
+2026-12-04T12:09:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10497 customer=C1106 product_id=P106 qty=1 amount=19.99
+2026-12-04T12:09:57-05:00 level=WARN event=PAYMENT order_id=ORD-10497 payment=MASTERCARD result=DECLINED latency_ms=1112
+2026-12-04T12:12:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10019 customer=C1051 product_id=P105 qty=1 amount=79.99
+2026-12-04T12:12:36-05:00 level=INFO event=PAYMENT order_id=ORD-10019 payment=VISA result=APPROVED latency_ms=460
+2026-12-04T12:35:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10099 customer=C1023 product_id=P103 qty=1 amount=24.50
+2026-12-04T12:35:24-05:00 level=INFO event=PAYMENT order_id=ORD-10099 payment=VISA result=APPROVED latency_ms=522
+2026-12-04T12:52:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10535 customer=C1011 product_id=P109 qty=2 amount=58.00
+2026-12-04T12:53:09-05:00 level=INFO event=PAYMENT order_id=ORD-10535 payment=VISA result=APPROVED latency_ms=580
+2026-12-04T12:57:19-05:00 level=INFO event=SHIPPED order_id=ORD-10339 carrier=Purolator
+2026-12-04T12:58:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10547 customer=C1100 product_id=P107 qty=1 amount=89.00
+2026-12-04T12:59:05-05:00 level=INFO event=PAYMENT order_id=ORD-10547 payment=AMEX result=APPROVED latency_ms=243
+2026-12-04T13:02:19-05:00 level=INFO event=SHIPPED order_id=ORD-10575 carrier=CanadaPost
+2026-12-04T13:14:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10004 customer=C1116 product_id=P107 qty=1 amount=89.00
+2026-12-04T13:15:50-05:00 level=WARN event=PAYMENT order_id=ORD-10004 payment=PAYPAL result=DECLINED latency_ms=991
+2026-12-04T13:22:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10402 customer=C1021 product_id=P112 qty=1 amount=34.99
+2026-12-04T13:22:47-05:00 level=INFO event=PAYMENT order_id=ORD-10402 payment=VISA result=APPROVED latency_ms=724
+2026-12-04T13:26:36-05:00 level=INFO event=SHIPPED order_id=ORD-10019 carrier=CanadaPost
+2026-12-04T13:55:15-05:00 level=INFO event=SHIPPED order_id=ORD-10037 carrier=Purolator
+2026-12-04T14:01:24-05:00 level=INFO event=SHIPPED order_id=ORD-10099 carrier=UPS
+2026-12-04T14:04:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10173 customer=C1023 product_id=P102 qty=1 amount=149.00
+2026-12-04T14:05:14-05:00 level=ERROR Payment gateway timeout for order ORD-10413 after 2 retries
+2026-12-04T14:06:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10392 customer=C1013 product_id=P108 qty=1 amount=109.00
+2026-12-04T14:06:11-05:00 level=INFO event=PAYMENT order_id=ORD-10173 payment=VISA result=APPROVED latency_ms=609
+2026-12-04T14:07:27-05:00 level=INFO event=PAYMENT order_id=ORD-10392 payment=MASTERCARD result=APPROVED latency_ms=539
+2026-12-04T14:12:21-05:00 level=ERROR Payment gateway timeout for order ORD-10256 after 4 retries
+2026-12-04T14:19:56-05:00 level=ERROR Payment gateway timeout for order ORD-10285 after 3 retries
+2026-12-04T14:21:49-05:00 level=ERROR Payment gateway timeout for order ORD-10274 after 3 retries
+2026-12-04T14:22:37-05:00 level=ERROR Payment gateway timeout for order ORD-10119 after 5 retries
+2026-12-04T14:22:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10284 customer=C1109 product_id=P102 qty=1 amount=149.00
+2026-12-04T14:23:08-05:00 level=INFO event=PAYMENT order_id=ORD-10284 payment=PAYPAL result=APPROVED latency_ms=797
+2026-12-04T14:25:59-05:00 level=ERROR Payment gateway timeout for order ORD-10515 after 3 retries
+2026-12-04T14:27:44-05:00 level=ERROR Payment gateway timeout for order ORD-10203 after 4 retries
+2026-12-04T14:29:24-05:00 level=ERROR Payment gateway timeout for order ORD-10172 after 2 retries
+2026-12-04T14:29:37-05:00 level=ERROR Payment gateway timeout for order ORD-10019 after 4 retries
+2026-12-04T14:29:51-05:00 level=ERROR Payment gateway timeout for order ORD-10478 after 2 retries
+2026-12-04T14:32:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10428 customer=C1093 product_id=P106 qty=2 amount=39.98
+2026-12-04T14:33:11-05:00 level=INFO event=PAYMENT order_id=ORD-10428 payment=VISA result=APPROVED latency_ms=877
+2026-12-04T14:35:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10252 customer=C1085 product_id=P110 qty=1 amount=119.00
+2026-12-04T14:36:48-05:00 level=WARN event=PAYMENT order_id=ORD-10252 payment=VISA result=DECLINED latency_ms=818
+2026-12-04T14:37:09-05:00 level=ERROR Payment gateway timeout for order ORD-10352 after 2 retries
+2026-12-04T14:42:46-05:00 level=ERROR Payment gateway timeout for order ORD-10165 after 4 retries
+2026-12-04T14:46:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10530 customer=C1078 product_id=P107 qty=2 amount=178.00
+2026-12-04T14:47:15-05:00 level=INFO event=PAYMENT order_id=ORD-10530 payment=VISA result=APPROVED latency_ms=287
+2026-12-04T14:49:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10477 customer=C1064 product_id=P106 qty=3 amount=59.97
+2026-12-04T14:49:54-05:00 level=INFO event=PAYMENT order_id=ORD-10477 payment=VISA result=APPROVED latency_ms=723
+2026-12-04T14:51:45-05:00 level=ERROR Payment gateway timeout for order ORD-10574 after 5 retries
+2026-12-04T14:55:59-05:00 level=ERROR Payment gateway timeout for order ORD-10411 after 2 retries
+2026-12-04T14:56:16-05:00 level=ERROR Payment gateway timeout for order ORD-10092 after 2 retries
+2026-12-04T15:02:54-05:00 level=INFO event=SHIPPED order_id=ORD-10062 carrier=UPS
+2026-12-04T15:05:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10341 customer=C1086 product_id=P107 qty=2 amount=178.00
+2026-12-04T15:06:41-05:00 level=INFO event=PAYMENT order_id=ORD-10341 payment=AMEX result=APPROVED latency_ms=401
+2026-12-04T15:18:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10393 customer=C1088 product_id=P109 qty=1 amount=29.00
+2026-12-04T15:19:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10129 customer=C1078 product_id=P101 qty=2 amount=259.98
+2026-12-04T15:19:53-05:00 level=INFO event=PAYMENT order_id=ORD-10129 payment=MASTERCARD result=APPROVED latency_ms=283
+2026-12-04T15:20:16-05:00 level=INFO event=PAYMENT order_id=ORD-10393 payment=MASTERCARD result=APPROVED latency_ms=622
+2026-12-04T15:31:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10475 customer=C1111 product_id=P109 qty=2 amount=58.00
+2026-12-04T15:31:39-05:00 level=INFO event=PAYMENT order_id=ORD-10475 payment=PAYPAL result=APPROVED latency_ms=743
+2026-12-04T15:48:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10101 customer=C1083 product_id=P102 qty=1 amount=149.00
+2026-12-04T15:49:41-05:00 level=INFO event=PAYMENT order_id=ORD-10101 payment=VISA result=APPROVED latency_ms=463
+2026-12-04T16:08:05-05:00 level=INFO event=SHIPPED order_id=ORD-10547 carrier=CanadaPost
+2026-12-04T16:13:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10209 customer=C1099 product_id=P104 qty=2 amount=378.00
+2026-12-04T16:14:33-05:00 level=INFO event=PAYMENT order_id=ORD-10209 payment=VISA result=APPROVED latency_ms=882
+2026-12-04T16:15:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10055 customer=C1094 product_id=P109 qty=1 amount=29.00
+2026-12-04T16:15:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10463 customer=C1004 product_id=P110 qty=1 amount=119.00
+2026-12-04T16:15:33-05:00 level=INFO event=PAYMENT order_id=ORD-10055 payment=VISA result=APPROVED latency_ms=777
+2026-12-04T16:16:29-05:00 level=INFO event=PAYMENT order_id=ORD-10463 payment=VISA result=APPROVED latency_ms=778
+2026-12-04T16:17:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10600 customer=C1120 product_id=P102 qty=1 amount=149.00
+2026-12-04T16:18:23-05:00 level=INFO event=PAYMENT order_id=ORD-10600 payment=MASTERCARD result=APPROVED latency_ms=639
+2026-12-04T16:22:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10240 customer=C1075 product_id=P103 qty=1 amount=24.50
+2026-12-04T16:22:56-05:00 level=INFO event=PAYMENT order_id=ORD-10240 payment=MASTERCARD result=APPROVED latency_ms=565
+2026-12-04T16:26:11-05:00 level=INFO event=SHIPPED order_id=ORD-10428 carrier=Purolator
+2026-12-04T16:31:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10510 customer=C1098 product_id=P101 qty=1 amount=129.99
+2026-12-04T16:32:32-05:00 level=INFO event=SHIPPED order_id=ORD-10042 carrier=CanadaPost
+2026-12-04T16:32:50-05:00 level=INFO event=PAYMENT order_id=ORD-10510 payment=MASTERCARD result=APPROVED latency_ms=858
+2026-12-04T16:35:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10298 customer=C1015 product_id=P108 qty=1 amount=109.00
+2026-12-04T16:35:41-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10144 customer=C1012 product_id=P108 qty=2 amount=218.00
+2026-12-04T16:36:48-05:00 level=INFO event=PAYMENT order_id=ORD-10298 payment=MASTERCARD result=APPROVED latency_ms=786
+2026-12-04T16:37:03-05:00 level=INFO event=PAYMENT order_id=ORD-10144 payment=MASTERCARD result=APPROVED latency_ms=823
+2026-12-04T16:51:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10149 customer=C1056 product_id=P102 qty=1 amount=149.00
+2026-12-04T16:51:59-05:00 level=WARN event=PAYMENT order_id=ORD-10149 payment=VISA result=DECLINED latency_ms=1043
+2026-12-04T16:54:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10542 customer=C1064 product_id=P110 qty=1 amount=119.00
+2026-12-04T16:55:02-05:00 level=INFO event=PAYMENT order_id=ORD-10542 payment=MASTERCARD result=APPROVED latency_ms=378
+2026-12-04T17:07:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10146 customer=C1084 product_id=P111 qty=2 amount=119.98
+2026-12-04T17:07:40-05:00 level=INFO event=PAYMENT order_id=ORD-10146 payment=VISA result=APPROVED latency_ms=628
+2026-12-04T17:11:26-05:00 level=INFO event=SHIPPED order_id=ORD-10326 carrier=UPS
+2026-12-04T17:21:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10277 customer=C1058 product_id=P105 qty=2 amount=159.98
+2026-12-04T17:22:57-05:00 level=INFO event=PAYMENT order_id=ORD-10277 payment=PAYPAL result=APPROVED latency_ms=604
+2026-12-04T17:47:08-05:00 level=INFO event=SHIPPED order_id=ORD-10284 carrier=Purolator
+2026-12-04T17:55:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10579 customer=C1011 product_id=P108 qty=2 amount=218.00
+2026-12-04T17:56:32-05:00 level=INFO event=PAYMENT order_id=ORD-10579 payment=MASTERCARD result=APPROVED latency_ms=597
+2026-12-04T17:59:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10448 customer=C1065 product_id=P109 qty=3 amount=87.00
+2026-12-04T18:00:36-05:00 level=INFO event=PAYMENT order_id=ORD-10448 payment=MASTERCARD result=APPROVED latency_ms=581
+2026-12-04T18:07:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10225 customer=C1034 product_id=P109 qty=1 amount=29.00
+2026-12-04T18:07:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10350 customer=C1057 product_id=P102 qty=1 amount=149.00
+2026-12-04T18:07:40-05:00 level=INFO event=PAYMENT order_id=ORD-10225 payment=AMEX result=APPROVED latency_ms=613
+2026-12-04T18:08:00-05:00 level=INFO event=PAYMENT order_id=ORD-10350 payment=MASTERCARD result=APPROVED latency_ms=434
+2026-12-04T18:14:33-05:00 level=INFO event=SHIPPED order_id=ORD-10578 carrier=Purolator
+2026-12-04T18:16:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10336 customer=C1005 product_id=P109 qty=1 amount=29.00
+2026-12-04T18:16:40-05:00 level=INFO event=SHIPPED order_id=ORD-10146 carrier=Purolator
+2026-12-04T18:16:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10127 customer=C1050 product_id=P102 qty=1 amount=149.00
+2026-12-04T18:16:57-05:00 level=INFO event=PAYMENT order_id=ORD-10336 payment=VISA result=APPROVED latency_ms=855
+2026-12-04T18:17:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10161 customer=C1067 product_id=P112 qty=1 amount=34.99
+2026-12-04T18:17:51-05:00 level=WARN event=PAYMENT order_id=ORD-10127 payment=MASTERCARD result=DECLINED latency_ms=2276
+2026-12-04T18:18:50-05:00 level=INFO event=PAYMENT order_id=ORD-10161 payment=MASTERCARD result=APPROVED latency_ms=852
+2026-12-04T18:20:09-05:00 level=INFO event=SHIPPED order_id=ORD-10535 carrier=Purolator
+2026-12-04T18:40:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10120 customer=C1022 product_id=P110 qty=1 amount=119.00
+2026-12-04T18:40:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10227 customer=C1077 product_id=P106 qty=2 amount=39.98
+2026-12-04T18:40:49-05:00 level=INFO event=PAYMENT order_id=ORD-10227 payment=VISA result=APPROVED latency_ms=612
+2026-12-04T18:41:12-05:00 level=INFO event=PAYMENT order_id=ORD-10120 payment=VISA result=APPROVED latency_ms=812
+2026-12-04T18:51:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10584 customer=C1104 product_id=P103 qty=1 amount=24.50
+2026-12-04T18:51:32-05:00 level=INFO event=PAYMENT order_id=ORD-10584 payment=PAYPAL result=APPROVED latency_ms=284
+2026-12-04T18:53:54-05:00 level=INFO event=SHIPPED order_id=ORD-10477 carrier=Purolator
+2026-12-04T18:54:23-05:00 level=INFO event=SHIPPED order_id=ORD-10600 carrier=UPS
+2026-12-04T18:58:39-05:00 level=INFO event=SHIPPED order_id=ORD-10475 carrier=UPS
+2026-12-04T19:00:56-05:00 level=INFO event=SHIPPED order_id=ORD-10240 carrier=CanadaPost
+2026-12-04T19:01:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10333 customer=C1073 product_id=P102 qty=1 amount=149.00
+2026-12-04T19:03:19-05:00 level=INFO event=PAYMENT order_id=ORD-10333 payment=VISA result=APPROVED latency_ms=637
+2026-12-04T19:04:11-05:00 level=INFO event=SHIPPED order_id=ORD-10173 carrier=CanadaPost
+2026-12-04T19:05:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10444 customer=C1078 product_id=P104 qty=1 amount=189.00
+2026-12-04T19:06:11-05:00 level=INFO event=PAYMENT order_id=ORD-10444 payment=VISA result=APPROVED latency_ms=535
+2026-12-04T19:06:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10518 customer=C1114 product_id=P105 qty=1 amount=79.99
+2026-12-04T19:07:39-05:00 level=WARN event=PAYMENT order_id=ORD-10518 payment=PAYPAL result=DECLINED latency_ms=2445
+2026-12-04T19:10:07-05:00 level=INFO event=SHIPPED order_id=ORD-10427 carrier=UPS
+2026-12-04T19:18:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10586 customer=C1068 product_id=P105 qty=2 amount=159.98
+2026-12-04T19:18:24-05:00 level=INFO event=PAYMENT order_id=ORD-10586 payment=PAYPAL result=APPROVED latency_ms=772
+2026-12-04T19:18:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10013 customer=C1073 product_id=P112 qty=2 amount=69.98
+2026-12-04T19:18:40-05:00 level=INFO event=SHIPPED order_id=ORD-10596 carrier=CanadaPost
+2026-12-04T19:19:24-05:00 level=INFO event=PAYMENT order_id=ORD-10013 payment=VISA result=APPROVED latency_ms=443
+2026-12-04T19:24:05-05:00 level=INFO event=SHIPPED order_id=ORD-10100 carrier=CanadaPost
+2026-12-04T19:32:57-05:00 level=INFO event=SHIPPED order_id=ORD-10277 carrier=UPS
+2026-12-04T19:38:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10072 customer=C1108 product_id=P106 qty=1 amount=19.99
+2026-12-04T19:39:03-05:00 level=INFO event=PAYMENT order_id=ORD-10072 payment=PAYPAL result=APPROVED latency_ms=835
+2026-12-04T19:40:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10457 customer=C1074 product_id=P106 qty=1 amount=19.99
+2026-12-04T19:41:25-05:00 level=INFO event=PAYMENT order_id=ORD-10457 payment=PAYPAL result=APPROVED latency_ms=534
+2026-12-04T19:46:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10595 customer=C1030 product_id=P106 qty=1 amount=19.99
+2026-12-04T19:47:47-05:00 level=INFO event=PAYMENT order_id=ORD-10595 payment=MASTERCARD result=APPROVED latency_ms=197
+2026-12-04T19:51:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10337 customer=C1021 product_id=P108 qty=1 amount=109.00
+2026-12-04T19:52:01-05:00 level=WARN event=PAYMENT order_id=ORD-10337 payment=VISA result=DECLINED latency_ms=1160
+2026-12-04T19:53:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10212 customer=C1091 product_id=P112 qty=1 amount=34.99
+2026-12-04T19:54:16-05:00 level=INFO event=PAYMENT order_id=ORD-10212 payment=PAYPAL result=APPROVED latency_ms=239
+2026-12-04T19:59:33-05:00 level=INFO event=SHIPPED order_id=ORD-10055 carrier=Purolator
+2026-12-04T20:09:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10358 customer=C1087 product_id=P110 qty=2 amount=238.00
+2026-12-04T20:10:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10309 customer=C1024 product_id=P111 qty=1 amount=59.99
+2026-12-04T20:10:38-05:00 level=WARN event=PAYMENT order_id=ORD-10358 payment=VISA result=DECLINED latency_ms=1805
+2026-12-04T20:10:47-05:00 level=INFO event=PAYMENT order_id=ORD-10309 payment=MASTERCARD result=APPROVED latency_ms=275
+2026-12-04T20:13:02-05:00 level=INFO event=SHIPPED order_id=ORD-10125 carrier=CanadaPost
+2026-12-04T20:18:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10193 customer=C1112 product_id=P109 qty=1 amount=29.00
+2026-12-04T20:19:54-05:00 level=INFO event=PAYMENT order_id=ORD-10193 payment=PAYPAL result=APPROVED latency_ms=247
+2026-12-04T20:30:29-05:00 level=INFO event=SHIPPED order_id=ORD-10463 carrier=Purolator
+2026-12-04T20:30:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10238 customer=C1059 product_id=P107 qty=2 amount=178.00
+2026-12-04T20:31:44-05:00 level=INFO event=PAYMENT order_id=ORD-10238 payment=MASTERCARD result=APPROVED latency_ms=550
+2026-12-04T20:32:47-05:00 level=INFO event=SHIPPED order_id=ORD-10595 carrier=UPS
+2026-12-04T20:37:48-05:00 level=INFO event=SHIPPED order_id=ORD-10298 carrier=Purolator
+2026-12-04T20:46:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10135 customer=C1021 product_id=P109 qty=2 amount=58.00
+2026-12-04T20:47:32-05:00 level=INFO event=PAYMENT order_id=ORD-10135 payment=PAYPAL result=APPROVED latency_ms=768
+2026-12-04T20:49:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10379 customer=C1006 product_id=P109 qty=2 amount=58.00
+2026-12-04T20:49:38-05:00 level=INFO event=PAYMENT order_id=ORD-10379 payment=VISA result=APPROVED latency_ms=399
+2026-12-04T20:50:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10248 customer=C1088 product_id=P105 qty=1 amount=79.99
+2026-12-04T20:51:27-05:00 level=INFO event=PAYMENT order_id=ORD-10248 payment=VISA result=APPROVED latency_ms=329
+2026-12-04T20:56:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10318 customer=C1023 product_id=P112 qty=1 amount=34.99
+2026-12-04T20:57:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10272 customer=C1089 product_id=P107 qty=1 amount=89.00
+2026-12-04T20:57:31-05:00 level=INFO event=PAYMENT order_id=ORD-10318 payment=MASTERCARD result=APPROVED latency_ms=182
+2026-12-04T20:58:38-05:00 level=INFO event=PAYMENT order_id=ORD-10272 payment=VISA result=APPROVED latency_ms=790
+2026-12-04T21:03:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10053 customer=C1055 product_id=P101 qty=1 amount=129.99
+2026-12-04T21:04:06-05:00 level=WARN event=PAYMENT order_id=ORD-10053 payment=MASTERCARD result=DECLINED latency_ms=791
+2026-12-04T21:13:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10520 customer=C1037 product_id=P104 qty=2 amount=378.00
+2026-12-04T21:13:36-05:00 level=INFO event=PAYMENT order_id=ORD-10520 payment=PAYPAL result=APPROVED latency_ms=663
+2026-12-04T21:19:16-05:00 level=INFO event=SHIPPED order_id=ORD-10212 carrier=Purolator
+2026-12-04T21:19:41-05:00 level=INFO event=SHIPPED order_id=ORD-10101 carrier=Purolator
+2026-12-04T21:37:24-05:00 level=INFO event=SHIPPED order_id=ORD-10013 carrier=CanadaPost
+2026-12-04T21:52:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10282 customer=C1036 product_id=P110 qty=1 amount=119.00
+2026-12-04T21:53:07-05:00 level=INFO event=PAYMENT order_id=ORD-10282 payment=VISA result=APPROVED latency_ms=880
+2026-12-04T21:58:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10564 customer=C1044 product_id=P111 qty=1 amount=59.99
+2026-12-04T21:59:54-05:00 level=INFO event=PAYMENT order_id=ORD-10564 payment=VISA result=APPROVED latency_ms=455
+2026-12-04T22:08:03-05:00 level=INFO event=SHIPPED order_id=ORD-10072 carrier=Purolator
+2026-12-04T22:17:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10417 customer=C1014 product_id=P106 qty=1 amount=19.99
+2026-12-04T22:18:46-05:00 level=INFO event=PAYMENT order_id=ORD-10417 payment=VISA result=APPROVED latency_ms=473
+2026-12-04T22:24:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10273 customer=C1006 product_id=P106 qty=1 amount=19.99
+2026-12-04T22:24:33-05:00 level=INFO event=SHIPPED order_id=ORD-10209 carrier=CanadaPost
+2026-12-04T22:25:12-05:00 level=INFO event=PAYMENT order_id=ORD-10273 payment=MASTERCARD result=APPROVED latency_ms=551
+2026-12-04T22:39:15-05:00 level=INFO event=SHIPPED order_id=ORD-10530 carrier=CanadaPost
+2026-12-04T22:56:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10423 customer=C1019 product_id=P112 qty=2 amount=69.98
+2026-12-04T22:56:30-05:00 level=INFO event=PAYMENT order_id=ORD-10423 payment=VISA result=APPROVED latency_ms=616
+2026-12-04T23:12:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10439 customer=C1062 product_id=P106 qty=2 amount=39.98
+2026-12-04T23:13:03-05:00 level=INFO event=PAYMENT order_id=ORD-10439 payment=VISA result=APPROVED latency_ms=849
+2026-12-04T23:49:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10483 customer=C1095 product_id=P107 qty=1 amount=89.00
+2026-12-04T23:50:25-05:00 level=INFO event=PAYMENT order_id=ORD-10483 payment=MASTERCARD result=APPROVED latency_ms=279
+2026-12-04T23:57:07-05:00 level=INFO event=SHIPPED order_id=ORD-10282 carrier=UPS
+2026-12-04T23:57:50-05:00 level=INFO event=SHIPPED order_id=ORD-10161 carrier=Purolator
+2026-12-05T00:03:27-05:00 level=INFO event=SHIPPED order_id=ORD-10392 carrier=CanadaPost
+2026-12-05T00:09:50-05:00 level=INFO event=SHIPPED order_id=ORD-10510 carrier=CanadaPost
+2026-12-05T00:13:00-05:00 level=INFO event=SHIPPED order_id=ORD-10350 carrier=CanadaPost
+2026-12-05T00:14:38-05:00 level=INFO event=SHIPPED order_id=ORD-10379 carrier=Purolator
+2026-12-05T00:14:41-05:00 level=INFO event=SHIPPED order_id=ORD-10341 carrier=Purolator
+2026-12-05T00:25:53-05:00 level=INFO event=SHIPPED order_id=ORD-10129 carrier=CanadaPost
+2026-12-05T00:28:31-05:00 level=INFO event=SHIPPED order_id=ORD-10318 carrier=UPS
+2026-12-05T00:34:03-05:00 level=INFO event=SHIPPED order_id=ORD-10439 carrier=Purolator
+2026-12-05T00:36:12-05:00 level=INFO event=SHIPPED order_id=ORD-10273 carrier=UPS
+2026-12-05T00:36:38-05:00 level=INFO event=SHIPPED order_id=ORD-10272 carrier=UPS
+2026-12-05T00:56:32-05:00 level=INFO event=SHIPPED order_id=ORD-10579 carrier=CanadaPost
+2026-12-05T01:02:03-05:00 level=INFO event=SHIPPED order_id=ORD-10144 carrier=CanadaPost
+2026-12-05T01:32:54-05:00 level=INFO event=SHIPPED order_id=ORD-10564 carrier=UPS
+2026-12-05T02:01:27-05:00 level=INFO event=SHIPPED order_id=ORD-10248 carrier=CanadaPost
+2026-12-05T02:09:57-05:00 level=INFO event=SHIPPED order_id=ORD-10336 carrier=Purolator
+2026-12-05T02:16:02-05:00 level=INFO event=SHIPPED order_id=ORD-10542 carrier=Purolator
+2026-12-05T02:21:19-05:00 level=INFO event=SHIPPED order_id=ORD-10333 carrier=CanadaPost
+2026-12-05T02:23:40-05:00 level=INFO event=SHIPPED order_id=ORD-10225 carrier=UPS
+2026-12-05T02:31:46-05:00 level=INFO event=SHIPPED order_id=ORD-10417 carrier=UPS
+2026-12-05T02:44:47-05:00 level=INFO event=SHIPPED order_id=ORD-10309 carrier=Purolator
+2026-12-05T03:08:24-05:00 level=INFO event=SHIPPED order_id=ORD-10586 carrier=CanadaPost
+2026-12-05T03:23:32-05:00 level=INFO event=SHIPPED order_id=ORD-10584 carrier=CanadaPost
+2026-12-05T03:27:30-05:00 level=INFO event=SHIPPED order_id=ORD-10423 carrier=Purolator
+2026-12-05T03:28:25-05:00 level=INFO event=SHIPPED order_id=ORD-10483 carrier=UPS
+2026-12-05T03:32:12-05:00 level=INFO event=SHIPPED order_id=ORD-10120 carrier=Purolator
+2026-12-05T04:36:49-05:00 level=INFO event=SHIPPED order_id=ORD-10227 carrier=Purolator
+2026-12-05T05:00:44-05:00 level=INFO event=SHIPPED order_id=ORD-10238 carrier=UPS
+2026-12-05T05:39:54-05:00 level=INFO event=SHIPPED order_id=ORD-10193 carrier=UPS
+2026-12-05T07:16:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10067 customer=C1093 product_id=P104 qty=1 amount=189.00
+2026-12-05T07:16:44-05:00 level=INFO event=PAYMENT order_id=ORD-10067 payment=MASTERCARD result=APPROVED latency_ms=552
+2026-12-05T08:05:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10503 customer=C1114 product_id=P110 qty=1 amount=119.00
+2026-12-05T08:06:31-05:00 level=WARN event=PAYMENT order_id=ORD-10503 payment=VISA result=DECLINED latency_ms=1543
+2026-12-05T08:10:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10064 customer=C1013 product_id=P102 qty=3 amount=447.00
+2026-12-05T08:10:59-05:00 level=INFO event=PAYMENT order_id=ORD-10064 payment=PAYPAL result=APPROVED latency_ms=653
+2026-12-05T08:14:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10540 customer=C1012 product_id=P107 qty=1 amount=89.00
+2026-12-05T08:15:03-05:00 level=INFO event=PAYMENT order_id=ORD-10540 payment=VISA result=APPROVED latency_ms=427
+2026-12-05T08:26:38-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10574 customer=C1082 product_id=P106 qty=1 amount=19.99
+2026-12-05T08:27:49-05:00 level=INFO event=PAYMENT order_id=ORD-10574 payment=MASTERCARD result=APPROVED latency_ms=309
+2026-12-05T08:57:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10380 customer=C1014 product_id=P111 qty=1 amount=59.99
+2026-12-05T08:58:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10467 customer=C1115 product_id=P106 qty=2 amount=39.98
+2026-12-05T08:58:22-05:00 level=INFO event=PAYMENT order_id=ORD-10380 payment=VISA result=APPROVED latency_ms=408
+2026-12-05T08:59:33-05:00 level=INFO event=PAYMENT order_id=ORD-10467 payment=VISA result=APPROVED latency_ms=451
+2026-12-05T10:10:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10464 customer=C1045 product_id=P101 qty=1 amount=129.99
+2026-12-05T10:10:36-05:00 level=INFO event=PAYMENT order_id=ORD-10464 payment=VISA result=APPROVED latency_ms=642
+2026-12-05T10:21:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10016 customer=C1055 product_id=P108 qty=2 amount=218.00
+2026-12-05T10:22:38-05:00 level=INFO event=PAYMENT order_id=ORD-10016 payment=AMEX result=APPROVED latency_ms=447
+2026-12-05T10:42:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10057 customer=C1098 product_id=P112 qty=2 amount=69.98
+2026-12-05T10:43:14-05:00 level=INFO event=PAYMENT order_id=ORD-10057 payment=VISA result=APPROVED latency_ms=539
+2026-12-05T11:00:49-05:00 level=INFO event=SHIPPED order_id=ORD-10574 carrier=CanadaPost
+2026-12-05T11:16:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10312 customer=C1075 product_id=P108 qty=3 amount=327.00
+2026-12-05T11:17:09-05:00 level=INFO event=PAYMENT order_id=ORD-10312 payment=AMEX result=APPROVED latency_ms=722
+2026-12-05T11:26:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10473 customer=C1108 product_id=P108 qty=1 amount=109.00
+2026-12-05T11:26:31-05:00 level=INFO event=PAYMENT order_id=ORD-10473 payment=VISA result=APPROVED latency_ms=486
+2026-12-05T11:35:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10224 customer=C1087 product_id=P109 qty=2 amount=58.00
+2026-12-05T11:36:21-05:00 level=INFO event=PAYMENT order_id=ORD-10224 payment=PAYPAL result=APPROVED latency_ms=872
+2026-12-05T11:41:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10264 customer=C1120 product_id=P112 qty=1 amount=34.99
+2026-12-05T11:42:41-05:00 level=INFO event=PAYMENT order_id=ORD-10264 payment=VISA result=APPROVED latency_ms=459
+2026-12-05T11:52:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10572 customer=C1017 product_id=P112 qty=1 amount=34.99
+2026-12-05T11:53:23-05:00 level=INFO event=PAYMENT order_id=ORD-10572 payment=VISA result=APPROVED latency_ms=892
+2026-12-05T12:04:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10170 customer=C1004 product_id=P111 qty=3 amount=179.97
+2026-12-05T12:05:30-05:00 level=INFO event=PAYMENT order_id=ORD-10170 payment=VISA result=APPROVED latency_ms=791
+2026-12-05T12:11:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10197 customer=C1055 product_id=P102 qty=1 amount=149.00
+2026-12-05T12:12:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10431 customer=C1065 product_id=P108 qty=1 amount=109.00
+2026-12-05T12:12:41-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10378 customer=C1107 product_id=P102 qty=1 amount=149.00
+2026-12-05T12:12:43-05:00 level=INFO event=PAYMENT order_id=ORD-10197 payment=MASTERCARD result=APPROVED latency_ms=857
+2026-12-05T12:13:03-05:00 level=INFO event=PAYMENT order_id=ORD-10378 payment=VISA result=APPROVED latency_ms=850
+2026-12-05T12:13:14-05:00 level=INFO event=PAYMENT order_id=ORD-10431 payment=AMEX result=APPROVED latency_ms=720
+2026-12-05T12:19:38-05:00 level=INFO event=SHIPPED order_id=ORD-10016 carrier=UPS
+2026-12-05T12:22:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10249 customer=C1087 product_id=P101 qty=2 amount=259.98
+2026-12-05T12:22:45-05:00 level=INFO event=PAYMENT order_id=ORD-10249 payment=MASTERCARD result=APPROVED latency_ms=777
+2026-12-05T12:25:42-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10395 customer=C1083 product_id=P112 qty=2 amount=69.98
+2026-12-05T12:26:54-05:00 level=INFO event=PAYMENT order_id=ORD-10395 payment=VISA result=APPROVED latency_ms=545
+2026-12-05T12:31:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10354 customer=C1089 product_id=P102 qty=1 amount=149.00
+2026-12-05T12:32:17-05:00 level=INFO event=PAYMENT order_id=ORD-10354 payment=VISA result=APPROVED latency_ms=434
+2026-12-05T12:32:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10552 customer=C1070 product_id=P107 qty=2 amount=178.00
+2026-12-05T12:33:58-05:00 level=INFO event=PAYMENT order_id=ORD-10552 payment=MASTERCARD result=APPROVED latency_ms=378
+2026-12-05T12:37:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10250 customer=C1108 product_id=P110 qty=1 amount=119.00
+2026-12-05T12:38:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10274 customer=C1073 product_id=P112 qty=2 amount=69.98
+2026-12-05T12:38:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10305 customer=C1106 product_id=P104 qty=1 amount=189.00
+2026-12-05T12:38:42-05:00 level=INFO event=PAYMENT order_id=ORD-10250 payment=VISA result=APPROVED latency_ms=804
+2026-12-05T12:38:45-05:00 level=INFO event=PAYMENT order_id=ORD-10305 payment=VISA result=APPROVED latency_ms=393
+2026-12-05T12:39:51-05:00 level=INFO event=PAYMENT order_id=ORD-10274 payment=MASTERCARD result=APPROVED latency_ms=839
+2026-12-05T12:47:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10098 customer=C1040 product_id=P104 qty=2 amount=378.00
+2026-12-05T12:48:11-05:00 level=INFO event=PAYMENT order_id=ORD-10098 payment=VISA result=APPROVED latency_ms=370
+2026-12-05T12:57:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10083 customer=C1040 product_id=P109 qty=1 amount=29.00
+2026-12-05T12:57:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10046 customer=C1096 product_id=P104 qty=1 amount=189.00
+2026-12-05T12:57:41-05:00 level=INFO event=SHIPPED order_id=ORD-10264 carrier=Purolator
+2026-12-05T12:57:46-05:00 level=INFO event=PAYMENT order_id=ORD-10046 payment=VISA result=APPROVED latency_ms=454
+2026-12-05T12:58:06-05:00 level=INFO event=PAYMENT order_id=ORD-10083 payment=PAYPAL result=APPROVED latency_ms=604
+2026-12-05T13:00:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10363 customer=C1011 product_id=P103 qty=1 amount=24.50
+2026-12-05T13:01:11-05:00 level=INFO event=PAYMENT order_id=ORD-10363 payment=PAYPAL result=APPROVED latency_ms=586
+2026-12-05T13:04:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10162 customer=C1109 product_id=P107 qty=1 amount=89.00
+2026-12-05T13:04:54-05:00 level=INFO event=PAYMENT order_id=ORD-10162 payment=VISA result=APPROVED latency_ms=757
+2026-12-05T13:06:14-05:00 level=INFO event=SHIPPED order_id=ORD-10431 carrier=CanadaPost
+2026-12-05T13:14:03-05:00 level=INFO event=SHIPPED order_id=ORD-10378 carrier=UPS
+2026-12-05T13:20:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10157 customer=C1040 product_id=P111 qty=1 amount=59.99
+2026-12-05T13:21:39-05:00 level=INFO event=PAYMENT order_id=ORD-10157 payment=PAYPAL result=APPROVED latency_ms=874
+2026-12-05T13:22:17-05:00 level=INFO event=SHIPPED order_id=ORD-10354 carrier=Purolator
+2026-12-05T13:26:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10153 customer=C1027 product_id=P101 qty=3 amount=389.97
+2026-12-05T13:26:43-05:00 level=INFO event=PAYMENT order_id=ORD-10153 payment=VISA result=APPROVED latency_ms=296
+2026-12-05T13:45:11-05:00 level=INFO event=SHIPPED order_id=ORD-10363 carrier=CanadaPost
+2026-12-05T13:57:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10196 customer=C1030 product_id=P109 qty=2 amount=58.00
+2026-12-05T13:57:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10418 customer=C1001 product_id=P101 qty=1 amount=129.99
+2026-12-05T13:58:02-05:00 level=INFO event=PAYMENT order_id=ORD-10196 payment=MASTERCARD result=APPROVED latency_ms=872
+2026-12-05T13:58:07-05:00 level=INFO event=PAYMENT order_id=ORD-10418 payment=VISA result=APPROVED latency_ms=862
+2026-12-05T14:03:06-05:00 level=INFO event=SHIPPED order_id=ORD-10083 carrier=UPS
+2026-12-05T14:09:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10353 customer=C1084 product_id=P102 qty=1 amount=149.00
+2026-12-05T14:10:38-05:00 level=INFO event=PAYMENT order_id=ORD-10353 payment=MASTERCARD result=APPROVED latency_ms=337
+2026-12-05T14:14:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10122 customer=C1043 product_id=P105 qty=1 amount=79.99
+2026-12-05T14:15:21-05:00 level=INFO event=PAYMENT order_id=ORD-10122 payment=VISA result=APPROVED latency_ms=778
+2026-12-05T14:17:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10166 customer=C1013 product_id=P103 qty=1 amount=24.50
+2026-12-05T14:18:57-05:00 level=INFO event=PAYMENT order_id=ORD-10166 payment=PAYPAL result=APPROVED latency_ms=303
+2026-12-05T14:19:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10404 customer=C1030 product_id=P101 qty=1 amount=129.99
+2026-12-05T14:20:11-05:00 level=INFO event=PAYMENT order_id=ORD-10404 payment=MASTERCARD result=APPROVED latency_ms=823
+2026-12-05T14:29:14-05:00 level=INFO event=SHIPPED order_id=ORD-10057 carrier=Purolator
+2026-12-05T14:37:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10184 customer=C1009 product_id=P105 qty=1 amount=79.99
+2026-12-05T14:39:08-05:00 level=WARN event=PAYMENT order_id=ORD-10184 payment=VISA result=DECLINED latency_ms=863
+2026-12-05T14:40:58-05:00 level=INFO event=SHIPPED order_id=ORD-10552 carrier=CanadaPost
+2026-12-05T14:43:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10105 customer=C1067 product_id=P106 qty=1 amount=19.99
+2026-12-05T14:43:59-05:00 level=INFO event=PAYMENT order_id=ORD-10105 payment=VISA result=APPROVED latency_ms=705
+2026-12-05T14:47:30-05:00 level=INFO event=SHIPPED order_id=ORD-10170 carrier=CanadaPost
+2026-12-05T15:02:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10141 customer=C1033 product_id=P103 qty=1 amount=24.50
+2026-12-05T15:03:09-05:00 level=INFO event=PAYMENT order_id=ORD-10141 payment=MASTERCARD result=APPROVED latency_ms=655
+2026-12-05T15:11:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10229 customer=C1054 product_id=P102 qty=1 amount=149.00
+2026-12-05T15:12:09-05:00 level=INFO event=PAYMENT order_id=ORD-10229 payment=VISA result=APPROVED latency_ms=670
+2026-12-05T15:13:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10347 customer=C1052 product_id=P109 qty=2 amount=58.00
+2026-12-05T15:14:32-05:00 level=INFO event=PAYMENT order_id=ORD-10347 payment=VISA result=APPROVED latency_ms=276
+2026-12-05T15:19:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10576 customer=C1043 product_id=P102 qty=1 amount=149.00
+2026-12-05T15:19:59-05:00 level=INFO event=PAYMENT order_id=ORD-10576 payment=MASTERCARD result=APPROVED latency_ms=253
+2026-12-05T15:21:22-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10485 customer=C1028 product_id=P102 qty=2 amount=298.00
+2026-12-05T15:21:43-05:00 level=INFO event=PAYMENT order_id=ORD-10485 payment=PAYPAL result=APPROVED latency_ms=855
+2026-12-05T15:24:44-05:00 level=INFO event=SHIPPED order_id=ORD-10067 carrier=UPS
+2026-12-05T15:26:27-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10582 customer=C1102 product_id=P110 qty=1 amount=119.00
+2026-12-05T15:27:51-05:00 level=INFO event=PAYMENT order_id=ORD-10582 payment=MASTERCARD result=APPROVED latency_ms=418
+2026-12-05T15:31:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10041 customer=C1019 product_id=P106 qty=1 amount=19.99
+2026-12-05T15:31:44-05:00 level=INFO event=PAYMENT order_id=ORD-10041 payment=VISA result=APPROVED latency_ms=609
+2026-12-05T15:45:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10545 customer=C1114 product_id=P110 qty=1 amount=119.00
+2026-12-05T15:46:04-05:00 level=INFO event=PAYMENT order_id=ORD-10545 payment=MASTERCARD result=APPROVED latency_ms=597
+2026-12-05T15:47:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10527 customer=C1060 product_id=P108 qty=3 amount=327.00
+2026-12-05T15:48:10-05:00 level=INFO event=PAYMENT order_id=ORD-10527 payment=VISA result=APPROVED latency_ms=361
+2026-12-05T15:51:31-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10038 customer=C1060 product_id=P111 qty=1 amount=59.99
+2026-12-05T15:52:18-05:00 level=INFO event=PAYMENT order_id=ORD-10038 payment=PAYPAL result=APPROVED latency_ms=653
+2026-12-05T15:52:21-05:00 level=INFO event=SHIPPED order_id=ORD-10122 carrier=UPS
+2026-12-05T15:58:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10405 customer=C1106 product_id=P104 qty=1 amount=189.00
+2026-12-05T15:59:24-05:00 level=INFO event=PAYMENT order_id=ORD-10405 payment=VISA result=APPROVED latency_ms=851
+2026-12-05T16:05:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10344 customer=C1024 product_id=P106 qty=2 amount=39.98
+2026-12-05T16:05:23-05:00 level=INFO event=PAYMENT order_id=ORD-10344 payment=VISA result=APPROVED latency_ms=889
+2026-12-05T16:05:32-05:00 level=INFO event=SHIPPED order_id=ORD-10347 carrier=UPS
+2026-12-05T16:16:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10263 customer=C1068 product_id=P101 qty=2 amount=259.98
+2026-12-05T16:16:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10214 customer=C1110 product_id=P110 qty=1 amount=119.00
+2026-12-05T16:16:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10308 customer=C1111 product_id=P111 qty=1 amount=59.99
+2026-12-05T16:17:13-05:00 level=INFO event=PAYMENT order_id=ORD-10263 payment=VISA result=APPROVED latency_ms=582
+2026-12-05T16:17:46-05:00 level=INFO event=PAYMENT order_id=ORD-10214 payment=VISA result=APPROVED latency_ms=693
+2026-12-05T16:18:02-05:00 level=INFO event=PAYMENT order_id=ORD-10308 payment=VISA result=APPROVED latency_ms=307
+2026-12-05T16:23:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10356 customer=C1071 product_id=P111 qty=1 amount=59.99
+2026-12-05T16:23:55-05:00 level=INFO event=PAYMENT order_id=ORD-10356 payment=VISA result=APPROVED latency_ms=845
+2026-12-05T16:35:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10352 customer=C1112 product_id=P107 qty=2 amount=178.00
+2026-12-05T16:36:36-05:00 level=INFO event=PAYMENT order_id=ORD-10352 payment=MASTERCARD result=APPROVED latency_ms=217
+2026-12-05T16:37:04-05:00 level=INFO event=SHIPPED order_id=ORD-10545 carrier=CanadaPost
+2026-12-05T16:38:43-05:00 level=INFO event=SHIPPED order_id=ORD-10153 carrier=CanadaPost
+2026-12-05T16:41:45-05:00 level=INFO event=SHIPPED order_id=ORD-10305 carrier=UPS
+2026-12-05T16:43:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10370 customer=C1104 product_id=P109 qty=2 amount=58.00
+2026-12-05T16:43:19-05:00 level=INFO event=PAYMENT order_id=ORD-10370 payment=VISA result=APPROVED latency_ms=723
+2026-12-05T16:50:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10456 customer=C1044 product_id=P103 qty=3 amount=73.50
+2026-12-05T16:51:15-05:00 level=INFO event=PAYMENT order_id=ORD-10456 payment=VISA result=APPROVED latency_ms=216
+2026-12-05T16:57:51-05:00 level=INFO event=SHIPPED order_id=ORD-10582 carrier=CanadaPost
+2026-12-05T17:11:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10568 customer=C1062 product_id=P104 qty=1 amount=189.00
+2026-12-05T17:11:58-05:00 level=WARN event=PAYMENT order_id=ORD-10568 payment=VISA result=DECLINED latency_ms=1997
+2026-12-05T17:16:36-05:00 level=INFO event=SHIPPED order_id=ORD-10464 carrier=Purolator
+2026-12-05T17:18:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10541 customer=C1105 product_id=P111 qty=2 amount=119.98
+2026-12-05T17:19:50-05:00 level=INFO event=PAYMENT order_id=ORD-10541 payment=VISA result=APPROVED latency_ms=404
+2026-12-05T17:22:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10114 customer=C1017 product_id=P102 qty=2 amount=298.00
+2026-12-05T17:22:42-05:00 level=INFO event=PAYMENT order_id=ORD-10114 payment=MASTERCARD result=APPROVED latency_ms=532
+2026-12-05T17:25:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10276 customer=C1054 product_id=P103 qty=2 amount=49.00
+2026-12-05T17:26:57-05:00 level=INFO event=PAYMENT order_id=ORD-10276 payment=VISA result=APPROVED latency_ms=215
+2026-12-05T17:32:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10052 customer=C1028 product_id=P105 qty=1 amount=79.99
+2026-12-05T17:33:40-05:00 level=INFO event=PAYMENT order_id=ORD-10052 payment=VISA result=APPROVED latency_ms=832
+2026-12-05T17:34:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10289 customer=C1073 product_id=P110 qty=2 amount=238.00
+2026-12-05T17:35:29-05:00 level=INFO event=PAYMENT order_id=ORD-10289 payment=VISA result=APPROVED latency_ms=331
+2026-12-05T17:36:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10085 customer=C1113 product_id=P110 qty=1 amount=119.00
+2026-12-05T17:38:18-05:00 level=INFO event=PAYMENT order_id=ORD-10085 payment=VISA result=APPROVED latency_ms=353
+2026-12-05T17:40:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10398 customer=C1015 product_id=P111 qty=1 amount=59.99
+2026-12-05T17:40:18-05:00 level=INFO event=PAYMENT order_id=ORD-10398 payment=MASTERCARD result=APPROVED latency_ms=853
+2026-12-05T17:41:32-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10319 customer=C1049 product_id=P104 qty=1 amount=189.00
+2026-12-05T17:41:40-05:00 level=INFO event=PAYMENT order_id=ORD-10319 payment=AMEX result=APPROVED latency_ms=609
+2026-12-05T17:53:03-05:00 level=INFO event=SHIPPED order_id=ORD-10540 carrier=UPS
+2026-12-05T18:04:33-05:00 level=INFO event=SHIPPED order_id=ORD-10467 carrier=Purolator
+2026-12-05T18:11:45-05:00 level=INFO event=SHIPPED order_id=ORD-10249 carrier=Purolator
+2026-12-05T18:17:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10511 customer=C1120 product_id=P103 qty=1 amount=24.50
+2026-12-05T18:17:59-05:00 level=INFO event=PAYMENT order_id=ORD-10511 payment=MASTERCARD result=APPROVED latency_ms=350
+2026-12-05T18:24:22-05:00 level=INFO event=SHIPPED order_id=ORD-10380 carrier=UPS
+2026-12-05T18:25:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10035 customer=C1113 product_id=P111 qty=1 amount=59.99
+2026-12-05T18:26:20-05:00 level=INFO event=PAYMENT order_id=ORD-10035 payment=MASTERCARD result=APPROVED latency_ms=282
+2026-12-05T18:27:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10109 customer=C1009 product_id=P110 qty=1 amount=119.00
+2026-12-05T18:28:19-05:00 level=INFO event=PAYMENT order_id=ORD-10109 payment=VISA result=APPROVED latency_ms=400
+2026-12-05T18:29:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10235 customer=C1026 product_id=P103 qty=1 amount=24.50
+2026-12-05T18:31:15-05:00 level=INFO event=PAYMENT order_id=ORD-10235 payment=PAYPAL result=APPROVED latency_ms=603
+2026-12-05T18:39:09-05:00 level=INFO event=SHIPPED order_id=ORD-10141 carrier=UPS
+2026-12-05T18:51:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10536 customer=C1087 product_id=P103 qty=1 amount=24.50
+2026-12-05T18:51:50-05:00 level=INFO event=SHIPPED order_id=ORD-10541 carrier=Purolator
+2026-12-05T18:52:21-05:00 level=INFO event=SHIPPED order_id=ORD-10224 carrier=Purolator
+2026-12-05T18:53:15-05:00 level=INFO event=PAYMENT order_id=ORD-10536 payment=VISA result=APPROVED latency_ms=558
+2026-12-05T18:53:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10140 customer=C1042 product_id=P101 qty=3 amount=389.97
+2026-12-05T18:54:15-05:00 level=INFO event=PAYMENT order_id=ORD-10140 payment=PAYPAL result=APPROVED latency_ms=523
+2026-12-05T19:05:40-05:00 level=INFO event=SHIPPED order_id=ORD-10319 carrier=UPS
+2026-12-05T19:21:18-05:00 level=INFO event=SHIPPED order_id=ORD-10085 carrier=Purolator
+2026-12-05T19:26:57-05:00 level=INFO event=SHIPPED order_id=ORD-10166 carrier=UPS
+2026-12-05T19:27:46-05:00 level=INFO event=SHIPPED order_id=ORD-10046 carrier=CanadaPost
+2026-12-05T19:30:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10231 customer=C1012 product_id=P109 qty=1 amount=29.00
+2026-12-05T19:30:53-05:00 level=INFO event=PAYMENT order_id=ORD-10231 payment=VISA result=APPROVED latency_ms=882
+2026-12-05T19:39:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10474 customer=C1017 product_id=P107 qty=2 amount=178.00
+2026-12-05T19:40:11-05:00 level=INFO event=PAYMENT order_id=ORD-10474 payment=VISA result=APPROVED latency_ms=501
+2026-12-05T19:50:11-05:00 level=INFO event=SHIPPED order_id=ORD-10098 carrier=Purolator
+2026-12-05T19:50:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10316 customer=C1105 product_id=P101 qty=1 amount=129.99
+2026-12-05T19:52:18-05:00 level=INFO event=PAYMENT order_id=ORD-10316 payment=VISA result=APPROVED latency_ms=641
+2026-12-05T19:54:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10486 customer=C1087 product_id=P101 qty=1 amount=129.99
+2026-12-05T19:54:56-05:00 level=INFO event=PAYMENT order_id=ORD-10486 payment=MASTERCARD result=APPROVED latency_ms=848
+2026-12-05T19:56:02-05:00 level=INFO event=SHIPPED order_id=ORD-10308 carrier=Purolator
+2026-12-05T19:56:42-05:00 level=INFO event=SHIPPED order_id=ORD-10250 carrier=CanadaPost
+2026-12-05T19:59:09-05:00 level=INFO event=SHIPPED order_id=ORD-10312 carrier=CanadaPost
+2026-12-05T20:05:23-05:00 level=INFO event=SHIPPED order_id=ORD-10344 carrier=Purolator
+2026-12-05T20:15:15-05:00 level=INFO event=SHIPPED order_id=ORD-10456 carrier=Purolator
+2026-12-05T20:16:43-05:00 level=INFO event=SHIPPED order_id=ORD-10197 carrier=UPS
+2026-12-05T20:17:18-05:00 level=INFO event=SHIPPED order_id=ORD-10038 carrier=UPS
+2026-12-05T20:17:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10495 customer=C1099 product_id=P101 qty=1 amount=129.99
+2026-12-05T20:17:58-05:00 level=INFO event=PAYMENT order_id=ORD-10495 payment=VISA result=APPROVED latency_ms=674
+2026-12-05T20:23:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10310 customer=C1003 product_id=P110 qty=2 amount=238.00
+2026-12-05T20:23:45-05:00 level=INFO event=PAYMENT order_id=ORD-10310 payment=MASTERCARD result=APPROVED latency_ms=516
+2026-12-05T20:38:55-05:00 level=INFO event=SHIPPED order_id=ORD-10356 carrier=UPS
+2026-12-05T20:40:15-05:00 level=INFO event=SHIPPED order_id=ORD-10140 carrier=Purolator
+2026-12-05T20:53:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10488 customer=C1065 product_id=P106 qty=1 amount=19.99
+2026-12-05T20:53:41-05:00 level=INFO event=PAYMENT order_id=ORD-10488 payment=MASTERCARD result=APPROVED latency_ms=377
+2026-12-05T20:53:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10585 customer=C1104 product_id=P109 qty=2 amount=58.00
+2026-12-05T20:54:13-05:00 level=INFO event=PAYMENT order_id=ORD-10585 payment=PAYPAL result=APPROVED latency_ms=836
+2026-12-05T21:08:54-05:00 level=INFO event=SHIPPED order_id=ORD-10395 carrier=CanadaPost
+2026-12-05T21:13:11-05:00 level=INFO event=SHIPPED order_id=ORD-10474 carrier=Purolator
+2026-12-05T21:17:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10295 customer=C1023 product_id=P110 qty=1 amount=119.00
+2026-12-05T21:17:42-05:00 level=INFO event=PAYMENT order_id=ORD-10295 payment=VISA result=APPROVED latency_ms=524
+2026-12-05T21:19:24-05:00 level=INFO event=SHIPPED order_id=ORD-10405 carrier=CanadaPost
+2026-12-05T21:28:21-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10119 customer=C1059 product_id=P101 qty=1 amount=129.99
+2026-12-05T21:29:21-05:00 level=INFO event=PAYMENT order_id=ORD-10119 payment=MASTERCARD result=APPROVED latency_ms=616
+2026-12-05T21:31:23-05:00 level=INFO event=SHIPPED order_id=ORD-10572 carrier=CanadaPost
+2026-12-05T21:38:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10524 customer=C1089 product_id=P106 qty=1 amount=19.99
+2026-12-05T21:39:22-05:00 level=INFO event=PAYMENT order_id=ORD-10524 payment=MASTERCARD result=APPROVED latency_ms=674
+2026-12-05T21:40:59-05:00 level=INFO event=SHIPPED order_id=ORD-10105 carrier=Purolator
+2026-12-05T21:49:13-05:00 level=INFO event=SHIPPED order_id=ORD-10263 carrier=UPS
+2026-12-05T22:02:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10403 customer=C1015 product_id=P106 qty=1 amount=19.99
+2026-12-05T22:04:10-05:00 level=INFO event=PAYMENT order_id=ORD-10403 payment=VISA result=APPROVED latency_ms=731
+2026-12-05T22:07:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10136 customer=C1042 product_id=P106 qty=1 amount=19.99
+2026-12-05T22:07:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10155 customer=C1032 product_id=P110 qty=1 amount=119.00
+2026-12-05T22:08:25-05:00 level=INFO event=PAYMENT order_id=ORD-10136 payment=AMEX result=APPROVED latency_ms=844
+2026-12-05T22:08:49-05:00 level=INFO event=PAYMENT order_id=ORD-10155 payment=PAYPAL result=APPROVED latency_ms=324
+2026-12-05T22:10:40-05:00 level=INFO event=SHIPPED order_id=ORD-10052 carrier=Purolator
+2026-12-05T22:18:07-05:00 level=INFO event=SHIPPED order_id=ORD-10418 carrier=CanadaPost
+2026-12-05T22:28:21-05:00 level=INFO event=SHIPPED order_id=ORD-10119 carrier=CanadaPost
+2026-12-05T22:32:02-05:00 level=INFO event=SHIPPED order_id=ORD-10196 carrier=UPS
+2026-12-05T22:33:11-05:00 level=INFO event=SHIPPED order_id=ORD-10404 carrier=UPS
+2026-12-05T22:39:22-05:00 level=INFO event=SHIPPED order_id=ORD-10524 carrier=CanadaPost
+2026-12-05T22:45:54-05:00 level=INFO event=SHIPPED order_id=ORD-10162 carrier=Purolator
+2026-12-05T22:45:58-05:00 level=INFO event=SHIPPED order_id=ORD-10495 carrier=CanadaPost
+2026-12-05T23:06:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10068 customer=C1030 product_id=P109 qty=2 amount=58.00
+2026-12-05T23:06:27-05:00 level=INFO event=PAYMENT order_id=ORD-10068 payment=PAYPAL result=APPROVED latency_ms=433
+2026-12-05T23:08:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10373 customer=C1108 product_id=P104 qty=1 amount=189.00
+2026-12-05T23:08:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10389 customer=C1040 product_id=P103 qty=1 amount=24.50
+2026-12-05T23:08:55-05:00 level=INFO event=PAYMENT order_id=ORD-10373 payment=VISA result=APPROVED latency_ms=681
+2026-12-05T23:10:14-05:00 level=INFO event=PAYMENT order_id=ORD-10389 payment=AMEX result=APPROVED latency_ms=202
+2026-12-05T23:19:49-05:00 level=INFO event=SHIPPED order_id=ORD-10155 carrier=CanadaPost
+2026-12-05T23:25:15-05:00 level=INFO event=SHIPPED order_id=ORD-10536 carrier=UPS
+2026-12-05T23:28:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10090 customer=C1016 product_id=P112 qty=3 amount=104.97
+2026-12-05T23:29:27-05:00 level=INFO event=PAYMENT order_id=ORD-10090 payment=VISA result=APPROVED latency_ms=858
+2026-12-05T23:30:13-05:00 level=INFO event=SHIPPED order_id=ORD-10585 carrier=Purolator
+2026-12-05T23:40:38-05:00 level=INFO event=SHIPPED order_id=ORD-10353 carrier=Purolator
+2026-12-05T23:48:18-05:00 level=INFO event=SHIPPED order_id=ORD-10316 carrier=CanadaPost
+2026-12-06T00:01:45-05:00 level=INFO event=SHIPPED order_id=ORD-10310 carrier=UPS
+2026-12-06T00:18:25-05:00 level=INFO event=SHIPPED order_id=ORD-10136 carrier=CanadaPost
+2026-12-06T00:21:44-05:00 level=INFO event=SHIPPED order_id=ORD-10041 carrier=CanadaPost
+2026-12-06T00:24:10-05:00 level=INFO event=SHIPPED order_id=ORD-10527 carrier=Purolator
+2026-12-06T00:31:09-05:00 level=INFO event=SHIPPED order_id=ORD-10229 carrier=UPS
+2026-12-06T00:58:27-05:00 level=INFO event=SHIPPED order_id=ORD-10068 carrier=Purolator
+2026-12-06T01:12:42-05:00 level=INFO event=SHIPPED order_id=ORD-10295 carrier=UPS
+2026-12-06T01:32:18-05:00 level=INFO event=SHIPPED order_id=ORD-10398 carrier=UPS
+2026-12-06T01:48:59-05:00 level=INFO event=SHIPPED order_id=ORD-10511 carrier=UPS
+2026-12-06T02:20:19-05:00 level=INFO event=SHIPPED order_id=ORD-10370 carrier=Purolator
+2026-12-06T02:27:36-05:00 level=INFO event=SHIPPED order_id=ORD-10352 carrier=UPS
+2026-12-06T02:27:41-05:00 level=INFO event=SHIPPED order_id=ORD-10488 carrier=CanadaPost
+2026-12-06T03:14:57-05:00 level=INFO event=SHIPPED order_id=ORD-10276 carrier=CanadaPost
+2026-12-06T03:29:55-05:00 level=INFO event=SHIPPED order_id=ORD-10373 carrier=Purolator
+2026-12-06T03:30:53-05:00 level=INFO event=SHIPPED order_id=ORD-10231 carrier=Purolator
+2026-12-06T03:31:20-05:00 level=INFO event=SHIPPED order_id=ORD-10035 carrier=CanadaPost
+2026-12-06T03:38:27-05:00 level=INFO event=SHIPPED order_id=ORD-10090 carrier=UPS
+2026-12-06T03:44:19-05:00 level=INFO event=SHIPPED order_id=ORD-10109 carrier=UPS
+2026-12-06T04:21:56-05:00 level=INFO event=SHIPPED order_id=ORD-10486 carrier=Purolator
+2026-12-06T05:42:14-05:00 level=INFO event=SHIPPED order_id=ORD-10389 carrier=CanadaPost
+2026-12-06T07:26:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10332 customer=C1066 product_id=P106 qty=2 amount=39.98
+2026-12-06T07:26:51-05:00 level=INFO event=PAYMENT order_id=ORD-10332 payment=MASTERCARD result=APPROVED latency_ms=581
+2026-12-06T07:30:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10204 customer=C1058 product_id=P108 qty=1 amount=109.00
+2026-12-06T07:30:59-05:00 level=INFO event=PAYMENT order_id=ORD-10204 payment=PAYPAL result=APPROVED latency_ms=665
+2026-12-06T07:34:10-05:00 level=INFO event=SHIPPED order_id=ORD-10403 carrier=Purolator
+2026-12-06T07:34:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10194 customer=C1014 product_id=P112 qty=2 amount=69.98
+2026-12-06T07:35:24-05:00 level=INFO event=PAYMENT order_id=ORD-10194 payment=PAYPAL result=APPROVED latency_ms=616
+2026-12-06T08:05:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10185 customer=C1023 product_id=P103 qty=1 amount=24.50
+2026-12-06T08:05:27-05:00 level=INFO event=PAYMENT order_id=ORD-10185 payment=PAYPAL result=APPROVED latency_ms=278
+2026-12-06T08:20:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10543 customer=C1117 product_id=P108 qty=1 amount=109.00
+2026-12-06T08:21:59-05:00 level=INFO event=PAYMENT order_id=ORD-10543 payment=PAYPAL result=APPROVED latency_ms=202
+2026-12-06T08:54:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10597 customer=C1049 product_id=P110 qty=1 amount=119.00
+2026-12-06T08:55:32-05:00 level=INFO event=PAYMENT order_id=ORD-10597 payment=VISA result=APPROVED latency_ms=337
+2026-12-06T09:14:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10484 customer=C1015 product_id=P108 qty=1 amount=109.00
+2026-12-06T09:14:45-05:00 level=INFO event=PAYMENT order_id=ORD-10484 payment=VISA result=APPROVED latency_ms=592
+2026-12-06T09:25:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10425 customer=C1016 product_id=P102 qty=1 amount=149.00
+2026-12-06T09:26:04-05:00 level=INFO event=PAYMENT order_id=ORD-10425 payment=VISA result=APPROVED latency_ms=862
+2026-12-06T09:36:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10516 customer=C1029 product_id=P103 qty=1 amount=24.50
+2026-12-06T09:37:14-05:00 level=INFO event=PAYMENT order_id=ORD-10516 payment=MASTERCARD result=APPROVED latency_ms=696
+2026-12-06T09:40:48-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10139 customer=C1016 product_id=P108 qty=1 amount=109.00
+2026-12-06T09:41:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10458 customer=C1119 product_id=P101 qty=1 amount=129.99
+2026-12-06T09:41:46-05:00 level=INFO event=PAYMENT order_id=ORD-10458 payment=PAYPAL result=APPROVED latency_ms=618
+2026-12-06T09:41:57-05:00 level=INFO event=PAYMENT order_id=ORD-10139 payment=MASTERCARD result=APPROVED latency_ms=765
+2026-12-06T09:55:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10244 customer=C1098 product_id=P111 qty=2 amount=119.98
+2026-12-06T09:55:33-05:00 level=INFO event=PAYMENT order_id=ORD-10244 payment=MASTERCARD result=APPROVED latency_ms=520
+2026-12-06T10:20:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10343 customer=C1034 product_id=P101 qty=1 amount=129.99
+2026-12-06T10:20:40-05:00 level=INFO event=PAYMENT order_id=ORD-10343 payment=VISA result=APPROVED latency_ms=738
+2026-12-06T10:23:30-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10205 customer=C1099 product_id=P110 qty=3 amount=357.00
+2026-12-06T10:24:15-05:00 level=INFO event=PAYMENT order_id=ORD-10205 payment=PAYPAL result=APPROVED latency_ms=455
+2026-12-06T10:29:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10163 customer=C1008 product_id=P101 qty=2 amount=259.98
+2026-12-06T10:30:34-05:00 level=INFO event=PAYMENT order_id=ORD-10163 payment=VISA result=APPROVED latency_ms=402
+2026-12-06T10:38:27-05:00 level=INFO event=SHIPPED order_id=ORD-10185 carrier=CanadaPost
+2026-12-06T10:56:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10397 customer=C1098 product_id=P102 qty=1 amount=149.00
+2026-12-06T10:56:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10211 customer=C1075 product_id=P111 qty=2 amount=119.98
+2026-12-06T10:57:26-05:00 level=INFO event=PAYMENT order_id=ORD-10211 payment=PAYPAL result=APPROVED latency_ms=525
+2026-12-06T10:57:32-05:00 level=INFO event=PAYMENT order_id=ORD-10397 payment=VISA result=APPROVED latency_ms=785
+2026-12-06T11:00:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10371 customer=C1003 product_id=P111 qty=1 amount=59.99
+2026-12-06T11:00:56-05:00 level=INFO event=PAYMENT order_id=ORD-10371 payment=MASTERCARD result=APPROVED latency_ms=234
+2026-12-06T11:12:14-05:00 level=INFO event=SHIPPED order_id=ORD-10516 carrier=Purolator
+2026-12-06T11:31:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10446 customer=C1037 product_id=P108 qty=1 amount=109.00
+2026-12-06T11:32:03-05:00 level=INFO event=PAYMENT order_id=ORD-10446 payment=MASTERCARD result=APPROVED latency_ms=564
+2026-12-06T11:45:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10254 customer=C1030 product_id=P111 qty=2 amount=119.98
+2026-12-06T11:45:51-05:00 level=INFO event=PAYMENT order_id=ORD-10254 payment=VISA result=APPROVED latency_ms=270
+2026-12-06T11:55:33-05:00 level=INFO event=SHIPPED order_id=ORD-10244 carrier=Purolator
+2026-12-06T12:02:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10590 customer=C1088 product_id=P102 qty=2 amount=298.00
+2026-12-06T12:03:34-05:00 level=INFO event=PAYMENT order_id=ORD-10590 payment=VISA result=APPROVED latency_ms=824
+2026-12-06T12:11:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10009 customer=C1096 product_id=P106 qty=1 amount=19.99
+2026-12-06T12:11:54-05:00 level=INFO event=PAYMENT order_id=ORD-10009 payment=VISA result=APPROVED latency_ms=219
+2026-12-06T12:14:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10243 customer=C1016 product_id=P111 qty=1 amount=59.99
+2026-12-06T12:15:29-05:00 level=INFO event=PAYMENT order_id=ORD-10243 payment=VISA result=APPROVED latency_ms=680
+2026-12-06T12:27:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10147 customer=C1058 product_id=P110 qty=2 amount=238.00
+2026-12-06T12:28:38-05:00 level=INFO event=PAYMENT order_id=ORD-10147 payment=VISA result=APPROVED latency_ms=263
+2026-12-06T12:32:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10500 customer=C1054 product_id=P111 qty=2 amount=119.98
+2026-12-06T12:33:56-05:00 level=INFO event=PAYMENT order_id=ORD-10500 payment=MASTERCARD result=APPROVED latency_ms=526
+2026-12-06T12:43:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10471 customer=C1041 product_id=P106 qty=1 amount=19.99
+2026-12-06T12:43:12-05:00 level=INFO event=PAYMENT order_id=ORD-10471 payment=PAYPAL result=APPROVED latency_ms=547
+2026-12-06T12:43:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10408 customer=C1114 product_id=P106 qty=1 amount=19.99
+2026-12-06T12:43:45-05:00 level=INFO event=PAYMENT order_id=ORD-10408 payment=VISA result=APPROVED latency_ms=465
+2026-12-06T12:57:40-05:00 level=INFO event=SHIPPED order_id=ORD-10343 carrier=UPS
+2026-12-06T13:02:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10420 customer=C1079 product_id=P108 qty=2 amount=218.00
+2026-12-06T13:04:03-05:00 level=INFO event=PAYMENT order_id=ORD-10420 payment=VISA result=APPROVED latency_ms=675
+2026-12-06T13:16:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10559 customer=C1061 product_id=P106 qty=1 amount=19.99
+2026-12-06T13:17:21-05:00 level=INFO event=PAYMENT order_id=ORD-10559 payment=VISA result=APPROVED latency_ms=866
+2026-12-06T13:32:59-05:00 level=INFO event=SHIPPED order_id=ORD-10204 carrier=UPS
+2026-12-06T13:35:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10028 customer=C1120 product_id=P106 qty=2 amount=39.98
+2026-12-06T13:36:19-05:00 level=INFO event=PAYMENT order_id=ORD-10028 payment=MASTERCARD result=APPROVED latency_ms=562
+2026-12-06T13:40:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10160 customer=C1086 product_id=P101 qty=1 amount=129.99
+2026-12-06T13:40:55-05:00 level=WARN event=PAYMENT order_id=ORD-10160 payment=MASTERCARD result=DECLINED latency_ms=1717
+2026-12-06T13:54:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10391 customer=C1088 product_id=P105 qty=1 amount=79.99
+2026-12-06T13:55:55-05:00 level=INFO event=PAYMENT order_id=ORD-10391 payment=VISA result=APPROVED latency_ms=358
+2026-12-06T14:06:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10201 customer=C1100 product_id=P108 qty=1 amount=109.00
+2026-12-06T14:06:35-05:00 level=INFO event=PAYMENT order_id=ORD-10201 payment=VISA result=APPROVED latency_ms=438
+2026-12-06T14:09:59-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10220 customer=C1110 product_id=P103 qty=2 amount=49.00
+2026-12-06T14:10:56-05:00 level=INFO event=PAYMENT order_id=ORD-10220 payment=VISA result=APPROVED latency_ms=841
+2026-12-06T14:13:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10178 customer=C1099 product_id=P102 qty=2 amount=298.00
+2026-12-06T14:14:14-05:00 level=INFO event=PAYMENT order_id=ORD-10178 payment=VISA result=APPROVED latency_ms=823
+2026-12-06T14:31:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10221 customer=C1099 product_id=P109 qty=1 amount=29.00
+2026-12-06T14:32:04-05:00 level=INFO event=SHIPPED order_id=ORD-10425 carrier=CanadaPost
+2026-12-06T14:32:36-05:00 level=INFO event=PAYMENT order_id=ORD-10221 payment=PAYPAL result=APPROVED latency_ms=606
+2026-12-06T14:33:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10123 customer=C1020 product_id=P102 qty=2 amount=298.00
+2026-12-06T14:33:44-05:00 level=INFO event=PAYMENT order_id=ORD-10123 payment=MASTERCARD result=APPROVED latency_ms=495
+2026-12-06T14:33:59-05:00 level=INFO event=SHIPPED order_id=ORD-10543 carrier=CanadaPost
+2026-12-06T14:47:58-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10075 customer=C1010 product_id=P105 qty=2 amount=159.98
+2026-12-06T14:48:54-05:00 level=INFO event=PAYMENT order_id=ORD-10075 payment=MASTERCARD result=APPROVED latency_ms=627
+2026-12-06T14:49:57-05:00 level=INFO event=SHIPPED order_id=ORD-10139 carrier=CanadaPost
+2026-12-06T14:55:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10529 customer=C1026 product_id=P103 qty=1 amount=24.50
+2026-12-06T14:56:17-05:00 level=INFO event=PAYMENT order_id=ORD-10529 payment=VISA result=APPROVED latency_ms=253
+2026-12-06T14:57:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10430 customer=C1096 product_id=P104 qty=1 amount=189.00
+2026-12-06T14:59:01-05:00 level=INFO event=PAYMENT order_id=ORD-10430 payment=VISA result=APPROVED latency_ms=266
+2026-12-06T15:07:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10482 customer=C1088 product_id=P107 qty=1 amount=89.00
+2026-12-06T15:08:14-05:00 level=INFO event=PAYMENT order_id=ORD-10482 payment=VISA result=APPROVED latency_ms=768
+2026-12-06T15:10:15-05:00 level=INFO event=SHIPPED order_id=ORD-10205 carrier=UPS
+2026-12-06T15:15:34-05:00 level=INFO event=SHIPPED order_id=ORD-10590 carrier=UPS
+2026-12-06T15:17:45-05:00 level=INFO event=SHIPPED order_id=ORD-10408 carrier=Purolator
+2026-12-06T15:30:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10359 customer=C1050 product_id=P104 qty=1 amount=189.00
+2026-12-06T15:31:20-05:00 level=INFO event=PAYMENT order_id=ORD-10359 payment=MASTERCARD result=APPROVED latency_ms=867
+2026-12-06T15:34:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10440 customer=C1064 product_id=P102 qty=1 amount=149.00
+2026-12-06T15:35:49-05:00 level=INFO event=PAYMENT order_id=ORD-10440 payment=MASTERCARD result=APPROVED latency_ms=436
+2026-12-06T15:50:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10465 customer=C1089 product_id=P105 qty=1 amount=79.99
+2026-12-06T15:50:22-05:00 level=INFO event=PAYMENT order_id=ORD-10465 payment=AMEX result=APPROVED latency_ms=241
+2026-12-06T15:51:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10374 customer=C1018 product_id=P111 qty=2 amount=119.98
+2026-12-06T15:52:26-05:00 level=WARN event=PAYMENT order_id=ORD-10374 payment=VISA result=DECLINED latency_ms=1970
+2026-12-06T16:07:34-05:00 level=INFO event=SHIPPED order_id=ORD-10163 carrier=CanadaPost
+2026-12-06T16:08:54-05:00 level=INFO event=SHIPPED order_id=ORD-10075 carrier=UPS
+2026-12-06T16:09:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10069 customer=C1008 product_id=P102 qty=2 amount=298.00
+2026-12-06T16:09:54-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10152 customer=C1065 product_id=P102 qty=3 amount=447.00
+2026-12-06T16:10:26-05:00 level=INFO event=PAYMENT order_id=ORD-10069 payment=VISA result=APPROVED latency_ms=568
+2026-12-06T16:11:12-05:00 level=WARN event=PAYMENT order_id=ORD-10152 payment=MASTERCARD result=DECLINED latency_ms=2450
+2026-12-06T17:10:43-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10462 customer=C1095 product_id=P110 qty=1 amount=119.00
+2026-12-06T17:11:23-05:00 level=INFO event=PAYMENT order_id=ORD-10462 payment=VISA result=APPROVED latency_ms=582
+2026-12-06T17:11:44-05:00 level=INFO event=SHIPPED order_id=ORD-10123 carrier=Purolator
+2026-12-06T17:12:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10377 customer=C1091 product_id=P103 qty=1 amount=24.50
+2026-12-06T17:12:28-05:00 level=INFO event=PAYMENT order_id=ORD-10377 payment=MASTERCARD result=APPROVED latency_ms=697
+2026-12-06T17:41:03-05:00 level=INFO event=SHIPPED order_id=ORD-10420 carrier=Purolator
+2026-12-06T17:46:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10092 customer=C1082 product_id=P109 qty=1 amount=29.00
+2026-12-06T17:46:39-05:00 level=INFO event=PAYMENT order_id=ORD-10092 payment=MASTERCARD result=APPROVED latency_ms=221
+2026-12-06T17:48:07-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10172 customer=C1055 product_id=P102 qty=1 amount=149.00
+2026-12-06T17:48:18-05:00 level=INFO event=PAYMENT order_id=ORD-10172 payment=PAYPAL result=APPROVED latency_ms=238
+2026-12-06T17:51:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10468 customer=C1061 product_id=P106 qty=2 amount=39.98
+2026-12-06T17:51:22-05:00 level=INFO event=PAYMENT order_id=ORD-10468 payment=PAYPAL result=APPROVED latency_ms=492
+2026-12-06T18:00:26-05:00 level=INFO event=SHIPPED order_id=ORD-10069 carrier=Purolator
+2026-12-06T18:01:32-05:00 level=INFO event=SHIPPED order_id=ORD-10597 carrier=UPS
+2026-12-06T18:20:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10293 customer=C1086 product_id=P111 qty=1 amount=59.99
+2026-12-06T18:21:39-05:00 level=INFO event=PAYMENT order_id=ORD-10293 payment=AMEX result=APPROVED latency_ms=323
+2026-12-06T18:30:03-05:00 level=INFO event=SHIPPED order_id=ORD-10446 carrier=CanadaPost
+2026-12-06T18:33:56-05:00 level=INFO event=SHIPPED order_id=ORD-10500 carrier=UPS
+2026-12-06T18:34:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10198 customer=C1108 product_id=P110 qty=2 amount=238.00
+2026-12-06T18:35:30-05:00 level=INFO event=PAYMENT order_id=ORD-10198 payment=MASTERCARD result=APPROVED latency_ms=194
+2026-12-06T18:46:22-05:00 level=INFO event=SHIPPED order_id=ORD-10468 carrier=UPS
+2026-12-06T18:52:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10489 customer=C1030 product_id=P107 qty=1 amount=89.00
+2026-12-06T18:53:41-05:00 level=INFO event=PAYMENT order_id=ORD-10489 payment=MASTERCARD result=APPROVED latency_ms=497
+2026-12-06T18:58:01-05:00 level=INFO event=SHIPPED order_id=ORD-10430 carrier=UPS
+2026-12-06T19:05:21-05:00 level=INFO event=SHIPPED order_id=ORD-10559 carrier=UPS
+2026-12-06T19:20:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10089 customer=C1064 product_id=P112 qty=1 amount=34.99
+2026-12-06T19:20:46-05:00 level=INFO event=SHIPPED order_id=ORD-10458 carrier=Purolator
+2026-12-06T19:21:26-05:00 level=INFO event=PAYMENT order_id=ORD-10089 payment=PAYPAL result=APPROVED latency_ms=810
+2026-12-06T19:34:32-05:00 level=INFO event=SHIPPED order_id=ORD-10397 carrier=UPS
+2026-12-06T19:36:20-05:00 level=INFO event=SHIPPED order_id=ORD-10359 carrier=CanadaPost
+2026-12-06T19:39:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10517 customer=C1009 product_id=P112 qty=2 amount=69.98
+2026-12-06T19:39:57-05:00 level=INFO event=PAYMENT order_id=ORD-10517 payment=AMEX result=APPROVED latency_ms=584
+2026-12-06T19:46:35-05:00 level=INFO event=SHIPPED order_id=ORD-10201 carrier=Purolator
+2026-12-06T19:47:29-05:00 level=INFO event=SHIPPED order_id=ORD-10243 carrier=CanadaPost
+2026-12-06T19:52:54-05:00 level=INFO event=SHIPPED order_id=ORD-10009 carrier=UPS
+2026-12-06T19:59:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10154 customer=C1051 product_id=P108 qty=1 amount=109.00
+2026-12-06T19:59:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10324 customer=C1113 product_id=P102 qty=1 amount=149.00
+2026-12-06T20:00:09-05:00 level=INFO event=PAYMENT order_id=ORD-10154 payment=VISA result=APPROVED latency_ms=618
+2026-12-06T20:00:34-05:00 level=INFO event=PAYMENT order_id=ORD-10324 payment=VISA result=APPROVED latency_ms=450
+2026-12-06T20:04:41-05:00 level=INFO event=SHIPPED order_id=ORD-10489 carrier=UPS
+2026-12-06T20:25:26-05:00 level=INFO event=SHIPPED order_id=ORD-10211 carrier=CanadaPost
+2026-12-06T20:25:51-05:00 level=INFO event=SHIPPED order_id=ORD-10254 carrier=CanadaPost
+2026-12-06T20:31:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10429 customer=C1055 product_id=P103 qty=1 amount=24.50
+2026-12-06T20:31:58-05:00 level=INFO event=PAYMENT order_id=ORD-10429 payment=PAYPAL result=APPROVED latency_ms=551
+2026-12-06T20:39:56-05:00 level=INFO event=SHIPPED order_id=ORD-10371 carrier=Purolator
+2026-12-06T20:43:38-05:00 level=INFO event=SHIPPED order_id=ORD-10147 carrier=UPS
+2026-12-06T20:52:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10292 customer=C1021 product_id=P104 qty=1 amount=189.00
+2026-12-06T20:52:43-05:00 level=WARN event=PAYMENT order_id=ORD-10292 payment=PAYPAL result=DECLINED latency_ms=2060
+2026-12-06T20:52:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10232 customer=C1011 product_id=P106 qty=1 amount=19.99
+2026-12-06T20:53:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10137 customer=C1081 product_id=P104 qty=1 amount=189.00
+2026-12-06T20:53:47-05:00 level=INFO event=PAYMENT order_id=ORD-10232 payment=MASTERCARD result=APPROVED latency_ms=809
+2026-12-06T20:54:14-05:00 level=INFO event=SHIPPED order_id=ORD-10482 carrier=UPS
+2026-12-06T20:54:57-05:00 level=INFO event=PAYMENT order_id=ORD-10137 payment=VISA result=APPROVED latency_ms=815
+2026-12-06T20:55:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10394 customer=C1002 product_id=P103 qty=1 amount=24.50
+2026-12-06T20:56:40-05:00 level=INFO event=PAYMENT order_id=ORD-10394 payment=VISA result=APPROVED latency_ms=289
+2026-12-06T21:02:55-05:00 level=INFO event=SHIPPED order_id=ORD-10391 carrier=Purolator
+2026-12-06T21:16:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10011 customer=C1052 product_id=P109 qty=3 amount=87.00
+2026-12-06T21:18:03-05:00 level=INFO event=PAYMENT order_id=ORD-10011 payment=MASTERCARD result=APPROVED latency_ms=357
+2026-12-06T21:35:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10241 customer=C1115 product_id=P105 qty=1 amount=79.99
+2026-12-06T21:37:21-05:00 level=INFO event=PAYMENT order_id=ORD-10241 payment=PAYPAL result=APPROVED latency_ms=862
+2026-12-06T21:50:36-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10088 customer=C1024 product_id=P106 qty=2 amount=39.98
+2026-12-06T21:51:47-05:00 level=INFO event=PAYMENT order_id=ORD-10088 payment=PAYPAL result=APPROVED latency_ms=702
+2026-12-06T22:26:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10533 customer=C1073 product_id=P101 qty=1 amount=129.99
+2026-12-06T22:28:04-05:00 level=INFO event=PAYMENT order_id=ORD-10533 payment=PAYPAL result=APPROVED latency_ms=683
+2026-12-06T22:56:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10233 customer=C1006 product_id=P109 qty=2 amount=58.00
+2026-12-06T22:57:33-05:00 level=INFO event=PAYMENT order_id=ORD-10233 payment=VISA result=APPROVED latency_ms=480
+2026-12-06T23:08:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10021 customer=C1017 product_id=P102 qty=1 amount=149.00
+2026-12-06T23:09:28-05:00 level=INFO event=PAYMENT order_id=ORD-10021 payment=MASTERCARD result=APPROVED latency_ms=874
+2026-12-06T23:28:56-05:00 level=INFO event=SHIPPED order_id=ORD-10220 carrier=Purolator
+2026-12-06T23:40:58-05:00 level=INFO event=SHIPPED order_id=ORD-10429 carrier=UPS
+2026-12-06T23:43:47-05:00 level=INFO event=SHIPPED order_id=ORD-10232 carrier=CanadaPost
+2026-12-07T00:03:17-05:00 level=INFO event=SHIPPED order_id=ORD-10529 carrier=Purolator
+2026-12-07T00:50:49-05:00 level=INFO event=SHIPPED order_id=ORD-10440 carrier=CanadaPost
+2026-12-07T01:36:28-05:00 level=INFO event=SHIPPED order_id=ORD-10377 carrier=CanadaPost
+2026-12-07T01:42:30-05:00 level=INFO event=SHIPPED order_id=ORD-10198 carrier=CanadaPost
+2026-12-07T02:07:18-05:00 level=INFO event=SHIPPED order_id=ORD-10172 carrier=Purolator
+2026-12-07T02:12:28-05:00 level=INFO event=SHIPPED order_id=ORD-10021 carrier=CanadaPost
+2026-12-07T02:24:09-05:00 level=INFO event=SHIPPED order_id=ORD-10154 carrier=CanadaPost
+2026-12-07T02:29:57-05:00 level=INFO event=SHIPPED order_id=ORD-10137 carrier=CanadaPost
+2026-12-07T02:54:23-05:00 level=INFO event=SHIPPED order_id=ORD-10462 carrier=Purolator
+2026-12-07T03:08:39-05:00 level=INFO event=SHIPPED order_id=ORD-10092 carrier=UPS
+2026-12-07T03:08:40-05:00 level=INFO event=SHIPPED order_id=ORD-10394 carrier=Purolator
+2026-12-07T03:15:39-05:00 level=INFO event=SHIPPED order_id=ORD-10293 carrier=CanadaPost
+2026-12-07T04:38:21-05:00 level=INFO event=SHIPPED order_id=ORD-10241 carrier=Purolator
+2026-12-07T04:58:57-05:00 level=INFO event=SHIPPED order_id=ORD-10517 carrier=CanadaPost
+2026-12-07T06:33:03-05:00 level=INFO event=SHIPPED order_id=ORD-10011 carrier=CanadaPost
+2026-12-07T07:00:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10302 customer=C1079 product_id=P103 qty=1 amount=24.50
+2026-12-07T07:02:11-05:00 level=INFO event=PAYMENT order_id=ORD-10302 payment=VISA result=APPROVED latency_ms=416
+2026-12-07T07:21:20-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10151 customer=C1055 product_id=P110 qty=1 amount=119.00
+2026-12-07T07:21:32-05:00 level=INFO event=PAYMENT order_id=ORD-10151 payment=VISA result=APPROVED latency_ms=718
+2026-12-07T07:31:47-05:00 level=INFO event=SHIPPED order_id=ORD-10088 carrier=Purolator
+2026-12-07T07:37:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10239 customer=C1068 product_id=P110 qty=2 amount=238.00
+2026-12-07T07:38:13-05:00 level=INFO event=PAYMENT order_id=ORD-10239 payment=VISA result=APPROVED latency_ms=370
+2026-12-07T07:44:11-05:00 level=INFO event=SHIPPED order_id=ORD-10302 carrier=CanadaPost
+2026-12-07T08:04:33-05:00 level=INFO event=SHIPPED order_id=ORD-10233 carrier=Purolator
+2026-12-07T08:05:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10481 customer=C1074 product_id=P112 qty=3 amount=104.97
+2026-12-07T08:06:15-05:00 level=INFO event=PAYMENT order_id=ORD-10481 payment=VISA result=APPROVED latency_ms=598
+2026-12-07T08:19:57-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10449 customer=C1017 product_id=P108 qty=3 amount=327.00
+2026-12-07T08:20:35-05:00 level=INFO event=PAYMENT order_id=ORD-10449 payment=MASTERCARD result=APPROVED latency_ms=889
+2026-12-07T08:25:04-05:00 level=INFO event=SHIPPED order_id=ORD-10533 carrier=CanadaPost
+2026-12-07T09:05:45-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10544 customer=C1053 product_id=P112 qty=3 amount=104.97
+2026-12-07T09:06:22-05:00 level=INFO event=PAYMENT order_id=ORD-10544 payment=VISA result=APPROVED latency_ms=327
+2026-12-07T09:11:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10142 customer=C1110 product_id=P103 qty=1 amount=24.50
+2026-12-07T09:11:24-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10279 customer=C1080 product_id=P109 qty=1 amount=29.00
+2026-12-07T09:11:46-05:00 level=WARN event=PAYMENT order_id=ORD-10279 payment=VISA result=DECLINED latency_ms=2171
+2026-12-07T09:12:27-05:00 level=INFO event=PAYMENT order_id=ORD-10142 payment=MASTERCARD result=APPROVED latency_ms=279
+2026-12-07T09:21:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10399 customer=C1069 product_id=P109 qty=2 amount=58.00
+2026-12-07T09:23:15-05:00 level=INFO event=PAYMENT order_id=ORD-10399 payment=VISA result=APPROVED latency_ms=836
+2026-12-07T09:24:26-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10056 customer=C1016 product_id=P107 qty=1 amount=89.00
+2026-12-07T09:25:00-05:00 level=WARN event=PAYMENT order_id=ORD-10056 payment=VISA result=DECLINED latency_ms=631
+2026-12-07T09:34:39-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10188 customer=C1081 product_id=P107 qty=1 amount=89.00
+2026-12-07T09:35:44-05:00 level=WARN event=PAYMENT order_id=ORD-10188 payment=PAYPAL result=DECLINED latency_ms=2382
+2026-12-07T09:42:47-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10079 customer=C1040 product_id=P101 qty=2 amount=259.98
+2026-12-07T09:43:26-05:00 level=WARN event=PAYMENT order_id=ORD-10079 payment=AMEX result=DECLINED latency_ms=1733
+2026-12-07T09:46:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10014 customer=C1043 product_id=P105 qty=1 amount=79.99
+2026-12-07T09:47:12-05:00 level=INFO event=PAYMENT order_id=ORD-10014 payment=MASTERCARD result=APPROVED latency_ms=746
+2026-12-07T09:56:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10253 customer=C1064 product_id=P109 qty=1 amount=29.00
+2026-12-07T09:56:24-05:00 level=INFO event=PAYMENT order_id=ORD-10253 payment=VISA result=APPROVED latency_ms=808
+2026-12-07T10:00:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10556 customer=C1098 product_id=P108 qty=1 amount=109.00
+2026-12-07T10:01:02-05:00 level=INFO event=PAYMENT order_id=ORD-10556 payment=VISA result=APPROVED latency_ms=755
+2026-12-07T10:28:40-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10126 customer=C1119 product_id=P108 qty=1 amount=109.00
+2026-12-07T10:29:26-05:00 level=INFO event=PAYMENT order_id=ORD-10126 payment=MASTERCARD result=APPROVED latency_ms=876
+2026-12-07T10:31:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10094 customer=C1053 product_id=P111 qty=1 amount=59.99
+2026-12-07T10:32:28-05:00 level=WARN event=PAYMENT order_id=ORD-10094 payment=VISA result=DECLINED latency_ms=2212
+2026-12-07T10:35:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10145 customer=C1087 product_id=P106 qty=1 amount=19.99
+2026-12-07T10:36:41-05:00 level=INFO event=PAYMENT order_id=ORD-10145 payment=MASTERCARD result=APPROVED latency_ms=463
+2026-12-07T11:08:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10534 customer=C1092 product_id=P102 qty=1 amount=149.00
+2026-12-07T11:09:31-05:00 level=INFO event=PAYMENT order_id=ORD-10534 payment=PAYPAL result=APPROVED latency_ms=556
+2026-12-07T11:12:32-05:00 level=INFO event=SHIPPED order_id=ORD-10151 carrier=UPS
+2026-12-07T11:16:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10107 customer=C1105 product_id=P105 qty=2 amount=159.98
+2026-12-07T11:16:43-05:00 level=INFO event=PAYMENT order_id=ORD-10107 payment=VISA result=APPROVED latency_ms=308
+2026-12-07T11:29:24-05:00 level=INFO event=SHIPPED order_id=ORD-10253 carrier=Purolator
+2026-12-07T11:35:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10182 customer=C1044 product_id=P112 qty=3 amount=104.97
+2026-12-07T11:35:53-05:00 level=INFO event=PAYMENT order_id=ORD-10182 payment=MASTERCARD result=APPROVED latency_ms=341
+2026-12-07T11:43:55-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10450 customer=C1006 product_id=P108 qty=1 amount=109.00
+2026-12-07T11:44:11-05:00 level=INFO event=PAYMENT order_id=ORD-10450 payment=MASTERCARD result=APPROVED latency_ms=494
+2026-12-07T11:58:19-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10445 customer=C1010 product_id=P111 qty=1 amount=59.99
+2026-12-07T11:58:49-05:00 level=INFO event=PAYMENT order_id=ORD-10445 payment=VISA result=APPROVED latency_ms=488
+2026-12-07T12:10:15-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10121 customer=C1037 product_id=P106 qty=1 amount=19.99
+2026-12-07T12:10:57-05:00 level=WARN event=PAYMENT order_id=ORD-10121 payment=AMEX result=DECLINED latency_ms=633
+2026-12-07T12:18:35-05:00 level=INFO event=SHIPPED order_id=ORD-10449 carrier=CanadaPost
+2026-12-07T12:23:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10487 customer=C1013 product_id=P103 qty=1 amount=24.50
+2026-12-07T12:23:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10476 customer=C1055 product_id=P109 qty=1 amount=29.00
+2026-12-07T12:24:21-05:00 level=WARN event=PAYMENT order_id=ORD-10487 payment=PAYPAL result=DECLINED latency_ms=1118
+2026-12-07T12:25:07-05:00 level=WARN event=PAYMENT order_id=ORD-10476 payment=VISA result=DECLINED latency_ms=2076
+2026-12-07T12:41:28-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10387 customer=C1025 product_id=P102 qty=2 amount=298.00
+2026-12-07T12:42:12-05:00 level=WARN event=PAYMENT order_id=ORD-10387 payment=PAYPAL result=DECLINED latency_ms=1776
+2026-12-07T12:47:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10306 customer=C1040 product_id=P104 qty=2 amount=378.00
+2026-12-07T12:48:05-05:00 level=INFO event=PAYMENT order_id=ORD-10306 payment=VISA result=APPROVED latency_ms=406
+2026-12-07T12:51:15-05:00 level=INFO event=SHIPPED order_id=ORD-10399 carrier=CanadaPost
+2026-12-07T12:57:27-05:00 level=INFO event=SHIPPED order_id=ORD-10142 carrier=CanadaPost
+2026-12-07T13:07:53-05:00 level=INFO event=SHIPPED order_id=ORD-10182 carrier=CanadaPost
+2026-12-07T13:31:23-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10074 customer=C1078 product_id=P103 qty=1 amount=24.50
+2026-12-07T13:32:15-05:00 level=INFO event=PAYMENT order_id=ORD-10074 payment=PAYPAL result=APPROVED latency_ms=832
+2026-12-07T13:37:15-05:00 level=INFO event=SHIPPED order_id=ORD-10481 carrier=UPS
+2026-12-07T13:39:49-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10311 customer=C1083 product_id=P106 qty=1 amount=19.99
+2026-12-07T13:41:02-05:00 level=INFO event=PAYMENT order_id=ORD-10311 payment=VISA result=APPROVED latency_ms=236
+2026-12-07T13:41:05-05:00 level=INFO event=SHIPPED order_id=ORD-10306 carrier=Purolator
+2026-12-07T13:45:34-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10115 customer=C1109 product_id=P110 qty=2 amount=238.00
+2026-12-07T13:46:15-05:00 level=INFO event=PAYMENT order_id=ORD-10115 payment=VISA result=APPROVED latency_ms=229
+2026-12-07T13:50:02-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10219 customer=C1050 product_id=P101 qty=1 amount=129.99
+2026-12-07T13:50:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10148 customer=C1044 product_id=P102 qty=1 amount=149.00
+2026-12-07T13:51:06-05:00 level=INFO event=PAYMENT order_id=ORD-10219 payment=VISA result=APPROVED latency_ms=530
+2026-12-07T13:51:37-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10375 customer=C1015 product_id=P106 qty=1 amount=19.99
+2026-12-07T13:51:46-05:00 level=INFO event=PAYMENT order_id=ORD-10148 payment=PAYPAL result=APPROVED latency_ms=869
+2026-12-07T13:53:02-05:00 level=INFO event=PAYMENT order_id=ORD-10375 payment=AMEX result=APPROVED latency_ms=719
+2026-12-07T14:16:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10583 customer=C1008 product_id=P107 qty=1 amount=89.00
+2026-12-07T14:16:39-05:00 level=INFO event=PAYMENT order_id=ORD-10583 payment=VISA result=APPROVED latency_ms=883
+2026-12-07T14:23:41-05:00 level=INFO event=SHIPPED order_id=ORD-10145 carrier=CanadaPost
+2026-12-07T14:34:06-05:00 level=INFO event=SHIPPED order_id=ORD-10219 carrier=UPS
+2026-12-07T14:48:21-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10260 customer=C1057 product_id=P110 qty=1 amount=119.00
+2026-12-07T14:48:58-05:00 level=WARN event=PAYMENT order_id=ORD-10260 payment=VISA result=DECLINED latency_ms=1691
+2026-12-07T14:52:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10097 customer=C1038 product_id=P106 qty=3 amount=59.97
+2026-12-07T14:53:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10093 customer=C1015 product_id=P108 qty=1 amount=109.00
+2026-12-07T14:53:18-05:00 level=INFO event=PAYMENT order_id=ORD-10097 payment=AMEX result=APPROVED latency_ms=730
+2026-12-07T14:54:28-05:00 level=INFO event=PAYMENT order_id=ORD-10093 payment=VISA result=APPROVED latency_ms=680
+2026-12-07T14:59:49-05:00 level=INFO event=SHIPPED order_id=ORD-10445 carrier=Purolator
+2026-12-07T15:07:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10493 customer=C1053 product_id=P101 qty=1 amount=129.99
+2026-12-07T15:07:27-05:00 level=INFO event=PAYMENT order_id=ORD-10493 payment=VISA result=APPROVED latency_ms=406
+2026-12-07T15:23:29-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10407 customer=C1101 product_id=P104 qty=1 amount=189.00
+2026-12-07T15:24:26-05:00 level=INFO event=SHIPPED order_id=ORD-10126 carrier=CanadaPost
+2026-12-07T15:24:48-05:00 level=INFO event=PAYMENT order_id=ORD-10407 payment=MASTERCARD result=APPROVED latency_ms=213
+2026-12-07T15:42:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10183 customer=C1006 product_id=P104 qty=1 amount=189.00
+2026-12-07T15:43:24-05:00 level=INFO event=PAYMENT order_id=ORD-10183 payment=VISA result=APPROVED latency_ms=708
+2026-12-07T16:04:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10304 customer=C1046 product_id=P101 qty=1 amount=129.99
+2026-12-07T16:04:19-05:00 level=INFO event=PAYMENT order_id=ORD-10304 payment=VISA result=APPROVED latency_ms=753
+2026-12-07T16:06:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10030 customer=C1028 product_id=P110 qty=1 amount=119.00
+2026-12-07T16:06:39-05:00 level=INFO event=PAYMENT order_id=ORD-10030 payment=VISA result=APPROVED latency_ms=415
+2026-12-07T16:12:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10345 customer=C1046 product_id=P105 qty=1 amount=79.99
+2026-12-07T16:13:01-05:00 level=INFO event=PAYMENT order_id=ORD-10345 payment=MASTERCARD result=APPROVED latency_ms=207
+2026-12-07T16:15:15-05:00 level=INFO event=SHIPPED order_id=ORD-10115 carrier=CanadaPost
+2026-12-07T16:18:43-05:00 level=INFO event=SHIPPED order_id=ORD-10107 carrier=UPS
+2026-12-07T16:19:50-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10022 customer=C1004 product_id=P104 qty=1 amount=189.00
+2026-12-07T16:20:58-05:00 level=INFO event=PAYMENT order_id=ORD-10022 payment=MASTERCARD result=APPROVED latency_ms=503
+2026-12-07T16:39:24-05:00 level=INFO event=SHIPPED order_id=ORD-10183 carrier=Purolator
+2026-12-07T16:42:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10340 customer=C1048 product_id=P104 qty=2 amount=378.00
+2026-12-07T16:42:43-05:00 level=INFO event=PAYMENT order_id=ORD-10340 payment=PAYPAL result=APPROVED latency_ms=806
+2026-12-07T16:58:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10466 customer=C1052 product_id=P112 qty=2 amount=69.98
+2026-12-07T16:59:11-05:00 level=INFO event=PAYMENT order_id=ORD-10466 payment=PAYPAL result=APPROVED latency_ms=572
+2026-12-07T17:26:08-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10071 customer=C1089 product_id=P104 qty=1 amount=189.00
+2026-12-07T17:27:13-05:00 level=INFO event=PAYMENT order_id=ORD-10071 payment=MASTERCARD result=APPROVED latency_ms=840
+2026-12-07T17:38:03-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10410 customer=C1011 product_id=P103 qty=2 amount=49.00
+2026-12-07T17:38:13-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10158 customer=C1028 product_id=P101 qty=1 amount=129.99
+2026-12-07T17:39:22-05:00 level=INFO event=PAYMENT order_id=ORD-10410 payment=MASTERCARD result=APPROVED latency_ms=642
+2026-12-07T17:39:39-05:00 level=INFO event=PAYMENT order_id=ORD-10158 payment=VISA result=APPROVED latency_ms=542
+2026-12-07T17:44:53-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10199 customer=C1012 product_id=P105 qty=2 amount=159.98
+2026-12-07T17:46:03-05:00 level=INFO event=PAYMENT order_id=ORD-10199 payment=VISA result=APPROVED latency_ms=531
+2026-12-07T17:47:06-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10454 customer=C1034 product_id=P112 qty=1 amount=34.99
+2026-12-07T17:48:11-05:00 level=INFO event=PAYMENT order_id=ORD-10454 payment=VISA result=APPROVED latency_ms=549
+2026-12-07T17:51:43-05:00 level=INFO event=SHIPPED order_id=ORD-10340 carrier=Purolator
+2026-12-07T17:52:16-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10437 customer=C1018 product_id=P108 qty=3 amount=327.00
+2026-12-07T17:53:41-05:00 level=INFO event=PAYMENT order_id=ORD-10437 payment=MASTERCARD result=APPROVED latency_ms=247
+2026-12-07T18:01:46-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10563 customer=C1086 product_id=P108 qty=2 amount=218.00
+2026-12-07T18:01:57-05:00 level=WARN event=PAYMENT order_id=ORD-10563 payment=MASTERCARD result=DECLINED latency_ms=2312
+2026-12-07T18:03:22-05:00 level=INFO event=SHIPPED order_id=ORD-10544 carrier=Purolator
+2026-12-07T18:07:41-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10150 customer=C1056 product_id=P111 qty=1 amount=59.99
+2026-12-07T18:08:48-05:00 level=INFO event=PAYMENT order_id=ORD-10150 payment=VISA result=APPROVED latency_ms=378
+2026-12-07T18:10:09-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10110 customer=C1112 product_id=P108 qty=1 amount=109.00
+2026-12-07T18:10:51-05:00 level=INFO event=PAYMENT order_id=ORD-10110 payment=AMEX result=APPROVED latency_ms=409
+2026-12-07T18:14:31-05:00 level=INFO event=SHIPPED order_id=ORD-10534 carrier=UPS
+2026-12-07T18:24:12-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10258 customer=C1001 product_id=P101 qty=1 amount=129.99
+2026-12-07T18:24:29-05:00 level=INFO event=PAYMENT order_id=ORD-10258 payment=VISA result=APPROVED latency_ms=195
+2026-12-07T18:36:21-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10223 customer=C1041 product_id=P108 qty=2 amount=218.00
+2026-12-07T18:36:25-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10010 customer=C1059 product_id=P104 qty=3 amount=567.00
+2026-12-07T18:37:22-05:00 level=INFO event=PAYMENT order_id=ORD-10010 payment=VISA result=APPROVED latency_ms=324
+2026-12-07T18:37:25-05:00 level=INFO event=PAYMENT order_id=ORD-10223 payment=VISA result=APPROVED latency_ms=480
+2026-12-07T19:00:12-05:00 level=INFO event=SHIPPED order_id=ORD-10014 carrier=UPS
+2026-12-07T19:01:11-05:00 level=INFO event=SHIPPED order_id=ORD-10466 carrier=Purolator
+2026-12-07T19:06:11-05:00 level=INFO event=SHIPPED order_id=ORD-10450 carrier=UPS
+2026-12-07T19:12:44-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10073 customer=C1103 product_id=P103 qty=1 amount=24.50
+2026-12-07T19:13:44-05:00 level=INFO event=PAYMENT order_id=ORD-10073 payment=MASTERCARD result=APPROVED latency_ms=553
+2026-12-07T19:14:05-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10189 customer=C1025 product_id=P111 qty=1 amount=59.99
+2026-12-07T19:15:25-05:00 level=INFO event=PAYMENT order_id=ORD-10189 payment=VISA result=APPROVED latency_ms=778
+2026-12-07T19:21:19-05:00 level=INFO event=SHIPPED order_id=ORD-10304 carrier=UPS
+2026-12-07T19:33:01-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10522 customer=C1072 product_id=P112 qty=1 amount=34.99
+2026-12-07T19:34:23-05:00 level=INFO event=PAYMENT order_id=ORD-10522 payment=PAYPAL result=APPROVED latency_ms=459
+2026-12-07T19:44:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10259 customer=C1087 product_id=P103 qty=3 amount=73.50
+2026-12-07T19:45:15-05:00 level=INFO event=PAYMENT order_id=ORD-10259 payment=MASTERCARD result=APPROVED latency_ms=878
+2026-12-07T19:52:14-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10215 customer=C1064 product_id=P102 qty=1 amount=149.00
+2026-12-07T19:52:48-05:00 level=INFO event=PAYMENT order_id=ORD-10215 payment=PAYPAL result=APPROVED latency_ms=532
+2026-12-07T19:55:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10470 customer=C1100 product_id=P108 qty=1 amount=109.00
+2026-12-07T19:55:10-05:00 level=INFO event=PAYMENT order_id=ORD-10470 payment=PAYPAL result=APPROVED latency_ms=798
+2026-12-07T20:06:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10461 customer=C1080 product_id=P111 qty=1 amount=59.99
+2026-12-07T20:06:52-05:00 level=INFO event=PAYMENT order_id=ORD-10461 payment=AMEX result=APPROVED latency_ms=803
+2026-12-07T20:16:58-05:00 level=INFO event=SHIPPED order_id=ORD-10022 carrier=Purolator
+2026-12-07T20:17:51-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10589 customer=C1084 product_id=P104 qty=1 amount=189.00
+2026-12-07T20:17:59-05:00 level=INFO event=PAYMENT order_id=ORD-10589 payment=VISA result=APPROVED latency_ms=608
+2026-12-07T20:29:02-05:00 level=INFO event=SHIPPED order_id=ORD-10375 carrier=UPS
+2026-12-07T20:29:10-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10300 customer=C1082 product_id=P103 qty=1 amount=24.50
+2026-12-07T20:29:30-05:00 level=INFO event=PAYMENT order_id=ORD-10300 payment=AMEX result=APPROVED latency_ms=746
+2026-12-07T20:34:56-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10565 customer=C1008 product_id=P112 qty=1 amount=34.99
+2026-12-07T20:36:17-05:00 level=INFO event=PAYMENT order_id=ORD-10565 payment=PAYPAL result=APPROVED latency_ms=246
+2026-12-07T20:45:46-05:00 level=INFO event=SHIPPED order_id=ORD-10148 carrier=CanadaPost
+2026-12-07T20:46:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10040 customer=C1074 product_id=P105 qty=1 amount=79.99
+2026-12-07T20:46:35-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10076 customer=C1104 product_id=P101 qty=3 amount=389.97
+2026-12-07T20:46:57-05:00 level=INFO event=PAYMENT order_id=ORD-10040 payment=PAYPAL result=APPROVED latency_ms=246
+2026-12-07T20:47:54-05:00 level=INFO event=PAYMENT order_id=ORD-10076 payment=VISA result=APPROVED latency_ms=205
+2026-12-07T20:48:25-05:00 level=INFO event=SHIPPED order_id=ORD-10223 carrier=UPS
+2026-12-07T21:02:17-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10531 customer=C1015 product_id=P107 qty=1 amount=89.00
+2026-12-07T21:02:28-05:00 level=INFO event=PAYMENT order_id=ORD-10531 payment=MASTERCARD result=APPROVED latency_ms=271
+2026-12-07T21:11:27-05:00 level=INFO event=SHIPPED order_id=ORD-10493 carrier=UPS
+2026-12-07T21:14:52-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10419 customer=C1018 product_id=P112 qty=1 amount=34.99
+2026-12-07T21:15:15-05:00 level=INFO event=SHIPPED order_id=ORD-10074 carrier=Purolator
+2026-12-07T21:15:58-05:00 level=INFO event=PAYMENT order_id=ORD-10419 payment=VISA result=APPROVED latency_ms=614
+2026-12-07T21:16:18-05:00 level=INFO event=SHIPPED order_id=ORD-10097 carrier=CanadaPost
+2026-12-07T21:19:10-05:00 level=INFO event=SHIPPED order_id=ORD-10470 carrier=CanadaPost
+2026-12-07T21:22:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10026 customer=C1031 product_id=P111 qty=1 amount=59.99
+2026-12-07T21:22:41-05:00 level=WARN event=PAYMENT order_id=ORD-10026 payment=VISA result=DECLINED latency_ms=1855
+2026-12-07T21:32:39-05:00 level=INFO event=SHIPPED order_id=ORD-10583 carrier=UPS
+2026-12-07T21:32:48-05:00 level=INFO event=SHIPPED order_id=ORD-10150 carrier=CanadaPost
+2026-12-07T21:40:02-05:00 level=INFO event=SHIPPED order_id=ORD-10311 carrier=Purolator
+2026-12-07T21:44:52-05:00 level=INFO event=SHIPPED order_id=ORD-10461 carrier=Purolator
+2026-12-07T21:57:28-05:00 level=INFO event=SHIPPED order_id=ORD-10093 carrier=UPS
+2026-12-07T22:06:33-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10096 customer=C1014 product_id=P111 qty=1 amount=59.99
+2026-12-07T22:07:37-05:00 level=INFO event=PAYMENT order_id=ORD-10096 payment=PAYPAL result=APPROVED latency_ms=571
+2026-12-07T22:19:30-05:00 level=INFO event=SHIPPED order_id=ORD-10300 carrier=CanadaPost
+2026-12-07T22:32:03-05:00 level=INFO event=SHIPPED order_id=ORD-10199 carrier=Purolator
+2026-12-07T22:42:29-05:00 level=INFO event=SHIPPED order_id=ORD-10258 carrier=UPS
+2026-12-07T23:05:04-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10570 customer=C1015 product_id=P110 qty=1 amount=119.00
+2026-12-07T23:05:28-05:00 level=INFO event=SHIPPED order_id=ORD-10531 carrier=CanadaPost
+2026-12-07T23:06:30-05:00 level=INFO event=PAYMENT order_id=ORD-10570 payment=MASTERCARD result=APPROVED latency_ms=696
+2026-12-07T23:17:11-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10171 customer=C1117 product_id=P101 qty=2 amount=259.98
+2026-12-07T23:17:43-05:00 level=INFO event=PAYMENT order_id=ORD-10171 payment=VISA result=APPROVED latency_ms=301
+2026-12-07T23:19:22-05:00 level=INFO event=SHIPPED order_id=ORD-10010 carrier=Purolator
+2026-12-07T23:22:00-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10550 customer=C1036 product_id=P111 qty=2 amount=119.98
+2026-12-07T23:23:09-05:00 level=INFO event=PAYMENT order_id=ORD-10550 payment=VISA result=APPROVED latency_ms=699
+2026-12-07T23:35:18-05:00 level=INFO event=ORDER_CREATED order_id=ORD-10571 customer=C1071 product_id=P101 qty=1 amount=129.99
+2026-12-07T23:35:50-05:00 level=INFO event=PAYMENT order_id=ORD-10571 payment=VISA result=APPROVED latency_ms=657
+2026-12-08T00:00:39-05:00 level=INFO event=SHIPPED order_id=ORD-10158 carrier=CanadaPost
+2026-12-08T00:11:01-05:00 level=INFO event=SHIPPED order_id=ORD-10345 carrier=UPS
+2026-12-08T00:21:39-05:00 level=INFO event=SHIPPED order_id=ORD-10030 carrier=Purolator
+2026-12-08T00:32:48-05:00 level=INFO event=SHIPPED order_id=ORD-10407 carrier=CanadaPost
+2026-12-08T00:41:58-05:00 level=INFO event=SHIPPED order_id=ORD-10419 carrier=Purolator
+2026-12-08T00:56:44-05:00 level=INFO event=SHIPPED order_id=ORD-10073 carrier=CanadaPost
+2026-12-08T01:02:09-05:00 level=INFO event=SHIPPED order_id=ORD-10550 carrier=UPS
+2026-12-08T01:12:15-05:00 level=INFO event=SHIPPED order_id=ORD-10259 carrier=Purolator
+2026-12-08T01:37:57-05:00 level=INFO event=SHIPPED order_id=ORD-10040 carrier=Purolator
+2026-12-08T01:51:17-05:00 level=INFO event=SHIPPED order_id=ORD-10565 carrier=Purolator
+2026-12-08T01:51:25-05:00 level=INFO event=SHIPPED order_id=ORD-10189 carrier=UPS
+2026-12-08T01:53:59-05:00 level=INFO event=SHIPPED order_id=ORD-10589 carrier=UPS
+2026-12-08T02:38:11-05:00 level=INFO event=SHIPPED order_id=ORD-10454 carrier=UPS
+2026-12-08T03:25:13-05:00 level=INFO event=SHIPPED order_id=ORD-10071 carrier=CanadaPost
+2026-12-08T03:47:51-05:00 level=INFO event=SHIPPED order_id=ORD-10110 carrier=Purolator
+2026-12-08T04:01:23-05:00 level=INFO event=SHIPPED order_id=ORD-10522 carrier=UPS
+2026-12-08T06:31:54-05:00 level=INFO event=SHIPPED order_id=ORD-10076 carrier=Purolator
+2026-12-08T07:07:37-05:00 level=INFO event=SHIPPED order_id=ORD-10096 carrier=CanadaPost
+2026-12-08T07:24:50-05:00 level=INFO event=SHIPPED order_id=ORD-10571 carrier=Purolator
