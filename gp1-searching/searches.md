@@ -1,3 +1,29 @@
 ## Lab 1.1
 1. index=shop sourcetype=access_combined -> 4,865. Only the web logs.
 2. index=shop error -> 15, all from shopapp01. Not case-sensitive.
+## Lab 1.2: Comparing values
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `status=500 OR status=503` | 193 | OR must be capitals. |
+| 2 | `status IN (500, 503)` | 193 | IN is a shorter way to write a list of ORs. |
+| 3 | `status>=500 host=web02` | 150 | A space means AND. web02 has 150 of the 193 server errors. |
+| 4 | `bytes>20000` | 750 | Comparisons work on any number field. Most alerts use thresholds like this. |
+| 5 | `index=shop status!=200` | 883 | != only checks events that have the field. |
+| 6 | `index=shop NOT status=200` | 2,586 | NOT also includes events with no status field (the 1,703 orders). |
+
+## Lab 1.3: Time
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `earliest="12/04/2026:00:00:00" latest="12/05/2026:00:00:00"` | 756 | Time in the search overrides the picker. latest is not included. |
+| 2 | `status>=500`, 14:00 to 15:00 on 4 Dec | 64 | The incident hour. Normally 1 or 2 errors an hour. |
+| 3 | `timechart span=1d count` | 672, 714, 665, 756, 660, 688, 710 | 4 December is the busiest day, partly from failed payment retries. |
+
+### My own searches
+- 404s on web02: 89
+- Payment server errors, 14:00 to 15:00 on 4 Dec: 60
+
+### Key findings
+- web02 causes most server errors (150 of 193).
+- The incident: 4 December, 14:00 to 15:00, almost entirely payment failures.
