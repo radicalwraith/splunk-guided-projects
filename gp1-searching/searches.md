@@ -27,3 +27,15 @@
 ### Key findings
 - web02 causes most server errors (150 of 193).
 - The incident: 4 December, 14:00 to 15:00, almost entirely payment failures.
+
+## Practice: real-life questions
+
+| Question | My search | Answer |
+|---|---|---|
+| Which IPs are bots (python scripts)? | `useragent=*python* \| stats count by clientip \| sort - count` | 203.0.113.50 (97), 198.51.100.23 (93) |
+| Which broken links are hit most? | `status=404 \| stats count by uri \| sort - count` | /promo-2025 (76), /old-page (69) |
+| Is web02 always bad? | `status>=500 host=web02 \| stats count by date_mday` | 77 on the 4th, but 11 to 15 every day |
+| Busiest hour on 4 Dec? | `earliest/latest for 4 Dec \| timechart span=1h count \| sort - count` | 14:00 with 104 (payment retries) |
+| Is checkout working? | `uri=/checkout \| stats count by status` | 5 of 199 failed (about 2.5%) |
+
+Lesson: use earliest/latest instead of date_mday. It's faster and won't mix months.
