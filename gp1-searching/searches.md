@@ -55,3 +55,23 @@ Lesson: use earliest/latest instead of date_mday. It's faster and won't mix mont
 ### My own searches
 - Different pages: 23
 - Different visitors on web02: 301
+
+## Practice: Lab 1.4 skills
+
+| Question | My search | Answer |
+|---|---|---|
+| 5 most recent payment failures | `status=503 uri=/api/payment \| head 5 \| table _time host clientip status` | All on web02, latest 2026-12-07 13:22:10 |
+| How many customers tried to pay? | `uri=/api/payment \| dedup clientip \| stats count` | 163 |
+| When did each bot last visit? | `useragent=*python* \| dedup clientip \| table _time clientip host uri` | 203.0.113.50 at 21:46:06, 198.51.100.23 at 19:59:54 on 7 Dec |
+| 5 biggest checkouts, readable columns | `uri=/checkout \| sort - bytes \| head 5 \| eval Time=strftime(_time, "%Y-%m-%d %H:%M:%S") \| rename ... \| table ...` | Biggest 23,788 bytes on web04 |
+| First 5 requests on 4 Dec | `earliest/latest for 4 Dec \| sort _time \| head 5 \| table _time host uri status` | First at 00:13:02 on web02 |
+
+Lessons:
+- dedup keeps the first event it sees per value, which is the newest by default.
+- Renaming _time turns it into a raw epoch number. Use eval with strftime to make a readable time column.
+
+![Latest payment failures](screenshots/practice1-latest-payment-failures.png)
+![Unique payers](screenshots/practice2-unique-payers.png)
+![Bot last seen](screenshots/practice3-bot-last-seen.png)
+![Biggest checkouts](screenshots/practice4-biggest-checkouts.png)
+![First requests on 4 Dec](screenshots/practice5-first-requests-dec4.png)
