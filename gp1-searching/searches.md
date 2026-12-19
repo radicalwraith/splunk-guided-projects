@@ -39,3 +39,19 @@
 | Is checkout working? | `uri=/checkout \| stats count by status` | 5 of 199 failed (about 2.5%) |
 
 Lesson: use earliest/latest instead of date_mday. It's faster and won't mix months.
+
+## Lab 1.4: Working with fields
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `sort - bytes \| head 5 \| table _time host clientip uri bytes` | 5 rows, all web01 /products, 54,321 to 98,213 bytes | Order matters: sort first, then head. |
+| 2 | `\| rename clientip AS "Visitor IP"` | Column renamed | Rename fields into plain English before sharing. Quotes for names with spaces. |
+| 3 | `dedup clientip \| stats count` | 302 | dedup keeps one event per value. Counts unique visitors. |
+| 4 | `fields host status uri` | Sidebar shows only those fields | fields is for speed, table is for display. |
+| 5 | `tail 3 \| table _time host uri status` | First request: 00:15:30 on 1 Dec | tail gives the oldest, head the newest. |
+
+![Biggest responses](screenshots/lab1-4-biggest-responses.png)
+
+### My own searches
+- Different pages: 23
+- Different visitors on web02: 301
