@@ -75,3 +75,28 @@ Lessons:
 ![Bot last seen](screenshots/practice3-bot-last-seen.png)
 ![Biggest checkouts](screenshots/practice4-biggest-checkouts.png)
 ![First requests on 4 Dec](screenshots/practice5-first-requests-dec4.png)
+
+## Lab 1.5: Turning events into tables
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `top limit=5 uri` | / 833, /products 601, /search 399 | top counts, sorts and adds a percent. |
+| 2 | `rare limit=3 uri` | /favicon.png, /wp-login.php, /old-page | rare finds the least common values, often the interesting ones. |
+| 3 | `stats count by status` | 200: 3982, 404: 279, 500: 86, 503: 107 | The most used command. Website health at a glance. |
+| 4 | `stats count avg(bytes) AS avg_bytes by host` | web02 lowest avg (10,333) | stats can calculate several things at once. AS names columns. |
+| 5 | `chart count over host by status` | web02: 57 x 500, 93 x 503 | over = rows, by = columns. A column chart makes web02 obvious. |
+| 6 | `timechart span=1d count by host` | web02 jumps to 275 on 4 Dec | One line per server over time. The classic monitoring chart. |
+| 7 | `top limit=3 clientip` | 203.0.113.50 (97), 198.51.100.23 (93) | The two python bots make 3x more requests than anyone else. |
+| 8 | `stats sum(bytes) min(bytes) max(bytes)` | 54,043,654 total, 0 smallest, 98,213 biggest | 304 responses send 0 bytes. |
+| 9 | `stats values(method) AS methods count by host` | GET and POST on every host | values() lists distinct values, count counts them. |
+| 10 | Picking charts | | One number: single value. Parts: pie. Groups: bar. Time: line. |
+
+![Status by host](screenshots/lab1-5-status-by-host-chart.png)
+![Requests by host over time](screenshots/lab1-5-requests-by-host-timechart.png)
+
+### My own searches
+- Top failing pages on web02: /api/payment 71 (47%), / 20, /cart 11
+- Average size by status: errors are small (about 570 bytes), normal pages about 12,900
+- Server errors per hour on 4 Dec: peak of 64 at 14:00
+
+![Errors per hour on 4 Dec](screenshots/lab1-5-errors-per-hour-dec4.png)
