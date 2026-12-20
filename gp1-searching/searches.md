@@ -100,3 +100,21 @@ Lessons:
 - Server errors per hour on 4 Dec: peak of 64 at 14:00
 
 ![Errors per hour on 4 Dec](screenshots/lab1-5-errors-per-hour-dec4.png)
+
+## Lab 1.6: Reports, dashboards and alerts
+
+- **Report:** "Server errors by host" (web01 18, web02 150, web03 14, web04 11), shared with the app.
+- **Dashboard:** "Trailhead overview", a Classic (Simple XML) dashboard with 4 panels: total requests (single value), server errors by host (column), requests per day (line), top pages (bar).
+- **Time picker:** one shared time picker controls every panel.
+- **Dropdown with a token:** `host_tok` filters every panel by server. Picking web02 shows 1,560 requests.
+- **XML:** edited a panel title directly in the dashboard source.
+- **Alert:** "High server errors", runs every 15 minutes over the last 15 minutes, triggers when there are more than 10 server errors, throttled for 1 hour. Tested on 4 Dec 14:00 to 14:15: 23 errors (it would have fired), and 0 on 3 Dec.
+
+Lessons:
+- Tokens like `$host_tok$` turn one dashboard into many.
+- Throttling stops one incident from sending many alerts.
+- "I can't see your report" usually means its permissions are still private.
+
+![Dashboard, all servers](screenshots/lab1-6-dashboard-all.png)
+![Dashboard, web02](screenshots/lab1-6-dashboard-web02.png)
+![Alert settings](screenshots/lab1-6-alert.png)
