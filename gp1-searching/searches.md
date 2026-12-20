@@ -118,3 +118,17 @@ Lessons:
 ![Dashboard, all servers](screenshots/lab1-6-dashboard-all.png)
 ![Dashboard, web02](screenshots/lab1-6-dashboard-web02.png)
 ![Alert settings](screenshots/lab1-6-alert.png)
+
+## Lab 1.7: Lookups
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `\| inputlookup http_status` and `\| inputlookup products` | 6 rows and 12 rows | Always look at a lookup before relying on it. |
+| 2 | `stats count by status \| lookup http_status status OUTPUT status_description` | 503 = Service Unavailable (107) | Put the lookup after stats, so it runs on 6 rows instead of 4,865. |
+| 3 | `timechart span=1d count AS server_errors \| outputlookup daily_errors.csv` | 7 rows, 85 on 4 Dec | outputlookup saves results as a lookup to reuse later. |
+
+### My own searches
+- Top 3 products by name: Trail Runner Shoes 160, Insulated Vest 153, Hiking Boots 153
+- web02 status codes with descriptions: 503 Service Unavailable 93, 500 Internal Server Error 57
+
+![Status descriptions](screenshots/lab1-7-status-descriptions.png)
