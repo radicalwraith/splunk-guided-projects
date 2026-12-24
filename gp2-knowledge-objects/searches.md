@@ -31,3 +31,26 @@ Splunk Enterprise in Docker, index=shop, time range All time.
 
 ![Error rate by host](screenshots/lab2-1-error-pct.png)
 ![Revenue by category](screenshots/lab2-1-revenue-by-category.png)
+
+## Lab 2.2: eval
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `eval status_class=case(status<300,"success", status<400,"redirect", status<500,"client error", true(),"server error")` | success 3,982, redirect 411, client error 279, server error 193 | case() checks conditions in order. true() is the catch-all. |
+| 2 | `eval kb=round(bytes/1024,1) \| stats max(kb)` | 95.9 KB | Convert units so people can read them. |
+| 3 | `eval day=strftime(_time,"%A") \| stats count by day` | Friday busiest (756) | %A is the weekday, %H the hour. |
+| 4 | `eval visitor=if(like(useragent,"python%"),"bot","human")` | 190 bots, 4,675 humans | if() is case() with two outcomes. In like(), % means anything. |
+| 5 | `eval label=coalesce(event,"ERROR_LINE")` | 15 error lines that have no event field | coalesce() returns the first non-empty value. Without it, stats drops events with no value. |
+| 6 | `eval network=if(cidrmatch("10.0.0.0/8",clientip),"internal","external")` | 190 external, all bots | cidrmatch() checks if an IP is in a range. |
+| 7 | `where match(uri,"^/product/\d+$") \| eval product_id="P".substr(uri,10) \| ... \| lookup products` | P101 Trail Runner Shoes (160) | match() uses a regex, stricter than a wildcard. |
+| 8 | `stats sum(bytes) AS total \| eval total=tostring(total,"commas")` | 54,043,654 | tostring with commas makes numbers readable. Do it last. |
+
+### My own searches
+- Response sizes with case(): medium 3,405, large 750, small 710
+- Business hours vs after hours: 2,563 vs 2,302
+
+Lessons:
+- Watch boundaries: >= includes the value, > doesn't. Using >9 instead of >=9 silently dropped the 9 o'clock hour.
+- strftime returns text. Use tonumber() before comparing it to a number.
+
+![Status classes](screenshots/lab2-2-status-class.png)
