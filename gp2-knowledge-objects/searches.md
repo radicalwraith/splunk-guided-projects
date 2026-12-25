@@ -54,3 +54,20 @@ Lessons:
 - strftime returns text. Use tonumber() before comparing it to a number.
 
 ![Status classes](screenshots/lab2-2-status-class.png)
+
+## Lab 2.3: Filtering results
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `stats count by clientip \| where count > 50` | 2 bots (97 and 93) | where can filter on fields stats creates. Most alerts end like this. |
+| 2 | `event IN (PAYMENT, SHIPPED) \| fillnull value="none" carrier \| stats count by carrier` | none: 600 | stats by a field silently drops events with no value. fillnull makes them visible. |
+| 3 | `regex useragent="iPhone\|Android" \| stats count` | 2,352 mobile requests | regex filters with a regular expression. The \| inside quotes means OR. |
+| 4 | `eventstats avg(bytes) AS avg_bytes \| where bytes > avg_bytes \| stats count` | 2,433 | eventstats adds a result to every event without squashing. Only where can compare two fields. |
+
+### search vs where
+- search: simple matches and wildcards, fastest, use it as early as possible.
+- where: comparisons, maths, comparing two fields. Text values need quotes.
+
+### My own searches
+- Pages with more than 50 not-found errors: `status=404 | stats count by uri | where count > 50` gave 4 pages (/promo-2025 76, /old-page 69, /wp-login.php 67, /favicon.png 67)
+- Orders worth more than the average: `event=ORDER_CREATED | eventstats avg(amount) AS avg_amount | where amount > avg_amount | stats count` gave 221 of 600 (average 121.00)
