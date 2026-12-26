@@ -71,3 +71,27 @@ Lessons:
 ### My own searches
 - Pages with more than 50 not-found errors: `status=404 | stats count by uri | where count > 50` gave 4 pages (/promo-2025 76, /old-page 69, /wp-login.php 67, /favicon.png 67)
 - Orders worth more than the average: `event=ORDER_CREATED | eventstats avg(amount) AS avg_amount | where amount > avg_amount | stats count` gave 221 of 600 (average 121.00)
+
+## Lab 2.4: Correlating events
+
+| # | Search | Result | What I learned |
+|---|---|---|---|
+| 1 | `order_id=* \| transaction order_id \| stats count avg(duration)` | 600 orders, 257.0 min average | transaction groups events by a shared ID and adds duration and eventcount. |
+| 2 | `transaction order_id \| stats count by eventcount` | 488 complete, 112 never shipped | Finding what didn't finish is often the most useful result. |
+| 3 | `stats min(_time) AS start max(_time) AS end by order_id \| eval duration=end-start \| stats ...` | Same answer, 600 and 257.0 | stats does the same job much faster than transaction. |
+| 4 | Same, then `sort - duration \| head 1` | ORD-10071, 35,945 seconds | Slowest order, just under 10 hours. |
+| 5 | `transaction order_id maxspan=1h` and `startswith/endswith` | About 1,063 and 488 | Use transaction only when you need maxspan, maxpause, startswith or endswith. |
+
+### My own searches
+- Orders that took more than 8 hours: 119
+  `order_id=* | stats min(_time) AS start max(_time) AS end by order_id | eval duration_hrs=(end-start)/3600 | where duration_hrs > 8 | stats count`
+- Fastest carrier: UPS (298.6 min), then Purolator (321.0), then CanadaPost (325.6)
+  `stats min(_time) max(_time) values(carrier) AS carrier by order_id | where isnotnull(carrier) | eval duration_min=... | stats count avg(duration_min) by carrier`
+
+### The two-stats pattern
+1. The first stats, by the ID, turns scattered events into one row per order.
+2. The second stats, by a group, summarises those rows (per carrier, per team, per desk).
+values(field) pulls a field from whichever event has it onto the combined row.
+
+![Events per order](screenshots/lab2-4-events-per-order.png)
+![Carrier speed](screenshots/lab2-4-carrier-speed.png)
