@@ -95,3 +95,26 @@ values(field) pulls a field from whichever event has it onto the combined row.
 
 ![Events per order](screenshots/lab2-4-events-per-order.png)
 ![Carrier speed](screenshots/lab2-4-carrier-speed.png)
+
+## Lab 2.5: Knowledge objects
+
+Knowledge objects are saved into Splunk, so they work in every search, for everyone.
+
+| Object | What I built | Check | Result |
+|---|---|---|---|
+| Field extraction | `failed_order` from gateway error lines (regex `order (?<failed_order>ORD-\d+)`) | `failed_order=*` | 15 events, no rex needed |
+| Field alias | `clientip` = `src` on access_combined | `stats dc(src)` | 302 |
+| Calculated field | `kb = round(bytes/1024,1)` | `stats max(kb)` | 95.9 |
+| Event types | `web_server_error`, `order_declined`, `gateway_error` | `eventtype=...` | 193, 49, 15 |
+| Tag | `error` on all three event types | `tag=error \| stats count by eventtype` | 257 across web and order data |
+| Macros | `shop_web` and `error_rate_by(1)` | `` `shop_web` \| `error_rate_by(uri)` `` | /api/payment 30.54% |
+| Workflow action | "All orders for $customer$" | Click C1064 | 8 orders |
+
+### My own searches
+- POST vs GET error rate with the macro: POST 12.45%, GET 2.56%
+- Tagged errors per day with the tag: 110 on 4 Dec, 19 to 29 on other days
+
+Lesson: build it once, use it everywhere. Change a definition in one place and every search, dashboard and alert using it updates.
+
+![Errors by tag](screenshots/lab2-5-tag-error.png)
+![Error rate by page](screenshots/lab2-5-macro-uri.png)
