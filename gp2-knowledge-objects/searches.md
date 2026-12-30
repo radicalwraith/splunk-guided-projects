@@ -118,3 +118,26 @@ Lesson: build it once, use it everywhere. Change a definition in one place and e
 
 ![Errors by tag](screenshots/lab2-5-tag-error.png)
 ![Error rate by page](screenshots/lab2-5-macro-uri.png)
+
+## Lab 2.6: Automatic lookups
+
+An automatic lookup is a saved rule: for every shop:orders event, match product_id against products.csv and add product_name, category and price. It runs at search time, so the raw events never change, and an edit to the CSV shows up in every search straight away.
+
+Setup: Settings, Lookups, Automatic lookups, New. Name products_auto, table products, sourcetype shop:orders, input product_id = product_id, outputs product_name, category, price. Permissions: All apps.
+
+| Search | Result |
+|---|---|
+| Revenue by category, no lookup command | Footwear 26471.55, Outerwear 26391.42, Bags 12183.00, Accessories 7551.52 |
+| `top limit=3 product_name` | Rain Jacket 60, Insulated Vest 57, Water Bottle 53 |
+| Top 3 products by revenue | Rain Jacket 12814.00 (60 orders), Hiking Boots 12663.00 (49), Trail Runner Shoes 9489.27 (52) |
+| Least ordered (`rare product_name`) | Tie: Fleece Hoodie and Daypack 20L, 42 each |
+
+Top revenue search:
+    index=shop sourcetype=shop:orders event=ORDER_CREATED
+    | stats count AS orders sum(amount) AS revenue by product_name
+    | eval revenue=round(revenue,2) | sort - revenue | head 3
+
+Lessons: group by the readable field (product_name), not the ID. Counts and revenue tell different stories. With rare or top, check for ties, since limit=1 would hide one of them.
+
+![Revenue by category](screenshots/lab2-6-revenue-by-category.png)
+![Top revenue products](screenshots/lab2-6-top-revenue-products.png)

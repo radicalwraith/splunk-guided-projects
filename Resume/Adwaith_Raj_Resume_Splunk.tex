@@ -1,0 +1,183 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+% Splunk / observability / application support version. Made with Cangrep. Compile with pdfLaTeX (Overleaf's default).
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1\vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Adwaith Raj} \\ \vspace{1pt}
+    \small Application Support Analyst $|$ Splunk Observability $|$ Production Monitoring \\ \vspace{1pt} % cangrep:headline
+    \small 647-829-1974 $|$ \href{mailto:adwaith.raj@outlook.com}{\underline{adwaith.raj@outlook.com}} $|$ \href{https://www.linkedin.com/in/adwaith-raj/}{\underline{LinkedIn}} $|$ \href{https://github.com/radicalwraith}{\underline{GitHub}} $|$ Ontario, CA
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Application Support Analyst with 4+ years in production support and Splunk observability, including 2 years on DTCC clearing systems. Builds SPL dashboards, alerts and knowledge objects, onboards data via forwarders and HEC, and automates monitoring in Python. Skilled in incident management, RCA, ITIL, ServiceNow and JIRA.}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technical Support Representative}{Oct 2025 -- Present}
+      {Transcom}{Remote, Canada}
+      \resumeItemListStart
+        \resumeItem{Resolved 15 to 20 macOS, iOS and Windows incidents daily at an 85\%+ resolution rate via Bomgar and SafeView.}
+        \resumeItem{Secured compromised accounts via identity verification, two-factor resets and account recovery in CORE CRM.}
+        \resumeItem{Restored Macs, iPhones and iPads via Recovery Mode and OS reinstalls, and fixed VPN and network issues.}
+        \resumeItem{Set up Apple Business Manager device enrollment for businesses, and resolved billing and subscription issues.}
+        \resumeItem{Ranked in the top 10\% in North America on CSAT (95\%) and average handle time (under 16 minutes).}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Operations, IT Support}{Sep 2024 -- Oct 2025}
+      {Saputo Inc.}{Tavistock, ON}
+      \resumeItemListStart
+        \resumeItem{Owned incident intake for plant systems, escalating in ServiceNow and driving fixes with IT, QA and maintenance.}
+        \resumeItem{Reduced line downtime by 30\% by diagnosing faults in HMIs, scanners, label printers and the CLI-based ERP.}
+        \resumeItem{Identified recurring equipment failures for preventive maintenance by analyzing ioTORQ and Excel data.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Application Analyst, Splunk Observability}{Jan 2021 -- Jan 2023}
+      {Infosys (Client: DTCC)}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Built 20+ Splunk dashboards and apps (SPL, Simple XML, CSS) giving real-time visibility into DTCC systems.}
+        \resumeItem{Engineered and tuned alerts for RISK, SIFMU, FICC and NSCC clearing systems, so real incidents surfaced faster.}
+        \resumeItem{Onboarded log sources via universal forwarders and indexers, building extractions and lookups with 1M+ records.}
+        \resumeItem{Automated log collection and health monitoring with 10 Python scripts, and delivered scheduled Splunk reports.}
+        \resumeItem{Supported 40+ production releases with zero post-release defects via health checks and ServiceNow change control.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{\href{https://github.com/radicalwraith/splunk-guided-projects}{\underline{E-commerce Incident Investigation}}} $|$ \emph{Splunk, SPL, Simple XML, Docker}}{Dec 2026}
+      \resumeItemListStart
+        \resumeItem{Deployed Splunk Enterprise in Docker and onboarded 6,500+ web, order and payment events across 5 hosts.}
+        \resumeItem{Root-caused a payment outage to one server behind 78\% of 5xx errors and an hour of 100\% payment failures.}
+        \resumeItem{Built a token-driven dashboard, throttled alerts, and reusable macros, event types, tags and field extractions.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{\underline{Payments Partner and ATM Health Monitor}} $|$ \emph{Python, Splunk HEC, KV Store, ServiceNow API}}{Jan 2027}
+      \resumeItemListStart
+        \resumeItem{Built a Python synthetic monitor checking 4 partner APIs and 60 ATM heartbeats each minute, streamed to HEC.}
+        \resumeItem{Automated incident lifecycle with a Flask bridge that opens and auto-resolves ServiceNow tickets, no duplicates.}
+        \resumeItem{Reported service availability against a 99.9\% SLA using summary indexing and a live status dashboard.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{\underline{Post-Trade Production Support Monitoring}} $|$ \emph{Splunk, props.conf, Data Models, Runbooks}}{Feb 2027}
+      \resumeItemListStart
+        \resumeItem{Onboarded 5 trading components with props and transforms, masking account data and dropping DEBUG noise.}
+        \resumeItem{Built NOC-style dashboards, a trade-tracer drilldown and severity-tiered alerts with runbook links.}
+        \resumeItem{Ran a recorded incident drill on a matcher database failure and wrote the timeline and blameless postmortem.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Splunk and Observability}{: Splunk Enterprise, SPL, dashboards, alerts, knowledge objects, HEC, KV Store, forwarders} \\
+     \textbf{Support and ITSM}{: incident, problem and change management, root cause analysis, ITIL, ServiceNow, JIRA} \\
+     \textbf{Scripting and Tools}{: Python, Flask, REST APIs, SQL, regex, Linux, Git, Docker, Windows, macOS}
+    }}
+ \end{itemize}
+
+%-----------EDUCATION AND CERTIFICATIONS-----------
+\section{Education and Certifications}
+  \resumeItemListStart
+    \resumeItem{Postgraduate Certificate, Cloud Data Management $|$ Conestoga College, Kitchener, ON $|$ Jan 2023 -- Apr 2024}
+    \resumeItem{Bachelor of Engineering, Computer Science $|$ Kerala Technical University, India $|$ Jul 2016 -- Sep 2020}
+    \resumeItem{Google Data Analytics Certificate $|$ In progress: Splunk Core Certified Power User, ITIL 4 Foundation}
+  \resumeItemListEnd
+
+\end{document}
