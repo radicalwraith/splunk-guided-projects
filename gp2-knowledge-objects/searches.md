@@ -141,3 +141,30 @@ Lessons: group by the readable field (product_name), not the ID. Counts and reve
 
 ![Revenue by category](screenshots/lab2-6-revenue-by-category.png)
 ![Top revenue products](screenshots/lab2-6-top-revenue-products.png)
+
+## Lab 2.7: Data models and Pivot
+
+A data model is a saved filter with folders inside it. Build it once, then anyone can use Pivot (no SPL), and acceleration pre-builds counts so tstats returns fast even on huge data.
+
+Structure of Shop_Web:
+    Requests        index=shop sourcetype=access_combined (fields: clientip, method, status, uri, bytes)
+     ├─ Server_Errors  status>=500
+     └─ Not_Found      status=404
+
+| Check | Result |
+|---|---|
+| Pivot, Server_Errors split by host | web01 18, web02 150, web03 14, web04 11 (193) |
+| Pivot, Not_Found | 279 |
+| tstats, 404s by host | web01 78, web02 89, web03 48, web04 64 |
+
+    | tstats count from datamodel=Shop_Web where nodename=Requests.Server_Errors by host
+    | tstats count from datamodel=Shop_Web where nodename=Requests.Not_Found by host
+
+Lessons:
+- Normal search reads every raw event. tstats reads pre-built summaries from an accelerated data model, so it is much faster.
+- tstats starts with a pipe because it generates results itself.
+- Fields I added need the dataset prefix (Requests.status). Built-in fields do not (host, source, sourcetype, _time).
+- An accelerated data model is locked. Build first, accelerate last. To change it, turn acceleration off, edit, turn it back on.
+
+![Pivot server errors by host](screenshots/lab2-7-pivot-server-errors.png)
+![tstats by host](screenshots/lab2-7-tstats.png)
