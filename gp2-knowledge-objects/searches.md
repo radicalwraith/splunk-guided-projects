@@ -168,3 +168,31 @@ Lessons:
 
 ![Pivot server errors by host](screenshots/lab2-7-pivot-server-errors.png)
 ![tstats by host](screenshots/lab2-7-tstats.png)
+
+## Lab 2.8: KV Store
+
+A CSV lookup is like a printed list: change one line and you replace the whole file. The KV Store is a small database inside Splunk where rows can be added or updated one at a time, and searches can write to it with outputlookup. Use CSV for static reference data, KV Store for data that changes or that searches update (watchlists, open incident tracking, maintenance suppression lists).
+
+Setup:
+1. collections.conf in the search app: [customer_flags] with field.customer = string, field.declines = number
+2. Restart Splunk (config files are only read at startup)
+3. Lookup definition customer_flags, type KV Store, destination app search, permissions All apps
+
+Fill the watchlist:
+    index=shop sourcetype=shop:orders event IN (ORDER_CREATED, PAYMENT)
+    | stats values(customer) AS customer values(result) AS result by order_id
+    | where result="DECLINED"
+    | stats count AS declines by customer
+    | outputlookup customer_flags
+
+| Check | Result |
+|---|---|
+| inputlookup customer_flags | 41 customers, C1061 top with 3 declines |
+| Orders placed by flagged customers | 231 |
+| Customers with 2+ declines | 7 |
+| Total order value from flagged customers | 27,339.26 |
+
+Problem I hit: the lookup definition was saved in the launcher app, but the collection was in the search app, so outputlookup failed with "collection does not exist". Fix: move the definition to the search app. Lesson: when a lookup works in one place but not another, check the object's app and permissions first.
+
+![KV Store table](screenshots/lab2-8-kvstore-table.png)
+![Flagged orders](screenshots/lab2-8-flagged-orders.png)
